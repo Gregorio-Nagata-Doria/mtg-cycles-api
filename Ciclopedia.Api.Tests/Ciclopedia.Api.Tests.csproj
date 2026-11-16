@@ -24,4 +24,12 @@
     <ProjectReference Include="..\Ciclopedia.Migrations\Ciclopedia.Migrations.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Integracao\Seed\" />
+  </ItemGroup>
+	  <ItemGroup>
+    <EmbeddedResource Include="Integracao\Seed\*.sql" />
+  </ItemGroup>
+
+
 </Project>

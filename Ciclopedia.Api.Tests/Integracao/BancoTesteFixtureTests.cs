@@ -24,7 +24,7 @@ namespace Ciclopedia.Api.Tests.Integracao
             await using var conn = new NpgsqlConnection(_fixture.ConnectionString);
             await conn.OpenAsync();
             var total = await conn.QuerySingleAsync<long>("SELECT count(*) FROM ciclos");
-            Assert.Equal(0, total);
+            Assert.Equal(1, total);
         }
 
     }

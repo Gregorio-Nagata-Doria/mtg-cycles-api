@@ -4,7 +4,7 @@ using System.Text;
 using Ciclopedia.Migrations;
 using DbUp;
 using Npgsql;
-
+using System.Reflection;
 
 
 namespace Ciclopedia.Api.Tests.Integracao
@@ -44,8 +44,16 @@ namespace Ciclopedia.Api.Tests.Integracao
             {
                 throw new InvalidOperationException("Falha ao migrar o banco de teste.", resultado.Error);
             }
-            return ValueTask.CompletedTask;
+            var resultadoSeed = DeployChanges.To.PostgresqlDatabase(ConnectionString)
+                .WithScriptsEmbeddedInAssembly(Assembly.GetExecutingAssembly()).LogToConsole().Build().PerformUpgrade();
 
+            if (!resultadoSeed.Successful)
+            {
+                throw new InvalidOperationException("Falha ao carregar o seed do banco de teste.", resultadoSeed.Error);
+            }
+
+            return ValueTask.CompletedTask;
+       
         }
 
 
