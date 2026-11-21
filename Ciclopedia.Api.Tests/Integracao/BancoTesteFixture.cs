@@ -12,9 +12,10 @@ namespace Ciclopedia.Api.Tests.Integracao
     public class BancoTesteFixture : IAsyncLifetime
     {
         public string ConnectionString { get; private set; } = "";
+        public ApiTesteFactory Fabrica { get; private set; } = null!;
         public ValueTask DisposeAsync()
         {
-            return ValueTask.CompletedTask;
+            return Fabrica.DisposeAsync();
         }
 
         ValueTask IAsyncLifetime.InitializeAsync()
@@ -51,7 +52,7 @@ namespace Ciclopedia.Api.Tests.Integracao
             {
                 throw new InvalidOperationException("Falha ao carregar o seed do banco de teste.", resultadoSeed.Error);
             }
-
+            Fabrica = new ApiTesteFactory(ConnectionString);
             return ValueTask.CompletedTask;
        
         }
