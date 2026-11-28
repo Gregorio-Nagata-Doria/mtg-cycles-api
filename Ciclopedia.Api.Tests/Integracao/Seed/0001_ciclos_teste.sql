@@ -1,3 +1,0 @@
-INSERT INTO ciclos (slug, nome_en, nome_pt, artCoherent, colors, rarity) VALUES ('raro',         'Rare Cycle',     'Ciclo Raro',         false, '', 'rare');
-INSERT INTO ciclos (slug, nome_en, nome_pt, artCoherent, colors, rarity) VALUES ('incomum',      'Uncommon Cycle', 'Ciclo Incomum',      false, '', 'uncommon');
-INSERT INTO ciclos (slug, nome_en, nome_pt, artCoherent, colors, rarity) VALUES ('sem-raridade', 'Unrated Cycle',  'Ciclo Sem Raridade', false, '', null);
