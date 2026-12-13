@@ -1,0 +1,790 @@
+[
+  {
+    "code": "afr",
+    "name": "Adventures in the Forgotten Realms"
+  },
+  {
+    "code": "aer",
+    "name": "Aether Revolt"
+  },
+  {
+    "code": "dft",
+    "name": "Aetherdrift"
+  },
+  {
+    "code": "arb",
+    "name": "Alara Reborn"
+  },
+  {
+    "code": "hbg",
+    "name": "Alchemy Horizons: Baldur's Gate"
+  },
+  {
+    "code": "ymkm",
+    "name": "Alchemy: Murders at Karlov Manor "
+  },
+  {
+    "code": "yotj",
+    "name": "Alchemy: Outlaws of Thunder Junction"
+  },
+  {
+    "code": "all",
+    "name": "Alliances"
+  },
+  {
+    "code": "akh",
+    "name": "Amonkhet"
+  },
+  {
+    "code": "apc",
+    "name": "Apocalypse"
+  },
+  {
+    "code": "e01",
+    "name": "Archenemy: Nicol Bolas"
+  },
+  {
+    "code": "acr",
+    "name": "Assassin's Creed"
+  },
+  {
+    "code": "tla",
+    "name": "Avatar: The Last Airbender"
+  },
+  {
+    "code": "tle",
+    "name": "Avatar: The Last Airbender Eternal"
+  },
+  {
+    "code": "bfz",
+    "name": "Battle for Zendikar"
+  },
+  {
+    "code": "bbd",
+    "name": "Battlebond"
+  },
+  {
+    "code": "bok",
+    "name": "Betrayers of Kamigawa"
+  },
+  {
+    "code": "blb",
+    "name": "Bloomburrow"
+  },
+  {
+    "code": "bng",
+    "name": "Born of the Gods"
+  },
+  {
+    "code": "tbng",
+    "name": "Born of the Gods Tokens"
+  },
+  {
+    "code": "chk",
+    "name": "Champions of Kamigawa"
+  },
+  {
+    "code": "csp",
+    "name": "Coldsnap"
+  },
+  {
+    "code": "cmd",
+    "name": "Commander 2011"
+  },
+  {
+    "code": "c13",
+    "name": "Commander 2013"
+  },
+  {
+    "code": "c14",
+    "name": "Commander 2014"
+  },
+  {
+    "code": "c15",
+    "name": "Commander 2015"
+  },
+  {
+    "code": "c16",
+    "name": "Commander 2016"
+  },
+  {
+    "code": "c17",
+    "name": "Commander 2017"
+  },
+  {
+    "code": "c18",
+    "name": "Commander 2018"
+  },
+  {
+    "code": "c20",
+    "name": "Commander 2020"
+  },
+  {
+    "code": "c21",
+    "name": "Commander 2021"
+  },
+  {
+    "code": "cm2",
+    "name": "Commander Anthology Volume II"
+  },
+  {
+    "code": "cmr",
+    "name": "Commander Legends"
+  },
+  {
+    "code": "clb",
+    "name": "Commander Legends: Battle for Baldur's Gate"
+  },
+  {
+    "code": "cmm",
+    "name": "Commander Masters"
+  },
+  {
+    "code": "con",
+    "name": "Conflux"
+  },
+  {
+    "code": "cns",
+    "name": "Conspiracy"
+  },
+  {
+    "code": "cn2",
+    "name": "Conspiracy: Take the Crown"
+  },
+  {
+    "code": "m19",
+    "name": "Core Set 2019"
+  },
+  {
+    "code": "m20",
+    "name": "Core Set 2020"
+  },
+  {
+    "code": "m21",
+    "name": "Core Set 2021"
+  },
+  {
+    "code": "voc",
+    "name": "Crimson Vow Commander"
+  },
+  {
+    "code": "dka",
+    "name": "Dark Ascension"
+  },
+  {
+    "code": "dst",
+    "name": "Darksteel"
+  },
+  {
+    "code": "dis",
+    "name": "Dissension"
+  },
+  {
+    "code": "dom",
+    "name": "Dominaria"
+  },
+  {
+    "code": "dmr",
+    "name": "Dominaria Remastered"
+  },
+  {
+    "code": "dmu",
+    "name": "Dominaria United"
+  },
+  {
+    "code": "2xm",
+    "name": "Double Masters"
+  },
+  {
+    "code": "dgm",
+    "name": "Dragon's Maze"
+  },
+  {
+    "code": "dtk",
+    "name": "Dragons of Tarkir"
+  },
+  {
+    "code": "ddt",
+    "name": "Duel Decks: Merfolk vs. Goblins"
+  },
+  {
+    "code": "dsk",
+    "name": "Duskmourn: House of Horror"
+  },
+  {
+    "code": "dsc",
+    "name": "Duskmourn: House of Horror Commander"
+  },
+  {
+    "code": "eoe",
+    "name": "Edge of Eternities"
+  },
+  {
+    "code": "eoc",
+    "name": "Edge of Eternities Commander"
+  },
+  {
+    "code": "8ed",
+    "name": "Eighth Edition"
+  },
+  {
+    "code": "emn",
+    "name": "Eldritch Moon"
+  },
+  {
+    "code": "ema",
+    "name": "Eternal Masters"
+  },
+  {
+    "code": "eve",
+    "name": "Eventide"
+  },
+  {
+    "code": "exo",
+    "name": "Exodus"
+  },
+  {
+    "code": "fem",
+    "name": "Fallen Empires"
+  },
+  {
+    "code": "frf",
+    "name": "Fate Reforged"
+  },
+  {
+    "code": "5dn",
+    "name": "Fifth Dawn"
+  },
+  {
+    "code": "fin",
+    "name": "Final Fantasy"
+  },
+  {
+    "code": "afc",
+    "name": "Forgotten Realms Commander"
+  },
+  {
+    "code": "fdn",
+    "name": "Foundations"
+  },
+  {
+    "code": "fut",
+    "name": "Future Sight"
+  },
+  {
+    "code": "gnt",
+    "name": "Game Night"
+  },
+  {
+    "code": "gn2",
+    "name": "Game Night 2019"
+  },
+  {
+    "code": "gtc",
+    "name": "Gatecrash"
+  },
+  {
+    "code": "gpt",
+    "name": "Guildpact"
+  },
+  {
+    "code": "grn",
+    "name": "Guilds of Ravnica"
+  },
+  {
+    "code": "hou",
+    "name": "Hour of Devastation"
+  },
+  {
+    "code": "ice",
+    "name": "Ice Age"
+  },
+  {
+    "code": "iko",
+    "name": "Ikoria: Lair of Behemoths"
+  },
+  {
+    "code": "isd",
+    "name": "Innistrad"
+  },
+  {
+    "code": "inr",
+    "name": "Innistrad Remastered"
+  },
+  {
+    "code": "vow",
+    "name": "Innistrad: Crimson Vow"
+  },
+  {
+    "code": "mid",
+    "name": "Innistrad: Midnight Hunt"
+  },
+  {
+    "code": "inv",
+    "name": "Invasion"
+  },
+  {
+    "code": "xln",
+    "name": "Ixalan"
+  },
+  {
+    "code": "jou",
+    "name": "Journey into Nyx"
+  },
+  {
+    "code": "jud",
+    "name": "Judgment"
+  },
+  {
+    "code": "j22",
+    "name": "Jumpstart 2022"
+  },
+  {
+    "code": "j21",
+    "name": "Jumpstart: Historic Horizons"
+  },
+  {
+    "code": "kld",
+    "name": "Kaladesh"
+  },
+  {
+    "code": "khm",
+    "name": "Kaldheim"
+  },
+  {
+    "code": "khc",
+    "name": "Kaldheim Commander"
+  },
+  {
+    "code": "neo",
+    "name": "Kamigawa: Neon Dynasty"
+  },
+  {
+    "code": "ktk",
+    "name": "Khans of Tarkir"
+  },
+  {
+    "code": "leg",
+    "name": "Legends"
+  },
+  {
+    "code": "lgn",
+    "name": "Legions"
+  },
+  {
+    "code": "lea",
+    "name": "Limited Edition Alpha"
+  },
+  {
+    "code": "lrw",
+    "name": "Lorwyn"
+  },
+  {
+    "code": "ecl",
+    "name": "Lorwyn Eclipsed"
+  },
+  {
+    "code": "ecc",
+    "name": "Lorwyn Eclipsed Commander"
+  },
+  {
+    "code": "m10",
+    "name": "Magic 2010"
+  },
+  {
+    "code": "m11",
+    "name": "Magic 2011"
+  },
+  {
+    "code": "m12",
+    "name": "Magic 2012"
+  },
+  {
+    "code": "m13",
+    "name": "Magic 2013"
+  },
+  {
+    "code": "m14",
+    "name": "Magic 2014"
+  },
+  {
+    "code": "m15",
+    "name": "Magic 2015"
+  },
+  {
+    "code": "ori",
+    "name": "Magic Origins"
+  },
+  {
+    "code": "mom",
+    "name": "March of the Machine"
+  },
+  {
+    "code": "moc",
+    "name": "March of the Machine Commander"
+  },
+  {
+    "code": "spm",
+    "name": "Marvel's Spider-Man"
+  },
+  {
+    "code": "spe",
+    "name": "Marvel's Spider-Man Eternal"
+  },
+  {
+    "code": "msh",
+    "name": "Marvel Super Heroes"
+  },
+  {
+    "code": "msc",
+    "name": "Marvel Super Heroes Commander"
+  },
+  {
+    "code": "a25",
+    "name": "Masters 25"
+  },
+  {
+    "code": "me4",
+    "name": "Masters Edition IV"
+  },
+  {
+    "code": "mmq",
+    "name": "Mercadian Masques"
+  },
+  {
+    "code": "mic",
+    "name": "Midnight Hunt Commander"
+  },
+  {
+    "code": "mir",
+    "name": "Mirage"
+  },
+  {
+    "code": "mrd",
+    "name": "Mirrodin"
+  },
+  {
+    "code": "mbs",
+    "name": "Mirrodin Besieged"
+  },
+  {
+    "code": "mh1",
+    "name": "Modern Horizons"
+  },
+  {
+    "code": "mh2",
+    "name": "Modern Horizons 2"
+  },
+  {
+    "code": "mh3",
+    "name": "Modern Horizons 3"
+  },
+  {
+    "code": "mma",
+    "name": "Modern Masters"
+  },
+  {
+    "code": "mm2",
+    "name": "Modern Masters 2015"
+  },
+  {
+    "code": "mm3",
+    "name": "Modern Masters 2017"
+  },
+  {
+    "code": "mor",
+    "name": "Morningtide"
+  },
+  {
+    "code": "mkm",
+    "name": "Murders at Karlov Manor"
+  },
+  {
+    "code": "nem",
+    "name": "Nemesis"
+  },
+  {
+    "code": "nec",
+    "name": "Neon Dynasty Commander"
+  },
+  {
+    "code": "ncc",
+    "name": "New Capenna Commander"
+  },
+  {
+    "code": "nph",
+    "name": "New Phyrexia"
+  },
+  {
+    "code": "9ed",
+    "name": "Ninth Edition"
+  },
+  {
+    "code": "ogw",
+    "name": "Oath of the Gatewatch"
+  },
+  {
+    "code": "ody",
+    "name": "Odyssey"
+  },
+  {
+    "code": "ons",
+    "name": "Onslaught"
+  },
+  {
+    "code": "otj",
+    "name": "Outlaws of Thunder Junction"
+  },
+  {
+    "code": "one",
+    "name": "Phyrexia: All Will Be One"
+  },
+  {
+    "code": "plc",
+    "name": "Planar Chaos"
+  },
+  {
+    "code": "pls",
+    "name": "Planeshift"
+  },
+  {
+    "code": "pcy",
+    "name": "Prophecy"
+  },
+  {
+    "code": "rna",
+    "name": "Ravnica Allegiance"
+  },
+  {
+    "code": "rvr",
+    "name": "Ravnica Remastered"
+  },
+  {
+    "code": "rav",
+    "name": "Ravnica: City of Guilds"
+  },
+  {
+    "code": "rtr",
+    "name": "Return to Ravnica"
+  },
+  {
+    "code": "roe",
+    "name": "Rise of the Eldrazi"
+  },
+  {
+    "code": "rix",
+    "name": "Rivals of Ixalan"
+  },
+  {
+    "code": "sok",
+    "name": "Saviors of Kamigawa"
+  },
+  {
+    "code": "som",
+    "name": "Scars of Mirrodin"
+  },
+  {
+    "code": "scg",
+    "name": "Scourge"
+  },
+  {
+    "code": "sos",
+    "name": "Secrets of Strixhaven"
+  },
+  {
+    "code": "soc",
+    "name": "Secrets of Strixhaven Commander"
+  },
+  {
+    "code": "shm",
+    "name": "Shadowmoor"
+  },
+  {
+    "code": "soi",
+    "name": "Shadows over Innistrad"
+  },
+  {
+    "code": "ala",
+    "name": "Shards of Alara"
+  },
+  {
+    "code": "s99",
+    "name": "Starter 1999"
+  },
+  {
+    "code": "scd",
+    "name": "Starter Commander Decks"
+  },
+  {
+    "code": "snc",
+    "name": "Streets of New Capenna"
+  },
+  {
+    "code": "stx",
+    "name": "Strixhaven: School of Mages"
+  },
+  {
+    "code": "tstx",
+    "name": "Strixhaven: School of Mages Tokens"
+  },
+  {
+    "code": "sth",
+    "name": "Stronghold"
+  },
+  {
+    "code": "ltc",
+    "name": "Tales of Middle-earth Commander"
+  },
+  {
+    "code": "tdm",
+    "name": "Tarkir: Dragonstorm"
+  },
+  {
+    "code": "tdc",
+    "name": "Tarkir: Dragonstorm Commander"
+  },
+  {
+    "code": "tmt",
+    "name": "Teenage Mutant Ninja Turtles"
+  },
+  {
+    "code": "tmc",
+    "name": "Teenage Mutant Ninja Turtles Eternal"
+  },
+  {
+    "code": "tmp",
+    "name": "Tempest"
+  },
+  {
+    "code": "tpr",
+    "name": "Tempest Remastered"
+  },
+  {
+    "code": "10e",
+    "name": "Tenth Edition"
+  },
+  {
+    "code": "bro",
+    "name": "The Brothers' War"
+  },
+  {
+    "code": "ltr",
+    "name": "The Lord of the Rings: Tales of Middle-earth"
+  },
+  {
+    "code": "lci",
+    "name": "The Lost Caverns of Ixalan"
+  },
+  {
+    "code": "lcc",
+    "name": "The Lost Caverns of Ixalan Commander"
+  },
+  {
+    "code": "ths",
+    "name": "Theros"
+  },
+  {
+    "code": "thb",
+    "name": "Theros Beyond Death"
+  },
+  {
+    "code": "eld",
+    "name": "Throne of Eldraine"
+  },
+  {
+    "code": "tsp",
+    "name": "Time Spiral"
+  },
+  {
+    "code": "tsb",
+    "name": "Time Spiral Timeshifted"
+  },
+  {
+    "code": "tor",
+    "name": "Torment"
+  },
+  {
+    "code": "unf",
+    "name": "Unfinity"
+  },
+  {
+    "code": "ugl",
+    "name": "Unglued"
+  },
+  {
+    "code": "unh",
+    "name": "Unhinged"
+  },
+  {
+    "code": "unk",
+    "name": "Unknown Event"
+  },
+  {
+    "code": "und",
+    "name": "Unsanctioned"
+  },
+  {
+    "code": "ust",
+    "name": "Unstable"
+  },
+  {
+    "code": "uds",
+    "name": "Urza's Destiny"
+  },
+  {
+    "code": "ulg",
+    "name": "Urza's Legacy"
+  },
+  {
+    "code": "usg",
+    "name": "Urza's Saga"
+  },
+  {
+    "code": "vma",
+    "name": "Vintage Masters"
+  },
+  {
+    "code": "vis",
+    "name": "Visions"
+  },
+  {
+    "code": "war",
+    "name": "War of the Spark"
+  },
+  {
+    "code": "wth",
+    "name": "Weatherlight"
+  },
+  {
+    "code": "w16",
+    "name": "Welcome Deck 2016"
+  },
+  {
+    "code": "w17",
+    "name": "Welcome Deck 2017"
+  },
+  {
+    "code": "woe",
+    "name": "Wilds of Eldraine"
+  },
+  {
+    "code": "woc",
+    "name": "Wilds of Eldraine Commander"
+  },
+  {
+    "code": "wwk",
+    "name": "Worldwake"
+  },
+  {
+    "code": "zen",
+    "name": "Zendikar"
+  },
+  {
+    "code": "znr",
+    "name": "Zendikar Rising"
+  },
+  {
+    "code": "znc",
+    "name": "Zendikar Rising Commander"
+  }
+]

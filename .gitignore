@@ -486,3 +486,4 @@ $RECYCLE.BIN/
 /PROMPT-BACKEND.md
 /modelo.txt
 /schema.sql
+*.recebido.json

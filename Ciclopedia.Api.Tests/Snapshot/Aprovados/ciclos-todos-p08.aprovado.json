@@ -1,0 +1,2009 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-shm-allied-conspire",
+      "nome": {
+        "pt": "Mágicas com Conspirar de cores aliadas",
+        "en": "Allied Conspire Spells"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/2/72a656e7-9c1c-40b6-91fe-0098f72d8384.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cd273ef2-4aed-4c7e-8c97-fe8b1af9ce69.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fd93980-55f6-43a0-87db-5fa1203aa7b6.jpg",
+        "https://cards.scryfall.io/small/front/7/5/751e2700-6425-45b8-b026-8c78098f08b2.jpg",
+        "https://cards.scryfall.io/small/front/0/f/0fa3dd33-7240-4b32-b5ee-a67f24b42e4d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-allied-scarecrow",
+      "nome": {
+        "pt": "Espantalhos de cores aliadas",
+        "en": "Allied Scarecrows"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/4/44793043-82b4-415b-a9ab-d564fdbcd314.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4b46425f-516c-42f5-8df1-79af17d02a4a.jpg",
+        "https://cards.scryfall.io/small/front/3/4/3489ac0a-cbdb-43d5-be73-6cb65ae54a20.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5c7774fd-3460-46e3-9c9c-7aa70f2ff6d8.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61c5d86e-1ce1-4386-b70f-73b24351d6ae.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-allied-selfboost",
+      "nome": {
+        "pt": "Cartas que reforçam a si mesmas de cores aliadas",
+        "en": "Allied Self-Boosters"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/d/9d9574f6-40b3-4fe2-950c-234bc358ecf6.jpg",
+        "https://cards.scryfall.io/small/front/4/9/499f9987-87d8-4cd3-98c4-b6976c70739e.jpg",
+        "https://cards.scryfall.io/small/front/2/9/2964b501-5b7f-4225-9dd3-e7519bf34048.jpg",
+        "https://cards.scryfall.io/small/front/5/7/5720a5b2-60ca-49f9-83e8-b801471c92ea.jpg",
+        "https://cards.scryfall.io/small/front/4/6/46e23eae-7630-40db-b265-2fa00715878e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-basic-land-count",
+      "nome": {
+        "pt": "Cartas que contam terrenos básicos",
+        "en": "Basic Land Count Cards"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/6/f66dc28a-3d52-49cf-b1b3-0a1d335d0f5c.jpg",
+        "https://cards.scryfall.io/small/front/3/1/3194d88d-6f2c-47ed-ad9c-d55bb1858e79.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3504249-d226-4a9a-8855-69723cefaeff.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75021156-61af-4a85-8ac5-15cf18482140.jpg",
+        "https://cards.scryfall.io/small/front/2/9/293f7768-6279-4f26-979f-ea4e48095ae5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-cohort",
+      "nome": {
+        "pt": "Coortes",
+        "en": "Cohorts"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/5/c5c54ec5-2917-4acf-b56f-8273781477f6.jpg",
+        "https://cards.scryfall.io/small/front/c/a/caf9d87a-533c-4641-9738-e7b98d92b015.jpg",
+        "https://cards.scryfall.io/small/front/e/b/ebdef552-17d0-4b48-868e-058af02101be.jpg",
+        "https://cards.scryfall.io/small/front/8/f/8fcb1f26-9a2a-40bd-b291-4ef8ce375cdf.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8c17b102-a25d-4fff-8718-3bdd53092552.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-duo",
+      "nome": {
+        "pt": "Duplas",
+        "en": "Duos"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/2/32b70339-9918-4f7e-9cd0-d4ce36b65997.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d57ba0ce-0390-42fd-9473-2436fac53631.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f2fd4959-bfff-46dc-b568-b6d69ef8eac9.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9ccd4374-5339-4529-99f3-f7dcc939e874.jpg",
+        "https://cards.scryfall.io/small/front/a/c/ac93faba-8b40-48f4-b4eb-7c8677ed07e2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-hate-enhanced-spell",
+      "nome": {
+        "pt": "Mágicas de hate aprimoradas",
+        "en": "Enhanced Hoser Spells"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/6/c607ec00-2d44-485e-ad85-24c0c7a284f9.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e866d86-5bfa-473d-be17-d8f4aea70ddb.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b45bfb2-7c48-4da5-a0fd-29d353221814.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acf0cafc-ca14-4c1a-8237-565515a81dec.jpg",
+        "https://cards.scryfall.io/small/front/5/9/59b989b4-692c-4ccb-a290-0ff00abacba9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-hideaway-creature",
+      "nome": {
+        "pt": "Criaturas com Esconderijo",
+        "en": "Hideaway Creatures"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/d/5df7b710-d44c-4ebc-be5b-f81d697086c4.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e769b1b2-c2a9-4db1-bf1f-01863aa2cd0b.jpg",
+        "https://cards.scryfall.io/small/front/5/4/544fba3c-0db4-4ac3-ac70-ae9a5468ab5d.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bfcfec58-bfe4-4b04-80e3-ee11c44e91a7.jpg",
+        "https://cards.scryfall.io/small/front/5/3/537c39cc-44d3-4869-9e76-dd9c2c68ee90.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-initiate",
+      "nome": {
+        "pt": "Iniciados",
+        "en": "Initiates"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/b/9b6ae637-bdb7-4117-8539-e424159bad6f.jpg",
+        "https://cards.scryfall.io/small/front/2/8/28accc5f-63a5-47d0-b0e6-747aa0aa43e5.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16ecbed3-3a41-4823-8cd2-498daaaa0d4f.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c19dd557-dd49-450d-8446-71ce351d4f52.jpg",
+        "https://cards.scryfall.io/small/front/2/3/2330c78d-1655-4074-a650-27740be4cee1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-mentor",
+      "nome": {
+        "pt": "Mentores",
+        "en": "Mentors"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/e/be87e59d-422c-4dd7-8867-423e784830a2.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e8ae429d-c09d-4818-8eb8-7e1c97e4b0c9.jpg",
+        "https://cards.scryfall.io/small/front/1/4/140457ff-ee7d-48ec-8b91-ef5c2cc1ed74.jpg",
+        "https://cards.scryfall.io/small/front/6/3/6322a389-44cc-4a3d-bd39-93c156640f8e.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abe77862-516f-4eb2-9a41-0c6401d02843.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-monocolored-conspire",
+      "nome": {
+        "pt": "Mágicas com Conspirar monocolores",
+        "en": "Mono-Color Conspire Spells"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/e/eee9dce2-3d2c-4ac4-a61e-3e352b6d4557.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9dbd510a-d71f-4b0c-bc6c-e403f632cbdb.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b7796925-fe69-4019-82ab-7cb75760b045.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f01f9a0-f1d0-4241-a270-df4ed673d1fd.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1b7d043-5f52-4df6-8dcf-5174a5b0c9cc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-permanent-count",
+      "nome": {
+        "pt": "Cartas que contam permanentes",
+        "en": "Permanent Count Cards"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/f/7f9a0afa-50e6-4bce-b261-4559fd31295e.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90598bb2-d96c-4f74-864b-1947b7d39e58.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0dd88305-d57b-4e77-aec9-f0a3ace42c37.jpg",
+        "https://cards.scryfall.io/small/front/0/2/023562bf-da7d-486d-93fc-60353f55b8a7.jpg",
+        "https://cards.scryfall.io/small/front/b/6/b657ad23-e84b-4b53-a6b6-80f359624ab8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-r-persist",
+      "nome": {
+        "pt": "Criaturas com Persistir raras",
+        "en": "Rare Persist Creatures"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/1/119c24ba-4d1d-48ca-bc1c-ea0ed087de80.jpg",
+        "https://cards.scryfall.io/small/front/9/7/970adaaf-1534-4529-8da4-c4dcf7c08b7b.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6ff839e1-6f76-4a24-a87c-d4589b1abf66.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5b102dc6-d7ef-48dd-8b77-2ce43955f7fa.jpg",
+        "https://cards.scryfall.io/small/front/4/3/43aa7e35-55ee-4e02-a8aa-ea2b267055d1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-reflection",
+      "nome": {
+        "pt": "Reflexos",
+        "en": "Reflections"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/a/1a27ba4d-53af-427d-9e51-be04db077fac.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c3090b11-3df3-40bc-bd3c-27218c2e19e2.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b8cf8332-0ff2-40c5-980a-6f6be690fad0.jpg",
+        "https://cards.scryfall.io/small/front/2/7/275e118d-1d50-47ee-a2c9-76169ce372cf.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1fcf02eb-2aaa-4c22-a3b3-f57019664118.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-twobrid-spell",
+      "nome": {
+        "pt": "Mágicas twobrid",
+        "en": "Twobrid Spells"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/e/5e26bd0c-5ec7-4653-8e63-747157c20af1.jpg",
+        "https://cards.scryfall.io/small/front/d/8/d874f345-e623-4317-9aa7-66d14a011303.jpg",
+        "https://cards.scryfall.io/small/front/6/4/64ee0a93-0f6d-42be-bdca-1de5422d8d54.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a567b570-81e4-4068-929c-9ce406fe7474.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50cc1e47-3786-4ba9-b837-bf5b43323135.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-unblockable-enemy",
+      "nome": {
+        "pt": "Cartas de cores inimigas que não podem ser bloqueadas",
+        "en": "Unblockable Enemy-Color Cards"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/6/361dab9e-22f0-45e4-a793-aa6c97a96781.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b868da85-9d19-4407-a0c3-fc3b2b237cda.jpg",
+        "https://cards.scryfall.io/small/front/a/b/ab739d64-cdcd-4f07-9854-e067c37c4f41.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f36c7932-cc1e-4b1f-ae39-2f04b84bcddb.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cbe4af47-d913-4c19-a027-501e2c78758c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-wisps",
+      "nome": {
+        "pt": "Fogos-fátuos",
+        "en": "Wisps"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/e/bea1e2c4-1671-4322-b8ba-e4e1a879cf37.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0dca4f46-0aad-484f-b4ea-ed61a4fc1a89.jpg",
+        "https://cards.scryfall.io/small/front/5/2/52fd47e7-02c5-4f91-bb3b-697c4c53232a.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a65c81ff-fc5d-4191-93fb-52eb806457b7.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c33871f-0e6a-4616-b484-e79b1945255f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-witch",
+      "nome": {
+        "pt": "Bruxas",
+        "en": "Witches"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/e/7e776fe0-6574-4fca-91bd-eb6e7383e5be.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0ae8525-ce10-40bd-8980-a05fb81a0fac.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2a48062c-faac-4183-830f-919ab255b907.jpg",
+        "https://cards.scryfall.io/small/front/4/1/41d1a332-f950-4f56-9b1e-37c0954e72f6.jpg",
+        "https://cards.scryfall.io/small/front/c/4/c4ee564d-d663-4ed7-afbd-713e90ba5c50.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-charm",
+      "nome": {
+        "pt": "Charms",
+        "en": "Charms"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/4/74c9c315-1cf4-468e-a74a-b5f3be4a63a1.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08f33c8a-8e93-4296-964b-da132a854b3b.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9961562d-cad9-40e5-afae-3ebce77a2260.jpg",
+        "https://cards.scryfall.io/small/front/3/d/3dcdedb6-3c24-4a29-b9b9-27cc47d8ee56.jpg",
+        "https://cards.scryfall.io/small/front/7/8/784a5915-bc42-49d6-8a1b-45da7749f03a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-color-hate",
+      "nome": {
+        "pt": "Cartas de hate",
+        "en": "Hosers"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/b/9b00bbec-61d0-464c-bf82-4ecf5ddb3451.jpg",
+        "https://cards.scryfall.io/small/front/2/2/2201ade5-8add-49f2-8045-ae351aaf061c.jpg",
+        "https://cards.scryfall.io/small/front/c/8/c862769d-f8bd-4cb6-b2b2-816179795f8b.jpg",
+        "https://cards.scryfall.io/small/front/d/9/d9fbd4a8-c44c-42fc-b946-bdc7e20e1668.jpg",
+        "https://cards.scryfall.io/small/front/5/4/54772e15-d99d-4eec-ba8d-b9202a7e318b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-fixer",
+      "nome": {
+        "pt": "Cartas de ajuste de mana",
+        "en": "Fixers"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/c/9c74197a-367c-40a4-9eb5-6943490bba09.jpg",
+        "https://cards.scryfall.io/small/front/c/c/cc75ba0d-230e-4ca4-bb40-bd05af2a4457.jpg",
+        "https://cards.scryfall.io/small/front/2/9/29eb0e40-d184-423f-8484-ee288fda00cd.jpg",
+        "https://cards.scryfall.io/small/front/4/5/452abab0-cf23-4b9d-831a-7b9fa1fd582a.jpg",
+        "https://cards.scryfall.io/small/front/0/3/03757415-6b58-42d3-9452-a862e90647ee.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-hideaway",
+      "nome": {
+        "pt": "Cartas com Esconderijo",
+        "en": "Hideaway Cards"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/0/206c8529-56df-4ed9-97bc-6c9b5e2a04c4.jpg",
+        "https://cards.scryfall.io/small/front/8/5/859ed6fc-1f9a-428d-82d8-8e4b5bae6d5a.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c6e8d37-badd-4b9a-94e5-2d50ec78182c.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cd22723d-855f-4b31-827f-a4e388ebbc07.jpg",
+        "https://cards.scryfall.io/small/front/8/6/86fd3454-efe7-4feb-a6ad-069ae2fdbd18.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-hybrid-legend",
+      "nome": {
+        "pt": "Lendas híbridas",
+        "en": "Hybrid Legends"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/5/c5f9326a-2a41-45b3-97c3-548f0bdc0882.jpg",
+        "https://cards.scryfall.io/small/front/6/7/67c6aef6-d846-4e02-a5f9-6eb0b2212208.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f01f12e0-f354-43aa-9e2d-b59a99571a5f.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0dad61f-36cd-46af-82b7-a02e04efd676.jpg",
+        "https://cards.scryfall.io/small/front/6/3/636058c3-bacc-4a66-8988-832ab0cc9be6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-initiate",
+      "nome": {
+        "pt": "Iniciados",
+        "en": "Initiates"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/7/a7867f2d-e89d-429f-9ab8-5337b40b4d8d.jpg",
+        "https://cards.scryfall.io/small/front/6/7/67774a11-158b-437c-ac16-2d42fbb5c223.jpg",
+        "https://cards.scryfall.io/small/front/d/b/db94f2a9-53be-449e-8240-77f013cdd7e3.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e2e65a50-d2bc-43a0-a9d4-0e846d170f78.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c691f62-009b-4178-8e8b-d6e88229a282.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-leader",
+      "nome": {
+        "pt": "Líderes",
+        "en": "Leaders"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/e/ae25db8c-3d10-4196-b002-9d2aabd5f4de.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f9c69d75-651f-4b75-b65d-79999d2069f6.jpg",
+        "https://cards.scryfall.io/small/front/7/1/716a44b4-f6b0-4f14-a270-6442aed3251f.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee0a078d-045f-401b-a561-dcb1ad02bf62.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba4fa4c8-f09f-4d97-a7d1-1b93caf7d4f9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-r-shard-removal",
+      "nome": {
+        "pt": "Remoção de fragmento raras",
+        "en": "Rare Shard Removal"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/3/13798c8c-1aa5-4f95-979b-b971e73d715f.jpg",
+        "https://cards.scryfall.io/small/front/7/7/77e2ed9e-ee1d-440a-94b4-d4b17d30b800.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2daab74d-d66b-4164-aa19-24e8d5536f7d.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd7df727-50ea-4ea8-bdb9-d7ef16199d8a.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f892607-8672-4013-86e6-0779d0b726de.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-r-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor raro",
+        "en": "Rare Tricolored Cycle"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/4/2473d738-fe15-402a-ad24-0d6e5c4dfda3.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08886346-2405-47ee-997f-c0fb7776c783.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35b13b82-0650-48f2-9e42-3610b43e2e10.jpg",
+        "https://cards.scryfall.io/small/front/7/2/7206db10-e248-420d-bf92-4d57bc72da56.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba39154c-aace-4d55-a3ad-7c9eb717ed2b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-r-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores raro",
+        "en": "Rare Two-Color Cycle"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "rare",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/b/bba250e8-1ceb-40f5-95f1-fb00a2a723eb.jpg",
+        "https://cards.scryfall.io/small/front/a/f/af7ef030-7bae-4820-b51a-8fad57a8ff2f.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acef329c-61e6-41c1-8d89-ff2417949839.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c700eff3-138b-4d4c-ba36-58b98986168c.jpg",
+        "https://cards.scryfall.io/small/front/2/8/28d92b13-8b23-4c78-b690-c5d9ca835809.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-u-legend",
+      "nome": {
+        "pt": "Lendas incomuns",
+        "en": "Uncommon Legends"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/d/dd20f271-26c8-429f-a422-e7d95f3bda74.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7edb7a26-82be-4efd-9a5c-a3816e1ee2d6.jpg",
+        "https://cards.scryfall.io/small/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg",
+        "https://cards.scryfall.io/small/front/2/2/221ac34a-94ed-4c49-afad-b19cac541731.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-u-mno-henchman",
+      "nome": {
+        "pt": "Capangas de três símbolos coloridos distintos incomuns",
+        "en": "Uncommon Three-Color-Pip Henchmen"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/a/3ae69722-9cb9-4fb7-830f-a284d4a72027.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e23cdb0a-e114-47f8-aceb-c54c4683bbc5.jpg",
+        "https://cards.scryfall.io/small/front/0/1/0150d4c7-2c90-4a71-b2d3-3d9a0079fea1.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0f254bb-ec77-4147-ab9c-559bc7fba8cd.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99806615-2f4a-4fe4-82f8-83445ae93a97.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/4/d47ebf19-b3fa-48a2-851a-254d32b0305a.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg",
+        "https://cards.scryfall.io/small/front/9/1/916d3e31-3243-47b3-b7d2-ce9a6dd47aba.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg",
+        "https://cards.scryfall.io/small/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/6/76b6c35a-bb92-4ad3-8f85-88b9bafc6266.jpg",
+        "https://cards.scryfall.io/small/front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5b3dbb2-c090-4118-9e47-56c16202572c.jpg",
+        "https://cards.scryfall.io/small/front/6/0/605afac4-d2e5-4e68-97d2-3ac2ead5f3a9.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9fe237b8-c02c-41ea-9fc4-b771b91d2157.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-guest-lecturer",
+      "nome": {
+        "pt": "Professores convidados",
+        "en": "Guest Lecturers"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/9/09d1f048-f411-4677-a0dc-dbddd06fe694.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7bdabeba-0cfb-4953-b725-50a48164a044.jpg",
+        "https://cards.scryfall.io/small/front/9/0/909a52bc-53f6-4654-9db7-e8f48333d765.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acca1fd4-6384-460e-905f-118f01aa76ed.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc962e45-ab71-47e2-b736-644901ffe7d6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-two-color-prepare",
+      "nome": {
+        "pt": "Cartas de preparação de duas cores",
+        "en": "Two-Color Prepare Cards"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/3/c35a1c6f-1656-4619-9ab8-40044c857a7f.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb535433-f062-4c35-977e-2f896251b1d8.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7fddd17b-8282-408e-a319-7f0bb437c52e.jpg",
+        "https://cards.scryfall.io/small/front/1/5/159c2891-c1e2-4ec3-8c20-d6b97315dd1c.jpg",
+        "https://cards.scryfall.io/small/front/5/0/508e1dd7-edbd-4b76-90bc-ff58c55b58a3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-c-typal-boost",
+      "nome": {
+        "pt": "Reforços de tipo de criatura comuns",
+        "en": "Common Typal Boosts"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/7/37e2358c-211e-4d79-8120-88bb9e656cba.jpg",
+        "https://cards.scryfall.io/small/front/8/0/80dadecc-f1f1-44a2-8829-6c94aade73a0.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa90b7dc-fb90-411e-a762-06a800bae0cf.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e7379689-8e4f-4c23-9276-3510f70ba7ff.jpg",
+        "https://cards.scryfall.io/small/front/d/a/da3ac63b-8386-4175-9555-84c54566f5b4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-crazed-creature",
+      "nome": {
+        "pt": "Criaturas enlouquecidas",
+        "en": "Crazed Creatures"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/c/ec9e8653-13ae-446c-b341-85c9b3fa6ca8.jpg",
+        "https://cards.scryfall.io/small/front/e/b/eb0fadba-4205-47ce-b4cf-e0ff7308749b.jpg",
+        "https://cards.scryfall.io/small/front/f/e/febc9f63-a225-438d-b835-07a561ba91f5.jpg",
+        "https://cards.scryfall.io/small/front/5/1/5113c437-3276-4591-b95e-c2afb9d6329a.jpg",
+        "https://cards.scryfall.io/small/front/b/2/b2cc3b9d-4b32-4b2e-9027-876210ccf18e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-r-tdfc",
+      "nome": {
+        "pt": "Cartas de face dupla transformáveis raras",
+        "en": "Rare Transforming Double-Faced Cards"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/e/7e137566-5033-48e8-88ba-65e3821b3cec.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a32ce90d-9138-4aca-aa3c-a558dd16fad8.jpg",
+        "https://cards.scryfall.io/small/front/3/5/359d1b13-6156-43b0-a9a7-6bfff36c1a91.jpg",
+        "https://cards.scryfall.io/small/front/4/5/4570117d-c04b-4bdc-b804-21d49154721b.jpg",
+        "https://cards.scryfall.io/small/front/9/4/94c5f7fe-9ca6-4040-bf7c-062ab22e6a02.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-r-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores raro",
+        "en": "Rare Two-Color Cycle"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/90ced4fa-6509-4f7a-9da7-efc70de6f90c.jpg",
+        "https://cards.scryfall.io/small/front/c/6/c64077da-9e55-4ced-91f7-db478383172f.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c05da08d-8fac-47bc-80d8-78a80d1463d2.jpg",
+        "https://cards.scryfall.io/small/front/3/e/3ee3fc2b-c2e4-421d-ac1d-6a111bb44f44.jpg",
+        "https://cards.scryfall.io/small/front/6/3/634cedb6-8b00-4f4b-8790-541188955295.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-typal-lord",
+      "nome": {
+        "pt": "Lordes de tipo de criatura",
+        "en": "Typal Lords"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/e/fe162594-2332-4816-a9e1-57eb19b12651.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a6fc4db9-a29c-4f50-8e41-105b45af0be9.jpg",
+        "https://cards.scryfall.io/small/front/9/0/9039e8f6-5513-4307-a1b5-07209dc8e1c8.jpg",
+        "https://cards.scryfall.io/small/front/4/7/474895d8-1f2c-45bb-b721-4cf7c290eb23.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a20f5392-5cde-4326-a322-7463ec4b0515.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soi-vessel",
+      "nome": {
+        "pt": "Receptáculos",
+        "en": "Vessels"
+      },
+      "setCode": "soi",
+      "setName": "Shadows over Innistrad",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/4/f4051020-688c-473a-9a08-b62f0fd75675.jpg",
+        "https://cards.scryfall.io/small/front/b/4/b4596140-1113-4349-aabe-4e828ea574e8.jpg",
+        "https://cards.scryfall.io/small/front/8/1/81b44857-1edb-4de4-b646-917101faf881.jpg",
+        "https://cards.scryfall.io/small/front/8/1/81647b86-2c84-4a14-8d5a-919f7a5b8bc7.jpg",
+        "https://cards.scryfall.io/small/front/8/9/89533790-38c2-4b53-90fa-8abf8c1a6abb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-epic-sorcery",
+      "nome": {
+        "pt": "Feitiços com Épico",
+        "en": "Epic Sorceries"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/d/7dc7091e-0c98-434d-9190-dcab813d3e14.jpg",
+        "https://cards.scryfall.io/small/front/3/0/3067a9bd-991a-462d-862a-2518ae31c382.jpg",
+        "https://cards.scryfall.io/small/front/3/f/3f91f678-9d3a-4502-81a6-3e1676aa447a.jpg",
+        "https://cards.scryfall.io/small/front/6/0/606206c7-1a8a-46f4-b368-cf18e02f3df8.jpg",
+        "https://cards.scryfall.io/small/front/f/6/f64d9404-9685-495d-a591-63d6164a88a9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-flip-ascendant",
+      "nome": {
+        "pt": "Ascendentes flipáveis",
+        "en": "Flip Ascendants"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/2/42ba0e13-d20f-47f9-9c86-2b0b13c39ada.jpg",
+        "https://cards.scryfall.io/small/front/0/b/0b61d772-2d8b-4acf-9dd2-b2e8b03538c8.jpg",
+        "https://cards.scryfall.io/small/front/4/1/41004bdf-8e09-4b2c-9e9c-26c25eac9854.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84920a21-ee2a-41ac-a369-347633d10371.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d224c50f-8146-4c91-9401-04e5bd306d02.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-ghostlit-kami",
+      "nome": {
+        "pt": "Kami espectrais",
+        "en": "Ghostlit Kami"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/a/aa90c02d-3090-402e-b74b-fc0358953263.jpg",
+        "https://cards.scryfall.io/small/front/0/4/042b7666-8c58-48e5-8ec3-754611700e75.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0d3cc092-b673-4f4e-b9a8-8e60ff562dbd.jpg",
+        "https://cards.scryfall.io/small/front/4/2/4280a08a-90fe-445e-b49d-1a3b13d3c6e9.jpg",
+        "https://cards.scryfall.io/small/front/f/4/f4becdbb-9089-4c54-a681-6510d90cc99e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-legendary-kirin",
+      "nome": {
+        "pt": "Kirin lendários",
+        "en": "Legendary Kirin"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/0/003e99a0-2caa-407b-be40-92ec17836eb3.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42aa0d70-8d66-47aa-9228-25dcdb4e7dad.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c79e7a4c-e0e7-42ac-b125-1db2f3d9325c.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d425562-3f0f-4aa3-a761-48ba445b8380.jpg",
+        "https://cards.scryfall.io/small/front/1/d/1d7fe65e-81b1-4e69-913a-25fc99d96d81.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-maro-creature",
+      "nome": {
+        "pt": "Criaturas Maro",
+        "en": "Maro Creatures"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/b/3b3351bb-5c4e-498b-b6c9-94f571baffd5.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e56de23d-7281-42f9-afce-7a81438dae5d.jpg",
+        "https://cards.scryfall.io/small/front/7/5/752f8672-1c37-4ab2-b290-fe3147784475.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d2fa85ea-f5d5-4be3-a874-ce246c3e4245.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2c4625b7-c8b1-4fdf-af9f-935313436b35.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-maro-spell",
+      "nome": {
+        "pt": "Mágicas Maro",
+        "en": "Maro Spells"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/5/354af7fc-fd15-4209-b3e8-8729a401b6a6.jpg",
+        "https://cards.scryfall.io/small/front/b/5/b5217d17-3667-46c6-8fba-763197fb2970.jpg",
+        "https://cards.scryfall.io/small/front/4/f/4fe4bb8d-bed8-4373-af9d-9332de910e06.jpg",
+        "https://cards.scryfall.io/small/front/4/4/44cab92a-54d8-496c-8a97-7f3448f5b1e9.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b7512d74-4330-4de7-9c0c-4bb7f37f6066.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-onna",
+      "nome": {
+        "pt": "Onna",
+        "en": "Onna"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/d/bd7ecd0c-9cfb-4cf3-be62-d949b58b19a4.jpg",
+        "https://cards.scryfall.io/small/front/d/a/dafb963c-18a5-4770-afb9-0121c614de40.jpg",
+        "https://cards.scryfall.io/small/front/4/e/4eed13fd-68be-4bc3-af6a-d88baaf9c98d.jpg",
+        "https://cards.scryfall.io/small/front/6/3/63c6e1cd-e25d-41ff-a918-c495998376d8.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ceaacab4-f13b-4189-ac78-89fc4cdbaa55.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-shinen",
+      "nome": {
+        "pt": "Shinen",
+        "en": "Shinen"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/4/64cd3ee0-d893-4346-98b6-7d7896ad7663.jpg",
+        "https://cards.scryfall.io/small/front/6/7/67cdad5d-5979-4bbd-90a4-00173d23707b.jpg",
+        "https://cards.scryfall.io/small/front/7/6/762499b4-4b4f-456e-8a03-2de300b2db5e.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66c05acc-7cb2-4a06-9e6f-cb9419298385.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a77d9516-7275-40df-8989-418933671263.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sok-upkeep-rescue",
+      "nome": {
+        "pt": "Cartas de resgate na manutenção",
+        "en": "Upkeep Rescue Cards"
+      },
+      "setCode": "sok",
+      "setName": "Saviors of Kamigawa",
+      "year": 2005,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/e/fe47bbc5-6f7f-4135-9e83-9e2a428c97f5.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee63cba4-ab12-4adb-8463-d42edbf5794d.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0da4b1bf-eef5-4a86-a861-be448845a743.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70bf61b5-cb7e-4303-a6b4-4abc8332fd58.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47c63065-6051-4193-8457-713a8a800393.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-1mv-combat-trick",
+      "nome": {
+        "pt": "Truques de combate de uma mana",
+        "en": "One-Mana Combat Tricks"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/d/6d745f35-944a-4157-a351-baa06f67b725.jpg",
+        "https://cards.scryfall.io/small/front/4/e/4e934192-2ea3-48fe-a2a9-42c2ee9b22f7.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0f82007-99f6-4c6c-8182-ee631c33531f.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b505c78-5dbd-483d-92bb-5144060e962f.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b059cca0-2373-428b-a3a6-c8be5523c96f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-c-metalcraft",
+      "nome": {
+        "pt": "Cartas com Metalurgia comuns",
+        "en": "Common Metalcraft Cards"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/f/efbf5ff1-6539-4116-ad4f-ce412ae20640.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffbc2a26-32f1-4d9c-8ee7-74698f64dce0.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9d3386e4-bbd6-4756-b29d-f55619e98d0d.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acd124bb-1ed1-469c-8527-d7261ea720b9.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9948e4c-d583-4fde-a305-df926cf00199.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/a/0a742da4-638d-4888-94f1-db2f4ada9f94.jpg",
+        "https://cards.scryfall.io/small/front/6/6/6656b6d1-1c92-4da4-8afb-36f11610b0b4.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b608c28-18cc-47d6-861e-2fd783aa3ade.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7ffe86e1-ad47-4ccb-aa55-119dc681d370.jpg",
+        "https://cards.scryfall.io/small/front/7/9/792e2aed-ce6e-4fa1-a31c-a4574e5cf1f5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-replica",
+      "nome": {
+        "pt": "Réplicas",
+        "en": "Replicas"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/2/02745a0a-9872-4c30-a25d-61695c5fa9cc.jpg",
+        "https://cards.scryfall.io/small/front/4/8/480311ae-b9af-4fb7-881b-35566598cf07.jpg",
+        "https://cards.scryfall.io/small/front/4/e/4e32d5a8-0916-4728-9cb2-3903262bf873.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7caa3ce3-15a9-40ca-ad45-baff0f276483.jpg",
+        "https://cards.scryfall.io/small/front/3/2/32885a6c-b293-405f-9f2e-9e0dd7d1cb8c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-smith",
+      "nome": {
+        "pt": "Ferreiros",
+        "en": "Smiths"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/3/13429b63-085c-4c78-9ce3-247db5841b9d.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08e25713-05ea-4eed-aa7f-5ca4e57a8152.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b8e531ab-29ed-4e54-ae9c-681a220666ad.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee86cfc8-9faa-474c-90a9-5405f3f6037c.jpg",
+        "https://cards.scryfall.io/small/front/2/8/28e5dcac-0d59-4bcc-8a0e-036cc23065b5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-spellbomb",
+      "nome": {
+        "pt": "Spellbombs",
+        "en": "Spellbombs"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/f/0fa09e06-08fd-4ecd-83fe-f0e0856547a5.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9d93378e-1de2-4954-9458-dd3306f2996e.jpg",
+        "https://cards.scryfall.io/small/front/6/0/603d217b-6375-46fc-992a-8dbd779da1e5.jpg",
+        "https://cards.scryfall.io/small/front/9/1/91e7faa4-160e-47d9-a9a1-5928d9d2b5e4.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9a29832-8630-498a-9ac3-bc709a6dc95d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-trigon",
+      "nome": {
+        "pt": "Trígonos",
+        "en": "Trigons"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/26e215e0-836c-4b37-8f9a-9093a535bff1.jpg",
+        "https://cards.scryfall.io/small/front/b/e/be409a80-846c-4883-8aee-c2e3f973fc0f.jpg",
+        "https://cards.scryfall.io/small/front/2/4/241142e0-3a79-4bce-8535-18ae7e392f5e.jpg",
+        "https://cards.scryfall.io/small/front/1/1/1135f3b7-8c6b-47ff-b895-b7127836b0bf.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f8da37ba-52e3-417e-8d7b-6c3e060552a4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-vanilla-creature",
+      "nome": {
+        "pt": "Criaturas sem habilidade",
+        "en": "Vanilla Creatures"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/5/356c5e6a-c0bd-43f7-bc84-a6ae8718a7a2.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e83a74c4-026e-4419-9dde-3b044ef507a0.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e2a0410f-95c5-49bf-856d-dea796c96e3b.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca4d9198-52a7-4dfe-8f7f-4fa6e19a2479.jpg",
+        "https://cards.scryfall.io/small/front/4/a/4a2e5279-f28c-4a78-9f8a-16c9f72f8d38.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sorcery-magus",
+      "nome": {
+        "pt": "Magi",
+        "en": "Magi"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/6/e63074e4-2c4c-411c-b320-c90d3a4a96d0.jpg",
+        "https://cards.scryfall.io/small/front/3/4/34a0d8a1-8564-4d4a-9390-06a06312e668.jpg",
+        "https://cards.scryfall.io/small/front/2/4/24c41068-59d8-4ef4-aae4-a93b0a9ee19e.jpg",
+        "https://cards.scryfall.io/small/front/0/e/0e952dd9-ef09-40f0-993f-eb3a1516616a.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a93e5fa9-cfe3-487b-af77-0dbf6c68ee04.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-a-a-b-b",
+      "nome": {
+        "pt": "Cartas de custo AABB",
+        "en": "AABB Cost Cards"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/0/40075e3f-58b3-47fd-8fbe-4b301e9ce7a1.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee84b04d-78fc-416f-9166-72e5417c3e17.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea008094-d995-4740-9b39-c61049356c55.jpg",
+        "https://cards.scryfall.io/small/front/d/7/d7cb1af2-0302-46ff-8303-ae9d07541a01.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2a3cba55-3fae-4d45-ae03-4d662ec13718.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-charm",
+      "nome": {
+        "pt": "Charms",
+        "en": "Charms"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/f/5fe70295-e550-4577-a341-dab6c25aabfd.jpg",
+        "https://cards.scryfall.io/small/front/3/e/3eb73579-f1c6-4762-81d2-9568ab501fac.jpg",
+        "https://cards.scryfall.io/small/front/8/f/8f6c2a5e-fe13-407c-aadd-c9caf2884ff1.jpg",
+        "https://cards.scryfall.io/small/front/3/1/318486e0-f255-40f5-8150-dc272eec9d7d.jpg",
+        "https://cards.scryfall.io/small/front/2/5/254437f7-7a8a-4b11-9cea-e8e7ea23c59e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-dragon",
+      "nome": {
+        "pt": "Dragões",
+        "en": "Dragons"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/1/71a6701f-40f1-43ef-bff5-a5907fd67cd6.jpg",
+        "https://cards.scryfall.io/small/front/1/7/1742c9cd-5ba0-4335-9999-acc7f9d4f73c.jpg",
+        "https://cards.scryfall.io/small/front/7/6/767ff9fa-4e7f-421a-b911-45186b520ae1.jpg",
+        "https://cards.scryfall.io/small/front/0/1/015afe31-af3c-4c9b-9997-d7c33b915a33.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-emeritus",
+      "nome": {
+        "pt": "Eméritos",
+        "en": "Emeriti"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/8/9869a753-5e41-4098-ab41-e75b4396ec50.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75961d36-acf6-425f-9698-0bf52af74f31.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7eb9e83d-515d-4911-a06b-9982200277b2.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f58dba4f-1abb-47a3-a684-29c32bab95c0.jpg",
+        "https://cards.scryfall.io/small/front/a/c/ac095763-6f4e-4d4e-9c99-414646368f8d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-lesson",
+      "nome": {
+        "pt": "Lições",
+        "en": "Lessons"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9ebc4ecf-2fa2-4ab8-afde-3b91cf5eadb6.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d7086a7-dc42-468a-a2cf-a6f89030f947.jpg",
+        "https://cards.scryfall.io/small/front/f/4/f4ab2d9b-c73d-478d-aac7-4d3bb24296d2.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d01fe6e9-49ee-4708-833e-75cd5a9f167c.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abe8332f-c76e-44e2-9427-d1228453abec.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-mascot",
+      "nome": {
+        "pt": "Mascotes",
+        "en": "Mascots"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/d/6d4a2f39-0e1e-4076-815a-2676a09a1aab.jpg",
+        "https://cards.scryfall.io/small/front/1/2/123f1fde-d8de-4640-baa1-bb3781713168.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c507eb1c-48e9-4d28-bb2d-71f2a9df9ab0.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cf5b19e3-eed1-4b36-9756-660ffb3baa08.jpg",
+        "https://cards.scryfall.io/small/front/d/8/d882beb9-6766-4818-afbb-f6fd7a2d5b70.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-mono-u-legend",
+      "nome": {
+        "pt": "Lendas monocolores incomuns",
+        "en": "Mono-Color Uncommon Legends"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/2/d2ef31b4-24fa-4443-9f05-c8e99c3522e5.jpg",
+        "https://cards.scryfall.io/small/front/0/1/010ed379-63f5-452c-9cd4-00d51647c0e3.jpg",
+        "https://cards.scryfall.io/small/front/6/1/6168b472-0930-4db5-9920-407340b99050.jpg",
+        "https://cards.scryfall.io/small/front/9/4/949ad3ff-9e80-493c-a3ae-146b919bfcd7.jpg",
+        "https://cards.scryfall.io/small/front/3/6/3654416d-8558-4af2-9e10-18dbc8f2b376.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-r-2c-legend",
+      "nome": {
+        "pt": "Lendas de duas cores raras",
+        "en": "Rare Two-Color Legends"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/2/6261e89a-dbf1-481a-823e-6bb00be57195.jpg",
+        "https://cards.scryfall.io/small/front/f/d/fd80a87d-35d3-4ad1-8172-c85e93032d1d.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75f89c36-c81d-4580-9a5c-218fed0c5c9a.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bdbf507-6fd7-49f6-b437-8f2ce2d0eb0f.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f588fa50-7cc5-41ba-90df-2d252eb5c785.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-student",
+      "nome": {
+        "pt": "Estudantes",
+        "en": "Students"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/7/77285d12-e658-4eb3-ba13-ff202afab9c8.jpg",
+        "https://cards.scryfall.io/small/front/6/7/676ba521-66e4-42cf-a315-70d03cb7334e.jpg",
+        "https://cards.scryfall.io/small/front/1/7/173157aa-712d-44f2-89ba-dd2511a07f26.jpg",
+        "https://cards.scryfall.io/small/front/7/1/7120e71b-2976-451b-89a7-a1665dc6fb6b.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0bcb638-c3c8-4973-9537-5c471f43f34f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spe-c-creature",
+      "nome": {
+        "pt": "Criaturas comuns",
+        "en": "Common Creatures"
+      },
+      "setCode": "spe",
+      "setName": "Marvel's Spider-Man Eternal",
+      "year": 2025,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/8/38d3b35d-3ae7-4f41-879f-e05146112b24.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0c28edfe-8b30-41b6-889b-c42d5eca778b.jpg",
+        "https://cards.scryfall.io/small/front/6/a/6a79e848-ca3e-48d6-8522-f564f6f3e908.jpg",
+        "https://cards.scryfall.io/small/front/5/8/58bd0a52-3e71-4059-b1c5-b3b3e3e99cfd.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5dbd3de-4ddd-4243-904d-0cedb4545729.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spe-face-legend",
+      "nome": {
+        "pt": "Lendas principais",
+        "en": "Face Legends"
+      },
+      "setCode": "spe",
+      "setName": "Marvel's Spider-Man Eternal",
+      "year": 2025,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg",
+        "https://cards.scryfall.io/small/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg",
+        "https://cards.scryfall.io/small/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spe-u-legend",
+      "nome": {
+        "pt": "Lendas incomuns",
+        "en": "Uncommon Legends"
+      },
+      "setCode": "spe",
+      "setName": "Marvel's Spider-Man Eternal",
+      "year": 2025,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/6/46734558-4af4-4773-8c13-59e110bacae9.jpg",
+        "https://cards.scryfall.io/small/front/2/6/26ea86d7-34f8-4358-8fdf-a18e53397755.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fa7a8dc-67b3-4f96-af6e-98bb0a052d92.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88ede451-65c2-4169-b7a1-34edfc4e92ce.jpg",
+        "https://cards.scryfall.io/small/front/1/6/169fbdcd-5a08-4410-b7d4-fe04ad7891cc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-c-hybrid",
+      "nome": {
+        "pt": "Cartas híbridas comuns",
+        "en": "Common Hybrids"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/3/43790471-6ec8-4c1d-b6d3-74c6cdf8ce43.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5cbb580-cd02-4c60-acb7-b7ed1f1fce59.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0e3b660-d391-454b-ba57-bff4ddcf27b7.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a268ad73-9a1f-47d9-9a85-a4669a769c3d.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99223677-b8a5-48f1-8009-e8475eada7db.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-color-coded-artifact",
+      "nome": {
+        "pt": "Artefatos codificados por cor",
+        "en": "Color-Coded Artifacts"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/f/7f927f72-fc9b-444f-9e0e-78a5e8e7bcaa.jpg",
+        "https://cards.scryfall.io/small/front/7/6/7675e91f-dba7-4e64-a7ff-1dd56665a4cc.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2495f477-b88c-4938-a86a-f72c3c861188.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f2c74f5-1cfe-4918-a86b-0d58ac8b7469.jpg",
+        "https://cards.scryfall.io/small/front/9/6/96f869f7-db88-4580-82b7-8749a55e525c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-r-hybrid",
+      "nome": {
+        "pt": "Cartas híbridas raras",
+        "en": "Rare Hybrids"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "rare",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/7/178345f7-8ccd-4e47-80f4-5bd31bab6655.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bc9b2a76-3cce-4fd0-a4ef-932747cb11b2.jpg",
+        "https://cards.scryfall.io/small/front/6/a/6a21c0ff-b51a-4946-9737-7872a7eef97b.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e82d3f71-8404-40e7-b7fa-35713d1b384e.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fbce72f-e9a1-4d9f-b9b3-24dbafeef841.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-saga",
+      "nome": {
+        "pt": "Sagas",
+        "en": "Sagas"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/1/a10a7da7-d9cb-495a-9c9f-205d355c390d.jpg",
+        "https://cards.scryfall.io/small/front/9/7/976432b3-bc17-4edb-86d6-00fd1baf9670.jpg",
+        "https://cards.scryfall.io/small/front/6/9/690f1f31-f8c5-4336-9ec9-72ff761e3adc.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d72d867-6ed2-4900-a8ae-9d86f581ce32.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0c18ffe-a2b9-40df-a6b4-a9381e6dc467.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-tmdfc",
+      "nome": {
+        "pt": "Cartas de face dupla modais transformáveis",
+        "en": "Transforming Modal Double-Faced Cards"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3455651-e643-445e-9489-51e4e24fca4c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-u-hybrid",
+      "nome": {
+        "pt": "Cartas híbridas incomuns",
+        "en": "Uncommon Hybrids"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/b/2b54d4a5-634f-4ae3-b592-0dc527f60d56.jpg",
+        "https://cards.scryfall.io/small/front/7/4/741f5373-b51a-421a-9a74-326f0575c99b.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e29281be-e722-4149-93a0-6dd3f0f64253.jpg",
+        "https://cards.scryfall.io/small/front/0/1/01f1900e-b10f-47dd-8b3d-6913fa661186.jpg",
+        "https://cards.scryfall.io/small/front/f/6/f668817c-1cab-44c5-b6a8-95113e480d5e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sth-allied-sliver",
+      "nome": {
+        "pt": "Slivers de cores aliadas",
+        "en": "Allied Slivers"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2015,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/0/a0c7f341-c61e-491d-850a-221c6a57ac64.jpg",
+        "https://cards.scryfall.io/small/front/0/9/097d513b-23e9-49a5-aa14-a381a3018cec.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1e224cfb-5bc1-490c-ab1e-f5405dc2fa0b.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0b3ecf1-5c00-4aa0-92fd-54829495a3cf.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bb97644-be16-4d14-bebd-51894772b77b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sth-licid",
+      "nome": {
+        "pt": "Licids",
+        "en": "Licids"
+      },
+      "setCode": "sth",
+      "setName": "Stronghold",
+      "year": 1998,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/155fc239-c2eb-41cc-9a0a-2414da3c3d7b.jpg",
+        "https://cards.scryfall.io/small/front/0/1/0148f3ca-4dba-4408-86d0-1190c387ee69.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c12c6548-20e6-4697-ba26-e711590f9e28.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d5e50a1d-b9f5-4a03-a1c2-ca45ace53a52.jpg",
+        "https://cards.scryfall.io/small/front/d/a/da7f3e0b-0600-4451-b621-e40c902a16cb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sth-wall",
+      "nome": {
+        "pt": "Muralhas",
+        "en": "Walls"
+      },
+      "setCode": "sth",
+      "setName": "Stronghold",
+      "year": 1998,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/4/94b05805-e2af-4048-b7c7-1dbd188ba0f6.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4638d815-fb86-490c-84d6-777a1c6131d6.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5b8d9a2-91d7-4172-b778-b5dc3ac28abe.jpg",
+        "https://cards.scryfall.io/small/front/0/b/0bb37bcd-0bbd-4f3f-9623-803885750344.jpg",
+        "https://cards.scryfall.io/small/front/d/f/df901113-e273-4fe0-a264-8e9e26e70905.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-a-a-b-b",
+      "nome": {
+        "pt": "Cartas de custo AABB",
+        "en": "AABB Cost Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/a/7aa0e762-0fec-4f6b-b3d7-ad8295bf557d.jpg",
+        "https://cards.scryfall.io/small/front/6/4/64795a8b-8cf2-436e-8f95-9e8bb40c0d7d.jpg",
+        "https://cards.scryfall.io/small/front/5/5/5516e81e-16ea-411c-9df0-ed3b03670220.jpg",
+        "https://cards.scryfall.io/small/front/e/3/e3ca9ff7-0dcf-4ecc-879c-957d290ad7f5.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c965cbe3-50e5-41bb-bdb9-e65d97aab716.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-c-2c-creature",
+      "nome": {
+        "pt": "Criaturas de duas cores comuns",
+        "en": "Common Two-Color Creatures"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/e/be88355e-c986-4b69-93b4-0abf04916e86.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c64e954-adfc-40a2-a3b2-85f1b4626976.jpg",
+        "https://cards.scryfall.io/small/front/b/4/b41a35ef-dae1-4534-a12a-d3951b285273.jpg",
+        "https://cards.scryfall.io/small/front/f/7/f74223e1-b66b-42fa-aaac-001f5dab2aac.jpg",
+        "https://cards.scryfall.io/small/front/3/e/3e35e9ba-a10e-4926-a7a6-3a65efc2a730.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-c-2c-noncreature",
+      "nome": {
+        "pt": "Cartas que não são criatura de duas cores comuns",
+        "en": "Common Two-Color Noncreature Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/4/8468417d-7ef5-43e0-9190-e88f3eed9e82.jpg",
+        "https://cards.scryfall.io/small/front/b/a/bac1f45e-1884-490e-a94f-f7d312f0e229.jpg",
+        "https://cards.scryfall.io/small/front/4/3/4331a7a6-e98e-4517-b0f9-ace379426a94.jpg",
+        "https://cards.scryfall.io/small/front/e/4/e400c9b7-c789-49dd-9f72-b9d1df03fcca.jpg",
+        "https://cards.scryfall.io/small/front/8/4/840600a9-3e78-48a6-b75b-860446b82c1b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-c-hybrid-spell",
+      "nome": {
+        "pt": "Mágicas híbridas comuns",
+        "en": "Common Hybrid Spells"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/e/7e937830-3804-44e8-b9d0-3e5f5cf39eab.jpg",
+        "https://cards.scryfall.io/small/front/b/b/bbf97a71-485e-4d47-98de-bdf6f6dae0c2.jpg",
+        "https://cards.scryfall.io/small/front/3/d/3d548d5a-1dd7-448a-8483-249572e08c47.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa7fbb9b-50a8-4d18-a667-fe965468ca16.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c59a249f-35ed-447a-845b-32ba5a53124e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-command",
+      "nome": {
+        "pt": "Comandos",
+        "en": "Commands"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/4/e4f0885f-1049-4a19-853d-f4e6d4bec29e.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5c55f533-9d31-4ad1-b336-927aba6e74d6.jpg",
+        "https://cards.scryfall.io/small/front/3/7/372d0c0b-439c-413f-aac4-5174c75aadb0.jpg",
+        "https://cards.scryfall.io/small/front/b/6/b673dfb7-e384-4586-8326-ae6f23edfe78.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0d68dee5-56ff-45bb-a37e-9e2dfc07c5a7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-dean",
+      "nome": {
+        "pt": "Reitores",
+        "en": "Deans"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/b/5bd9b5cf-f018-48af-a081-995ce8ecc539.jpg",
+        "https://cards.scryfall.io/small/front/9/3/938cee8f-ac2c-49a5-9ff7-1367d0edfabe.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b45dc40-6827-46a7-a9b7-802be698d053.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8cfd0887-0c83-4b33-a85e-8b8ec5bf758d.jpg",
+        "https://cards.scryfall.io/small/front/6/5/65008352-bc7e-40b2-a832-b46813e5dc4c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-double-keyword",
+      "nome": {
+        "pt": "Ciclo em dobro de palavra-chave",
+        "en": "Double Keyword Cycle"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/3/d3350367-42bd-44af-be13-ad31c002f8ac.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c1cb483f-c567-4cfd-9fe8-1503e7b40542.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c0cf2c4-723e-46c4-b2aa-4c957177209a.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a38329f1-af6e-47b8-86e4-f2a39e1edbf8.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70c2ef30-0db5-4ef5-999c-7ffa48769421.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-dragon-founder",
+      "nome": {
+        "pt": "Dragões fundadores",
+        "en": "Dragon Founders"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/b/ab701909-83d6-4d39-9a84-e6a9b2cb38d6.jpg",
+        "https://cards.scryfall.io/small/front/0/4/04ea9067-ad50-4c43-ae4d-3f66890cd898.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06c9158c-064b-4d12-b860-d2c1450d1897.jpg",
+        "https://cards.scryfall.io/small/front/3/b/3bd62ee4-e654-44ba-a650-889782cc9ac3.jpg",
+        "https://cards.scryfall.io/small/front/9/3/93f786a2-a7b7-4f9e-92e8-9a6a11efe290.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-hhhh",
+      "nome": {
+        "pt": "Cartas de quatro símbolos híbridos",
+        "en": "Four-Hybrid Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/4/a46d64ec-aca4-428e-bce6-66cd755c8cc3.jpg",
+        "https://cards.scryfall.io/small/front/a/8/a8ec9be6-c8ad-4a82-8253-c49cdb9443ba.jpg",
+        "https://cards.scryfall.io/small/front/7/4/7473db42-905b-4fda-af8c-fd24d906b642.jpg",
+        "https://cards.scryfall.io/small/front/7/6/76fc5cd2-fbb0-4d13-9089-0292b356de48.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c2f18828-ade7-4b99-97b2-e34bc2fdb68c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-m-college-spell",
+      "nome": {
+        "pt": "Mágicas de faculdade míticas",
+        "en": "Mythic College Spells"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/1/0141312f-4b68-4c56-b1dc-5b7e6afbb96c.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd8deecf-eded-418b-ac4c-5c3e8f54e86d.jpg",
+        "https://cards.scryfall.io/small/front/9/8/98b56823-0076-49cc-b5aa-4accb8e2782e.jpg",
+        "https://cards.scryfall.io/small/front/2/7/27c914a3-2294-4feb-9450-c012cfd307a6.jpg",
+        "https://cards.scryfall.io/small/front/f/7/f74120ce-9f11-449f-bb72-04fe2a27a9f6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-m-mdfc",
+      "nome": {
+        "pt": "Cartas de face dupla modais míticas",
+        "en": "Mythic Modal Double-Faced Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/a/ba09360a-067e-48a5-bdc5-a19fd066a785.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e4e0f81-f92b-4a3a-bb29-adcc3de211b4.jpg",
+        "https://cards.scryfall.io/small/front/d/7/d7148d24-373e-4485-860b-c3429c2337f2.jpg",
+        "https://cards.scryfall.io/small/front/1/8/18c16872-3675-4a4d-962a-2e17ad6f3886.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c204b7ca-0904-40fa-b20c-92400fae20b8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-mastery",
+      "nome": {
+        "pt": "Maestrias",
+        "en": "Masteries"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/b/3b6be019-29b9-4c81-9899-aefeaf9cc977.jpg",
+        "https://cards.scryfall.io/small/front/2/3/2386d020-a9ae-4d54-b5e4-f2cb5a7298cc.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35f1a6ba-e46f-44fb-93f4-fb883d677b36.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f824caf-b32c-442a-8631-887831a57360.jpg",
+        "https://cards.scryfall.io/small/front/1/9/197455e5-7929-47b8-ad00-8d3918949eb7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-pledgemage",
+      "nome": {
+        "pt": "Magos juramentados",
+        "en": "Pledgemages"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/9/79b88b38-6b5a-4a89-80ca-add79c11e8b9.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a3f64ad2-4041-421d-baa2-206cedcecf0e.jpg",
+        "https://cards.scryfall.io/small/front/4/0/404b4c7b-5d40-4ad1-bd40-3da1d08f5c78.jpg",
+        "https://cards.scryfall.io/small/front/0/7/07633b7f-4150-458b-89c3-d05dc0e3c4bd.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a6cc6914-2dcb-411d-90a5-01853ff2d5b8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-r-learner",
+      "nome": {
+        "pt": "Aprendizes raros",
+        "en": "Rare Learners"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/b/ab7c80d3-3e0c-4510-9ed0-bb9fe39d838f.jpg",
+        "https://cards.scryfall.io/small/front/3/1/31d82f7a-64f1-463f-bb6b-936c3e49bf2b.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e7006f43-0b10-4693-b06f-e7cf86ab4129.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4dd6cb53-3c82-4ac3-be1e-311322729198.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a32338e8-1f6a-49b9-bd93-26578adab6b3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-r-lesson",
+      "nome": {
+        "pt": "Lições raras",
+        "en": "Rare Lessons"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/5/05521edf-f47f-4e7a-aec5-cdc4ae7368c2.jpg",
+        "https://cards.scryfall.io/small/front/9/6/967148b1-2bb6-4bc0-95e6-c45fcf99afd2.jpg",
+        "https://cards.scryfall.io/small/front/e/1/e1951763-be97-400c-aa95-6b101f47bddf.jpg",
+        "https://cards.scryfall.io/small/front/9/8/98739789-80b5-4224-a2e4-09e00654aa9d.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8be52d88-f430-4437-a0d3-590c2947c838.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-r-mdfc",
+      "nome": {
+        "pt": "Cartas de face dupla modais raras",
+        "en": "Rare Modal Double-Faced Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/d/0dba25e3-2b4f-45d4-965f-3834bcb359ee.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8982ff88-8595-4363-8cde-6e87fb57a2d8.jpg",
+        "https://cards.scryfall.io/small/front/d/9/d9131fc3-018a-4975-8795-47be3956160d.jpg",
+        "https://cards.scryfall.io/small/front/8/7/87463b68-3642-41c7-a11c-67d524759b60.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aaa1e6be-08cc-4ccc-b2de-3511613e4fd0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-student",
+      "nome": {
+        "pt": "Estudantes",
+        "en": "Students"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/3/23ef4f09-2aa1-4a03-b2e2-66d1522f1e46.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06c55ef1-8e62-4d43-bd4c-b2c3c5203338.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acb8f24d-8d1d-48aa-a534-238e969a474c.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0ca14c17-dc72-4f68-92f2-14a6c4019f4e.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9cd2b567-0cf7-4441-b3ce-e31141dd91c8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-summoning",
+      "nome": {
+        "pt": "Convocações",
+        "en": "Summonings"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/4/04a8a5b8-9743-4d1a-89e9-61bdf180b2e0.jpg",
+        "https://cards.scryfall.io/small/front/7/4/74be6236-4095-419c-9927-fbd874df21f8.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea51991c-1589-4c62-965b-5ae8d233520b.jpg",
+        "https://cards.scryfall.io/small/front/c/c/cc3f1f7e-eb19-49c1-a1ee-93b85ac8815c.jpg",
+        "https://cards.scryfall.io/small/front/6/2/6267e19a-a777-4767-8433-86b6624362b6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-u-lesson",
+      "nome": {
+        "pt": "Lições incomuns",
+        "en": "Uncommon Lessons"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/b/7bfc408e-34d6-4e94-8678-4cc229cbc6f5.jpg",
+        "https://cards.scryfall.io/small/front/a/d/adcbe115-5482-4e5a-95bb-8ccbb01d3547.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e1b68a4-fb8d-4b59-b049-73505296f775.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55c99486-ae64-4293-81fb-a4b02e8fcae6.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0dcca120-b72e-4007-98e1-cb22e7b9a705.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-u-mono-magecraft",
+      "nome": {
+        "pt": "Cartas com Magecraft monocolores incomuns",
+        "en": "Uncommon Mono-Color Magecraft Cards"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/9/69957656-cfdf-4001-8e84-0ef29e4a468d.jpg",
+        "https://cards.scryfall.io/small/front/3/e/3e726fc7-36cf-405c-9b7c-d1e41cd6c68f.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56fcbe4a-2d98-4fa9-a6c3-e28255171a4d.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa96b8dc-233a-4884-ab84-235cbc7df0b6.jpg",
+        "https://cards.scryfall.io/small/front/7/4/74729320-f6ee-4176-9463-397d6e477d7a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sword-ally-color",
+      "nome": {
+        "pt": "Cartas de cores aliadas",
+        "en": "Ally-Color Cards"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/d/2daa3621-8a2c-4b4b-87ac-f981192a0567.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a16fabbe-4557-4067-b882-f2e5dbd8b458.jpg",
+        "https://cards.scryfall.io/small/front/1/6/1670393d-86f0-46fb-b577-f73a1da2a3ed.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c081e5cf-81e2-4afb-a912-8267de29e88d.jpg",
+        "https://cards.scryfall.io/small/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 951,
+    "pagina": 8,
+    "porPagina": 100
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "cycle-5dn-mm-attach-equipment",
+  "cartas": [
+    {
+      "nome": {
+        "pt": "Chapeamento Craniano",
+        "en": "Cranial Plating"
+      },
+      "typeLine": {
+        "pt": "Artefato — Equipamento",
+        "en": "Artifact — Equipment"
+      },
+      "image": "https://cards.scryfall.io/normal/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg?1783944384",
+      "scryfallId": "90ea95d0-9f95-462b-a080-22a5da7b2e97",
+      "set": "5dn",
+      "collectorNumber": "113",
+      "rarity": "common",
+      "cmc": 2,
+      "releasedAt": "2004-06-04",
+      "cores": []
+    },
+    {
+      "nome": {
+        "pt": "Touca do Curandeiro",
+        "en": "Healer's Headdress"
+      },
+      "typeLine": {
+        "pt": "Artefato — Equipamento",
+        "en": "Artifact — Equipment"
+      },
+      "image": "https://cards.scryfall.io/normal/front/9/5/9565f076-54a6-43d6-bcf0-dcb932f6c116.jpg?1783944380",
+      "scryfallId": "9565f076-54a6-43d6-bcf0-dcb932f6c116",
+      "set": "5dn",
+      "collectorNumber": "129",
+      "rarity": "common",
+      "cmc": 2,
+      "releasedAt": "2004-06-04",
+      "cores": []
+    },
+    {
+      "nome": {
+        "pt": "Elmo com Chifres",
+        "en": "Horned Helm"
+      },
+      "typeLine": {
+        "pt": "Artefato — Equipamento",
+        "en": "Artifact — Equipment"
+      },
+      "image": "https://cards.scryfall.io/normal/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg?1783944379",
+      "scryfallId": "749c408a-0a19-44a3-a436-295380573f91",
+      "set": "5dn",
+      "collectorNumber": "132",
+      "rarity": "common",
+      "cmc": 2,
+      "releasedAt": "2004-06-04",
+      "cores": []
+    },
+    {
+      "nome": {
+        "pt": "Vestimentas Furtivas dos Neuroques",
+        "en": "Neurok Stealthsuit"
+      },
+      "typeLine": {
+        "pt": "Artefato — Equipamento",
+        "en": "Artifact — Equipment"
+      },
+      "image": "https://cards.scryfall.io/normal/front/a/6/a65ad83a-7374-435d-a5bd-2dd455fa6420.jpg?1783944377",
+      "scryfallId": "a65ad83a-7374-435d-a5bd-2dd455fa6420",
+      "set": "5dn",
+      "collectorNumber": "140",
+      "rarity": "common",
+      "cmc": 2,
+      "releasedAt": "2004-06-04",
+      "cores": []
+    },
+    {
+      "nome": {
+        "pt": "Colar Treinador",
+        "en": "Sparring Collar"
+      },
+      "typeLine": {
+        "pt": "Artefato — Equipamento",
+        "en": "Artifact — Equipment"
+      },
+      "image": "https://cards.scryfall.io/normal/front/5/f/5fc31145-19b4-4dbe-8756-f49791aa147e.jpg?1783944373",
+      "scryfallId": "5fc31145-19b4-4dbe-8756-f49791aa147e",
+      "set": "5dn",
+      "collectorNumber": "154",
+      "rarity": "common",
+      "cmc": 2,
+      "releasedAt": "2004-06-04",
+      "cores": []
+    }
+  ],
+  "nome": {
+    "pt": "Equipamentos que se anexam sozinhos",
+    "en": "Auto-Attaching Equipment"
+  },
+  "setCode": "5dn",
+  "setName": "Fifth Dawn",
+  "year": 2004,
+  "rarity": "common",
+  "structure": "artefatos",
+  "colors": ""
+}

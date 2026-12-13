@@ -1,0 +1,29 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-5dn-beacon",
+      "nome": {
+        "pt": "Faróis",
+        "en": "Beacons"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/0/601bb6d1-77f4-4ffe-94d0-bed74c33013b.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3ab166c9-af3e-4e65-88ed-9766b046c95b.jpg",
+        "https://cards.scryfall.io/small/front/2/4/246a0e0c-cf75-46ec-a65b-e6d3d371f28a.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0fae532-7189-450e-aa7f-e639163278fc.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bc629de-18a3-4780-9df6-28ee54a34b81.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 1,
+    "pagina": 1,
+    "porPagina": 24
+  }
+}

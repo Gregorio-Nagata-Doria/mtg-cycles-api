@@ -1,0 +1,2009 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-1mv-tutor",
+      "nome": {
+        "pt": "Tutores",
+        "en": "Tutors"
+      },
+      "setCode": "dmr",
+      "setName": "Dominaria Remastered",
+      "year": 2023,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg",
+        "https://cards.scryfall.io/small/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-5dn-beacon",
+      "nome": {
+        "pt": "Faróis",
+        "en": "Beacons"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/0/601bb6d1-77f4-4ffe-94d0-bed74c33013b.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3ab166c9-af3e-4e65-88ed-9766b046c95b.jpg",
+        "https://cards.scryfall.io/small/front/2/4/246a0e0c-cf75-46ec-a65b-e6d3d371f28a.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0fae532-7189-450e-aa7f-e639163278fc.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bc629de-18a3-4780-9df6-28ee54a34b81.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-5dn-bringer",
+      "nome": {
+        "pt": "Bringers",
+        "en": "Bringers"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9e5a7117-b1e2-46bd-873e-baf9d9fac009.jpg",
+        "https://cards.scryfall.io/small/front/4/5/45dc82a0-f054-4614-a7b9-4c5a7c9d2a77.jpg",
+        "https://cards.scryfall.io/small/front/5/4/54e5e882-02d4-4d69-aabf-ae9bf31f2923.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16a58bb1-4c4d-41f2-9c69-d3c3a8a8ab09.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bc208f3e-5a6a-4fae-8a7c-2bed28ad0c41.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-5dn-mm-attach-equipment",
+      "nome": {
+        "pt": "Equipamentos que se anexam sozinhos",
+        "en": "Auto-Attaching Equipment"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg",
+        "https://cards.scryfall.io/small/front/9/5/9565f076-54a6-43d6-bcf0-dcb932f6c116.jpg",
+        "https://cards.scryfall.io/small/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a65ad83a-7374-435d-a5bd-2dd455fa6420.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc31145-19b4-4dbe-8756-f49791aa147e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-a25-allied-enhanced",
+      "nome": {
+        "pt": "Cartas aprimoradas de cores aliadas",
+        "en": "Allied Enhanced Cards"
+      },
+      "setCode": "a25",
+      "setName": "Masters 25",
+      "year": 2018,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/9/c908f812-a7ee-411e-89f1-1f84793d095d.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3843e98-192c-44a2-be54-9ba79e51657c.jpg",
+        "https://cards.scryfall.io/small/front/a/e/aeaa1dc6-b2e7-457b-9ad4-d024f21e8888.jpg",
+        "https://cards.scryfall.io/small/front/b/4/b47ce40e-23e3-47e7-a900-c77c12f122a5.jpg",
+        "https://cards.scryfall.io/small/front/b/3/b3215b51-01df-4670-994d-b4d7a57b80f8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-a25-same-name-enhanced",
+      "nome": {
+        "pt": "Cartas 'Nomes importam'",
+        "en": "Name-Matters Cards"
+      },
+      "setCode": "a25",
+      "setName": "Masters 25",
+      "year": 2018,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9e81806d-5d87-4032-ad94-c2cdeabecdbf.jpg",
+        "https://cards.scryfall.io/small/front/a/d/ad88e5ee-0eee-47af-a7b4-9bac044e1c8c.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75f47b6e-9557-4853-b8d6-7602a91c59a7.jpg",
+        "https://cards.scryfall.io/small/front/f/6/f687518f-73ff-4813-a56f-5b5cc4f36e7a.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5f3d1b54-ceef-425d-a349-80a49ac5d879.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-a25-u-legend",
+      "nome": {
+        "pt": "Lendas incomuns",
+        "en": "Uncommon Legends"
+      },
+      "setCode": "a25",
+      "setName": "Masters 25",
+      "year": 2018,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/0/70c9e4fd-e987-4653-abb1-e32971745db2.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f9719c8-2dfe-4141-9ede-2ee3a282b5e9.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ff128110-b87e-451c-a51d-9f116892e482.jpg",
+        "https://cards.scryfall.io/small/front/b/a/baa36309-4bcc-4455-813a-c0243b906792.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c05f3bf-5785-4a53-9c34-cffd7783d107.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-acr-auto-equip",
+      "nome": {
+        "pt": "Cartas que se equipam sozinhas",
+        "en": "Auto-Equip Cards"
+      },
+      "setCode": "acr",
+      "setName": "Assassin's Creed",
+      "year": 2024,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/1/e17eca56-f658-410f-b505-8cbc87d4f253.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a9ebdd18-7f07-417c-8f30-470c1f14dfae.jpg",
+        "https://cards.scryfall.io/small/front/e/c/ec5ec61b-5393-422b-b021-46b80bb42ac4.jpg",
+        "https://cards.scryfall.io/small/front/e/1/e188fe5a-92ac-4c1c-a9a4-2dd5912cc14e.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca2765df-edff-4607-843c-8528d5d4fce9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-acr-saga",
+      "nome": {
+        "pt": "Sagas",
+        "en": "Sagas"
+      },
+      "setCode": "acr",
+      "setName": "Assassin's Creed",
+      "year": 2024,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/5/85a8c84b-7d6c-4068-97b1-bc5dec46732c.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d6b1b2f-903c-438c-baba-a3b3e60b1d4f.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed77def5-ac92-4907-805d-261cae0db357.jpg",
+        "https://cards.scryfall.io/small/front/1/4/14da80cd-d0b8-4094-bfe7-28811d655f8b.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2efbcea0-53ba-444d-b2e0-6d184f945f92.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-aether-servo-creator",
+      "nome": {
+        "pt": "Criadores de Servos de Éter",
+        "en": "Aether Servo Creators"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/5/f5dcbe97-d582-464e-98e7-dd06d8652606.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8c34dbe3-3a66-40b3-a5c2-c2d6acb47773.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c9b217f1-1621-40d1-8a98-24c1f7cba800.jpg",
+        "https://cards.scryfall.io/small/front/2/9/290cde84-d97a-4737-aff2-c443a4e43f7d.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e8744a31-451b-4349-8f62-e2392a72a154.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-automaton",
+      "nome": {
+        "pt": "Autômatos",
+        "en": "Automatons"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/5/e5f9fa2d-4bf4-4fcb-9b76-fd4a9ff5a58c.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d017798-8278-4f9c-a691-912935c10c20.jpg",
+        "https://cards.scryfall.io/small/front/5/2/52c66c5a-0b1b-4936-9e07-2d169f16c1a6.jpg",
+        "https://cards.scryfall.io/small/front/1/3/138b5fde-417d-4860-aca9-eae7f78b5768.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88b5bae4-be97-4c10-b222-e1e317a8ffbc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-expertise",
+      "nome": {
+        "pt": "Perícias",
+        "en": "Expertises"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/c/7c6d47b0-4c19-4c19-9e21-54cd87a5e34d.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d273f5b7-b3a3-485a-acc8-34e10a504646.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f2f28735-122c-45ba-bde5-decfd9b11b32.jpg",
+        "https://cards.scryfall.io/small/front/a/b/ab5c7400-6307-4c51-88b8-9c0232110714.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d58ba68-05c1-4cd8-a93d-321cd1739ccb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-implement",
+      "nome": {
+        "pt": "Implementos",
+        "en": "Implements"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/15b1c8da-604a-42f0-8658-82580700dd31.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a791aa71-00db-422d-a78a-53b121c24db5.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcdee084-0d1a-486a-8361-680d394a5e23.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2cb8eb0c-d7fa-4229-ae65-1890c77b2c7c.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2e45ca82-e387-4df0-890d-d53a7d0dadf7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/b/1b323e2c-59dd-4d70-9a48-b10f807bb818.jpg",
+        "https://cards.scryfall.io/small/front/6/0/60e16d94-1166-4050-8554-686e153a7f80.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c37e2466-57c3-453f-aebe-340995f2eca7.jpg",
+        "https://cards.scryfall.io/small/front/7/2/72495879-39ce-449d-ad2f-ef32ea46f3aa.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7cff0dc6-5455-4dea-940b-dff7fe88dc5d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afc-d20-spell",
+      "nome": {
+        "pt": "Mágicas de d20",
+        "en": "d20 Spells"
+      },
+      "setCode": "afc",
+      "setName": "Forgotten Realms Commander",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/d/6d21fb27-e821-4ce1-8f34-fc5d6c69d779.jpg",
+        "https://cards.scryfall.io/small/front/7/2/725b8b21-64f0-4449-ad65-c8144e64836f.jpg",
+        "https://cards.scryfall.io/small/front/5/1/5151b81b-6d10-40de-9e65-89923e4c03d9.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36b50ed5-321f-4840-82d7-54fec200984d.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a231a41f-1609-420f-9a9b-3c8358591da1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afc-endeavor",
+      "nome": {
+        "pt": "Empreendimentos",
+        "en": "Endeavors"
+      },
+      "setCode": "afc",
+      "setName": "Forgotten Realms Commander",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/4/0445def0-8921-4579-912f-035d9fbce3c0.jpg",
+        "https://cards.scryfall.io/small/front/7/8/7886d4e9-003c-4978-a48d-4743fbc38985.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1ef4b0fb-d4a5-43ce-a079-10d346e194d5.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba98a4bd-e217-4dba-aee9-315b4f843cdf.jpg",
+        "https://cards.scryfall.io/small/front/3/4/349d0255-52b9-4998-ad4b-909a593c3071.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-chromatic-dragon",
+      "nome": {
+        "pt": "Dragões cromáticos",
+        "en": "Chromatic Dragons"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/1/21e290c4-6c94-472a-9dec-6994aade29c2.jpg",
+        "https://cards.scryfall.io/small/front/9/8/98dea71b-2778-4374-8ea2-7fa82f0f6110.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aaca283a-39f1-4ae7-98fb-7821a927ef86.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7cf57369-b8e2-481c-89d4-c83c617499a3.jpg",
+        "https://cards.scryfall.io/small/front/4/5/45804134-cc04-4587-9674-2c884964083d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-color-hate",
+      "nome": {
+        "pt": "Cartas de hate",
+        "en": "Hosers"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/b/6b8d0852-4df3-4b29-830d-c6975265ef53.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7edd5058-a964-4288-937b-84df6e9ba7c4.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ff5d948b-fd89-4b90-9b63-ad7da13b5f0e.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66e2d723-3fa0-4411-8f98-e4e6b3a5e6df.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62023c58-8b94-4a81-a259-a047e1edd342.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-m-dragon",
+      "nome": {
+        "pt": "Dragões míticos",
+        "en": "Mythic Dragons"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/26b0e68a-9d4e-42ea-8dac-c47cbed0c6ad.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c3e6025d-d273-4ae4-9929-5e588612f1b3.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e6b3f460-92ba-4af0-aad9-cf86615d4177.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c788c6a6-20d9-4a93-a898-330b085226c4.jpg",
+        "https://cards.scryfall.io/small/front/7/7/77ceba8b-de19-4db8-b5a7-f5df49bf241f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/c/8ca4ffff-404e-4e8e-8fd6-4e64d4828fc7.jpg",
+        "https://cards.scryfall.io/small/front/2/f/2fa5e4c7-12fa-4ec4-bd4b-752e367306c7.jpg",
+        "https://cards.scryfall.io/small/front/4/2/420a5689-d73e-4dda-82fd-8b8897ff5b55.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7be5b866-d479-4698-98b2-87a973f6b8f6.jpg",
+        "https://cards.scryfall.io/small/front/b/a/bab81bc0-0369-469e-9296-6d9681697b21.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-u-class",
+      "nome": {
+        "pt": "Classes incomuns",
+        "en": "Uncommon Classes"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/7/47ce8b7e-d8e1-489a-a69e-99089eeb8739.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1f629fb-b097-4240-8560-ef47f5678f48.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b7faf899-96b7-454e-b634-6684c2d72f26.jpg",
+        "https://cards.scryfall.io/small/front/6/4/647c2269-bdc7-4455-9158-73abbff6e50e.jpg",
+        "https://cards.scryfall.io/small/front/0/9/09278e95-eaae-4cd4-a0d8-a2d15b0abb58.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-allied-aftermath",
+      "nome": {
+        "pt": "Cartas com Rescaldo de cores aliadas",
+        "en": "Allied Aftermath Cards"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/9/b9623c8c-01b4-4e8f-a5b9-eeea408ec027.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f59ea6f6-2dff-4e58-9166-57cac03f1d0a.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11d84618-aca9-47dc-ae73-36a2c29f584c.jpg",
+        "https://cards.scryfall.io/small/front/c/6/c6f61e2b-e93b-4dda-95cf-9d0ff198c0a6.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fe1a4032-efbb-4f72-9181-994b2b35f598.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-cartouche",
+      "nome": {
+        "pt": "Cartuchos",
+        "en": "Cartouches"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/90eaf94e-85a7-4958-aa58-8e2fe44db58d.jpg",
+        "https://cards.scryfall.io/small/front/d/8/d806458e-81cd-4413-bba0-14d957bece79.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e68b96b1-b75e-4ee1-a6d7-6545a34fef9b.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8d09b2d9-b944-480b-93f9-76fc9bc319ce.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d6bb237c-4e39-4879-90b4-2f507a90d3d7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-cycle-effect",
+      "nome": {
+        "pt": "Recompensas de ciclagem",
+        "en": "Cycling Payoffs"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/8/08abfd48-abd5-4b91-bcac-745b76aeb775.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ce4ff0f5-abee-4f3e-89ae-1b7ee771ec68.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0cb84193-9648-46e5-a34d-c12cc3f1d7f2.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99a2ed5f-62b8-4308-a656-f273f62f6ab8.jpg",
+        "https://cards.scryfall.io/small/front/2/6/2688ef62-875a-4735-9a63-6f3152d10d61.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-enemy-aftermath",
+      "nome": {
+        "pt": "Cartas com Rescaldo de cores inimigas",
+        "en": "Enemy Aftermath Cards"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/1/517b32e4-4b34-431f-8f3b-98a6cffc245a.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c6f5433-57cc-4cb3-8621-2575fcbff392.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d2f3035c-ca27-40f3-ad73-c4e54bb2bcd7.jpg",
+        "https://cards.scryfall.io/small/front/6/4/6431d464-1f2b-42c4-ad38-67b7d0984080.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5cf5c549-1e2a-4c47-baf7-e608661b3088.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-god",
+      "nome": {
+        "pt": "Deuses",
+        "en": "Gods"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/2/f2cc79cf-d4db-4236-b3e2-fd12662b2a74.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cbda3b24-f2a6-4bcf-9a0a-bab69ffa8069.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4bc07386-909f-4946-9120-3acb58622e2f.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36ed9f9d-99a7-49f4-b0ad-d71355809d32.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50f23c47-278c-4188-8fb4-ae20a0c423c5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-monocolor-aftermath",
+      "nome": {
+        "pt": "Cartas com Rescaldo monocolores",
+        "en": "Mono-Color Aftermath Cards"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/3/937dbc51-b589-4237-9fce-ea5c757f7c48.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06c9e2e8-2b4c-4087-9141-6aa25a506626.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a4b32135-7061-4278-a01a-4fcbaadc9706.jpg",
+        "https://cards.scryfall.io/small/front/e/e/eeac671f-2606-43ed-ad60-a69df5c150f6.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a47070a0-fd05-4ed9-a175-847a864478da.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-monument",
+      "nome": {
+        "pt": "Monumentos",
+        "en": "Monuments"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/9/e9b00377-9acc-47c4-ae2f-b396d7050a15.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7a0a70f2-f2cb-4a08-a1a7-95c8fc3de6e3.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5d20f0a-aa7c-4d40-acb2-2b86666afd53.jpg",
+        "https://cards.scryfall.io/small/front/1/0/104503a6-bca5-48d7-88b1-424f98985d75.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53d2260a-e001-4d03-a108-759591e4d233.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-trial",
+      "nome": {
+        "pt": "Provações",
+        "en": "Trials"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/2/a2604d43-a105-440b-86b1-60d1d0c04339.jpg",
+        "https://cards.scryfall.io/small/front/8/9/89020c72-4cda-4634-8475-6d16a02236f1.jpg",
+        "https://cards.scryfall.io/small/front/d/b/db1e79b7-931d-49bf-8c2c-d42c55a93c74.jpg",
+        "https://cards.scryfall.io/small/front/5/4/543539ce-af50-4bbe-82aa-f35fd2c2a256.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acadb754-4a3b-4633-b784-252c0e1ab650.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-4mnno",
+      "nome": {
+        "pt": "Ciclo de oito manas em três cores",
+        "en": "Eight-Mana Three-Color Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/3/43b789ea-df50-49a5-bd64-3b74b4042f83.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e2539ff7-2b7d-47e3-bd77-3138a6c42d2b.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0fc130e-57ed-40a7-a9ba-d689e7dc3698.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56d6e8a2-d1b0-4aae-95f5-6ecc5718d454.jpg",
+        "https://cards.scryfall.io/small/front/8/9/89185829-5c93-4fd9-8c56-11820be6a970.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-allied-2-drop",
+      "nome": {
+        "pt": "Ciclo de cores aliadas de custo 2",
+        "en": "Allied Two-Drop Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/4/c4885a83-9410-4c88-b45e-1e1626fe90ea.jpg",
+        "https://cards.scryfall.io/small/front/9/2/92e21ff9-0030-4e53-8ddf-86d8e78e347f.jpg",
+        "https://cards.scryfall.io/small/front/4/a/4aafc65d-faa8-4bfe-83ac-7714c969022b.jpg",
+        "https://cards.scryfall.io/small/front/7/6/76fd1253-1af1-42a7-9875-4d6ac9ce722c.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8d61c4a0-054b-479e-82d9-dc60c5c708e2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-backward-ability",
+      "nome": {
+        "pt": "Habilidades atrás no ciclo de cores",
+        "en": "Color-Backward Abilities"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/d/1d56e2bf-1937-42c1-8f61-1fd93e84cef7.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f71ec76-47e1-4f55-bc57-e7b1c88baedd.jpg",
+        "https://cards.scryfall.io/small/front/1/5/157e5763-4892-47e4-8fd5-f576844c0a0d.jpg",
+        "https://cards.scryfall.io/small/front/b/9/b9451a62-31a4-4aaf-beef-2bf149f25ae3.jpg",
+        "https://cards.scryfall.io/small/front/3/4/34748acb-7045-42b6-a93f-a3f11a1bc839.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-battlemage",
+      "nome": {
+        "pt": "Magos de batalha",
+        "en": "Battlemages"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/c/2c597b1d-d8b5-4922-a3f2-1f173a73ea2a.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2cac0076-8bd5-4fe2-bac8-fd102688fdcb.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4dbd260c-a625-42a4-8192-27e42e18ac0f.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee8c962f-11b0-48f7-bbba-a2212e41990f.jpg",
+        "https://cards.scryfall.io/small/front/4/f/4fe73f62-2e80-4d5f-b7b5-c54c895a3e4d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-c-1-drop",
+      "nome": {
+        "pt": "Ciclo de custo 1 comum",
+        "en": "Common One-Drop Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/9/59fdc045-b938-4321-aec3-51685cbbaa52.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e63626d-f55c-4155-9712-511f591c0614.jpg",
+        "https://cards.scryfall.io/small/front/d/e/de74fa19-943e-4606-a793-ab5ccbe8db4a.jpg",
+        "https://cards.scryfall.io/small/front/1/a/1afa1475-797d-4cdc-93d6-e186c25e0bf5.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5eb18038-eb6a-4d27-ba52-52a1cee6b512.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-c-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor comum",
+        "en": "Common Tricolored Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/1/d1995ab8-7382-4c2a-b8c7-8b9272cab4fb.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e75ebcb4-5db8-4c72-9f65-8ee8f2c893ea.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9aba0e7d-9146-402f-898e-16a0ff08d368.jpg",
+        "https://cards.scryfall.io/small/front/7/0/701498e5-1d4d-42f4-9dd0-5d4cf78f0e68.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f14c7b9e-eb80-4842-8aa3-1d0c46d9677e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-c-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores comum",
+        "en": "Common Two-Color Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/8/98e43870-4bed-4d76-a633-a6326c736d22.jpg",
+        "https://cards.scryfall.io/small/front/8/a/8ae9ce20-d283-4d29-8140-bc4cf8de66df.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e246294f-7614-48e9-a655-647faf0bf697.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3c05e8a2-b7d0-4f24-b2ae-8e4db30e5842.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e7468876-f401-4a75-81c0-bed09cdda3e1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-charm",
+      "nome": {
+        "pt": "Charms",
+        "en": "Charms"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/5/65b65c87-b084-44aa-b841-411a3c73e234.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a3d70a07-8d91-462c-aa96-901cc9a81531.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47748c3a-c60a-4f2e-9eb8-2675c067bb9c.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a98a6695-44ce-445f-b476-e18a0b5dd8f2.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7a0ddf00-926c-4283-a8b2-daa02fa99b8b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-forward-ability",
+      "nome": {
+        "pt": "Habilidades à frente no ciclo de cores",
+        "en": "Color-Forward Abilities"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/0/d07e2d4c-a33b-42b1-9576-2269d137a868.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0198220-073f-4479-a1c4-1bd626891e28.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7ab9a62a-5503-430d-8b67-061a46b5c22c.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e7987de9-d812-4615-845a-3a90572d9b44.jpg",
+        "https://cards.scryfall.io/small/front/0/3/032059cb-c1ad-4cc9-a89d-d68289800312.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-herald",
+      "nome": {
+        "pt": "Arautos",
+        "en": "Heralds"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/6/36197ed0-4382-4de3-8359-73cb74edc78b.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd7e2501-2d36-41eb-a77a-747b62affc09.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5aa309e-5df3-4419-9e9c-3fd928c1e360.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d5873e8-ba15-4a24-aab8-91f1f390d821.jpg",
+        "https://cards.scryfall.io/small/front/b/5/b51e84d7-bf9f-454f-bdcd-a2458b1b5b33.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/1/316b1fd1-5ec4-4bdc-938b-cbace1bb3f42.jpg",
+        "https://cards.scryfall.io/small/front/2/4/249c188d-c11d-46f7-a2d8-a67df4ba401b.jpg",
+        "https://cards.scryfall.io/small/front/6/5/6589eaa8-95ec-4c97-8155-185487560ae6.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70206cff-9f54-4e27-982c-b0093a51d358.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d485fe46-ed24-4b55-8ddc-ac2fdf4eec93.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-obelisk",
+      "nome": {
+        "pt": "Obeliscos",
+        "en": "Obelisks"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/c/0cefe6ab-c018-4b87-8948-295a28f63cb1.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19869e75-0925-45dc-b5d9-6968fbfb35b5.jpg",
+        "https://cards.scryfall.io/small/front/5/2/5200e41f-fe10-4c39-ab12-c6e13fb81a3d.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffe1a49a-5c1c-4274-a2ed-9a8a44abfaa6.jpg",
+        "https://cards.scryfall.io/small/front/d/f/df6317b0-15fd-4924-9302-41bed2354546.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-r-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor raro",
+        "en": "Rare Tricolored Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/b/9bc37d01-ffe5-4dfe-b59e-204df82d1d36.jpg",
+        "https://cards.scryfall.io/small/front/d/a/da3ecfc6-1f9e-443e-a445-51df518025a5.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62d559e0-ae4e-4e21-bd3b-726fffb87d2b.jpg",
+        "https://cards.scryfall.io/small/front/c/6/c6ca8f2a-ee0e-4708-97d8-c1836d824d4e.jpg",
+        "https://cards.scryfall.io/small/front/a/e/aea1360e-7c6b-400c-893a-82d93e53101e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-resounding-spell",
+      "nome": {
+        "pt": "Mágicas do ciclo Resounding",
+        "en": "Resounding Spells"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/b/5b3b0908-5408-41fd-8e69-2bc785e19304.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3eca679-076d-42f0-9ec0-b8116a94e373.jpg",
+        "https://cards.scryfall.io/small/front/6/4/64d27eb7-2d3b-4daf-9cf6-c254fdacceb0.jpg",
+        "https://cards.scryfall.io/small/front/6/8/680b7955-d939-4195-aba8-b46a8c925616.jpg",
+        "https://cards.scryfall.io/small/front/2/1/217bf237-a758-4500-b221-5e88fed9d0fc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-shard-ultimatum",
+      "nome": {
+        "pt": "Ultimatos de fragmento",
+        "en": "Shard Ultimatums"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/9/593409fd-26ef-463e-9101-ec5ad53dfd67.jpg",
+        "https://cards.scryfall.io/small/front/3/9/39e8bf21-0baf-4ee9-b224-b9eee50df280.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8d28fd77-1f7c-47b4-b9ff-55835a7f2526.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0d267804-23de-4521-ae64-4dd5cd836c6c.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7e6ac9ce-e163-426f-8fbd-5ee1ec177dc1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-u-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor incomum",
+        "en": "Uncommon Tricolored Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/9/19fb67e1-b791-4246-aebc-49fcf0f92c6c.jpg",
+        "https://cards.scryfall.io/small/front/1/0/10504d1b-8d3e-411a-bf40-51a8e7a863a0.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d5907d5-ae5c-4c9d-a5df-61f1c94f979d.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70db6085-9707-4902-966d-b13bb6a0f62f.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8950df86-1e27-4b6b-8b5c-25298a3bda85.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-all-enemy-hate",
+      "nome": {
+        "pt": "Cartas de hate em cores inimigas",
+        "en": "Enemy Hosers"
+      },
+      "setCode": "all",
+      "setName": "Alliances",
+      "year": 1996,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/2/d22231f5-30af-4f46-b2c9-0b71124c6939.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb9a7b7d-3d37-4bb6-ab48-1fec2bfb4fdc.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5f8bb451-706d-44ff-bbad-9ddc6f9f786a.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c724b46-6e17-4bee-9bc6-e9fc5a379dd7.jpg",
+        "https://cards.scryfall.io/small/front/4/5/450759f0-5d60-4f05-9011-b0b66dbb06a7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-all-pitch-spell",
+      "nome": {
+        "pt": "Mágicas de custo alternativo",
+        "en": "Pitch Spells"
+      },
+      "setCode": "all",
+      "setName": "Alliances",
+      "year": 1996,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/3/632870c3-7c0b-48ad-865d-95f8c4e887d0.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9a879b60-4381-447d-8a5a-8e0b6a1d49ca.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00c8f94a-7690-47f5-b664-61411a32ab74.jpg",
+        "https://cards.scryfall.io/small/front/d/b/db2a5e85-6cbc-43c1-9362-4056ad017ef0.jpg",
+        "https://cards.scryfall.io/small/front/2/1/21ed522a-cf5a-41e1-9677-1226f689ec9c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-all-r-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor raro",
+        "en": "Rare Tricolored Cycle"
+      },
+      "setCode": "all",
+      "setName": "Alliances",
+      "year": 1996,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/9/d9631cb2-d53b-4401-b53b-29d27bdefc44.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8d9b1b6c-1f02-4918-bb5c-2dbcdb0997ec.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f020ebc-4950-4407-8cb8-7630cad226f6.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc9497a-42bf-4d78-afaf-67645514ade4.jpg",
+        "https://cards.scryfall.io/small/front/b/1/b14cc32a-eb4f-4690-aceb-160780743ebe.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-all-u-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores incomum",
+        "en": "Uncommon Two-Color Cycle"
+      },
+      "setCode": "all",
+      "setName": "Alliances",
+      "year": 1996,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/8/f81cd99e-902a-44dd-8928-803a96fe25c4.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5ba0e677-361d-4e03-9c2c-018d1c383456.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f9b0164c-2d4e-48ab-addd-322d9b504739.jpg",
+        "https://cards.scryfall.io/small/front/4/4/44be2d66-359e-4cc1-9670-119cb9c7d5f5.jpg",
+        "https://cards.scryfall.io/small/front/9/6/96fff700-af02-4861-b7ed-be9950e69bf1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-apc-disciple",
+      "nome": {
+        "pt": "Discípulos",
+        "en": "Disciples"
+      },
+      "setCode": "apc",
+      "setName": "Apocalypse",
+      "year": 2001,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/b/fb9cd7d9-8aad-4607-890c-9c8efe016a92.jpg",
+        "https://cards.scryfall.io/small/front/b/1/b1c40c26-3b82-4f72-acb5-85fbdd51665a.jpg",
+        "https://cards.scryfall.io/small/front/a/e/ae7a771f-bd21-4388-857f-08160b24e26e.jpg",
+        "https://cards.scryfall.io/small/front/4/1/41462d43-4f9f-46ba-b79d-434597e74b6b.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7efe00f9-bf42-4d6f-9a22-b357b1c1e092.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-apc-r-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor raro",
+        "en": "Rare Tricolored Cycle"
+      },
+      "setCode": "apc",
+      "setName": "Apocalypse",
+      "year": 2001,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d610a9d5-c650-45ad-a9b0-b55113701e05.jpg",
+        "https://cards.scryfall.io/small/front/6/5/6518d0c5-58ee-4089-bf19-5030d4319681.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c1c48c58-3532-4022-9eec-1a870385cbf3.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b65f96b-019b-40a9-9b4d-acd4abf4a0f9.jpg",
+        "https://cards.scryfall.io/small/front/0/b/0b2e8e58-aee1-4882-943a-17a6af2f8410.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-apc-sanctuary",
+      "nome": {
+        "pt": "Refúgios",
+        "en": "Sanctuaries"
+      },
+      "setCode": "apc",
+      "setName": "Apocalypse",
+      "year": 2001,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/7/b7ddfdb5-3981-4954-af5f-2459d22ec575.jpg",
+        "https://cards.scryfall.io/small/front/3/2/32cec6f3-295a-45e3-8466-e35fb043a596.jpg",
+        "https://cards.scryfall.io/small/front/5/a/5a0bf165-d7eb-4ae6-b30a-4e9fd55f401d.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62cab0be-589c-42a0-a297-1faaec46c73f.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9d1599bb-4f43-4ab3-985a-8be5219f2195.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-apc-split-card",
+      "nome": {
+        "pt": "Cartas divididas",
+        "en": "Split Cards"
+      },
+      "setCode": "apc",
+      "setName": "Apocalypse",
+      "year": 2001,
+      "rarity": "uncommon",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/8/e8f109f1-9798-4bd3-b51a-49f173251dfd.jpg",
+        "https://cards.scryfall.io/small/front/1/4/14e4f5a4-b1ea-4816-b2d7-cf148468a388.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f98f4538-5b5b-475d-b98f-49d01dae6f04.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e7dd90a-4f93-43aa-b503-18289fdd571e.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7ab75cdb-93a1-4f78-b404-37566295c321.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-apc-volver",
+      "nome": {
+        "pt": "Volvers",
+        "en": "Volvers"
+      },
+      "setCode": "apc",
+      "setName": "Apocalypse",
+      "year": 2001,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/6/36a52c3a-2f58-4b4d-b3c6-f9a08e25c7de.jpg",
+        "https://cards.scryfall.io/small/front/6/9/69063cc2-4f6e-4cce-bb09-ccd57b69b993.jpg",
+        "https://cards.scryfall.io/small/front/2/3/232c32d9-9b0c-458d-b1b3-e4219bd34c82.jpg",
+        "https://cards.scryfall.io/small/front/4/3/43787e24-0b7d-4005-8db4-68544476bd34.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e685a8c-fba6-495f-ac0f-1ff5456b22d0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-allied-equipment",
+      "nome": {
+        "pt": "Equipamentos de cores aliadas",
+        "en": "Allied Equipment"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/4/84e4a224-2db7-47d0-ba8b-98aeb50ad5d3.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9e6474b6-1e1a-4c29-8f01-1cabf729b34f.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8cc0c40f-1d6c-4940-9c0a-566458a8ab04.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ff5a4434-0d5e-4ba8-8d10-cba9b4db5713.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d0bfe8c-120c-4c4b-8709-efe40e26a35c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-borderposts",
+      "nome": {
+        "pt": "Borderposts",
+        "en": "Borderposts"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/6/9650a717-b1e4-4cd2-894d-766f6b311369.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90a788e7-f3c8-41cc-9f1a-2e9f58aabc0e.jpg",
+        "https://cards.scryfall.io/small/front/7/9/7974a0de-6c14-431d-bfdb-2e76a1778ad0.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75ad0cc1-66bd-43c3-a296-c36cf9a64e85.jpg",
+        "https://cards.scryfall.io/small/front/e/b/eb37a8bd-6b6c-47f3-b7a0-5a20fa2d507c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-c-cascade",
+      "nome": {
+        "pt": "Mágicas com Cascata comuns",
+        "en": "Common Cascade Spells"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/c/fcafc9eb-efa3-4f6c-a2ca-aec8692fddc1.jpg",
+        "https://cards.scryfall.io/small/front/1/5/15931d65-9b4e-4506-8f1d-714d06f9c2f3.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f138fe9f-3cb9-4f16-adc4-76fcb0c7e064.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb81132e-ab33-435f-ade4-af4416d36044.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b58856a-f88e-4625-8636-62b5c717b956.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-c-enemy",
+      "nome": {
+        "pt": "Ciclo de cores inimigas comum",
+        "en": "Common Enemy Cycle"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/6/f6a85165-5aed-4e26-a314-1370d4638deb.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1cfb7589-a53e-4580-bd92-641fd4785934.jpg",
+        "https://cards.scryfall.io/small/front/b/e/be18c2d9-60c4-454b-b6c7-7c22ed2985fb.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd23ae2b-9f69-4d8d-87f9-ebcbccd67342.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aaa47568-5668-4a9f-ad1c-9a13010ffc2b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-c-hybrid-gold",
+      "nome": {
+        "pt": "Cartas híbridas douradas comuns",
+        "en": "Common Hybrid Gold Cards"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/6/f63c72f4-fbce-41c5-a46f-bfe4d1833965.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cd0e9e1b-bd37-43a7-abd3-4582315a268d.jpg",
+        "https://cards.scryfall.io/small/front/6/1/6151001a-cf4b-4f95-a986-7181313e2224.jpg",
+        "https://cards.scryfall.io/small/front/d/b/dbf97c08-e074-4353-b9fa-c79793622585.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa56b15e-d02d-4306-82a6-ced778fee90f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-crossed-shard",
+      "nome": {
+        "pt": "Fragmentos cruzados",
+        "en": "Crossed Shards"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/9/094a235d-a5b8-434e-b4b0-c982da45a54d.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0195ee6-c5d9-402e-8339-2caa50c4e46b.jpg",
+        "https://cards.scryfall.io/small/front/3/1/312bbd63-d6ff-4da5-868f-ed68cbc12d43.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c0d4f83-6319-4d40-9fee-6a44b05c8e9e.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7bd3fb7a-3eed-4b0a-9de0-ed8b7cf03533.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-dual-landcycler",
+      "nome": {
+        "pt": "Cicladores de terreno duplo",
+        "en": "Dual Landcyclers"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/3/13fad19c-fd45-45cf-b58c-82cdcdf49b06.jpg",
+        "https://cards.scryfall.io/small/front/7/3/73887514-7644-4b2b-8c67-4b7e64150478.jpg",
+        "https://cards.scryfall.io/small/front/1/4/14d3f7fd-f414-4c17-ad63-c8b39bde301d.jpg",
+        "https://cards.scryfall.io/small/front/8/3/83d59b32-d47f-4b05-87eb-58ffb8006fa8.jpg",
+        "https://cards.scryfall.io/small/front/2/0/2027335a-224b-411d-a59f-f4ad39b38a69.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-hybrid-cycler",
+      "nome": {
+        "pt": "Cicladores híbridos",
+        "en": "Hybrid Cyclers"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/9/397e6ff5-f5ee-4963-9942-4aa25f5eb64a.jpg",
+        "https://cards.scryfall.io/small/front/a/8/a856dec4-fe4f-477c-9300-e9de86d3cc95.jpg",
+        "https://cards.scryfall.io/small/front/e/d/edd69ea7-aab6-4f30-98f4-640cb0a6046c.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b09e668d-02ca-4164-88ee-c7ea6c665975.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aacb131b-74c9-4e6c-9466-27710bc9441f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d643c335-e3a7-461d-a024-095795ab6770.jpg",
+        "https://cards.scryfall.io/small/front/4/1/418f8ecb-544b-430c-8ae9-61aaaf2dfba6.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11e22185-47d0-465b-8181-afe194af5cac.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3c1a69e5-d099-4b13-8072-f341430f31a1.jpg",
+        "https://cards.scryfall.io/small/front/7/9/7956a90f-e27b-4d5a-bc23-70e878b2dfeb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-shard-blade",
+      "nome": {
+        "pt": "Lâminas de fragmento",
+        "en": "Shard Blades"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/6/162feb2b-e641-4338-bcf1-1f7e7a11bb9d.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e60ac6f0-fdec-4e2c-86c6-02d36c7bbaf5.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5eed1b7f-0672-4066-9e21-c5252f6dc482.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9dbcb812-15ad-4878-9968-cfa65a352703.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61e3b73a-598b-4854-b811-2fd40fbce2d0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-sojourner",
+      "nome": {
+        "pt": "Peregrinos",
+        "en": "Sojourners"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/f/eff007af-0329-4872-8621-41e90d9f06e6.jpg",
+        "https://cards.scryfall.io/small/front/8/9/896d502a-d9c3-4101-92af-a8c9d945f47b.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7e2de336-8c61-45b1-affd-6322530b91ca.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0cde5f43-0b91-45c9-9382-20ea6328266f.jpg",
+        "https://cards.scryfall.io/small/front/8/9/893c08b2-1391-4aaf-b79c-d1125b232f73.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-u-cascade",
+      "nome": {
+        "pt": "Mágicas com Cascata incomuns",
+        "en": "Uncommon Cascade Spells"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "uncommon",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/d/9d521737-ee07-4387-bc07-5ced53db374d.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66605149-3959-4a51-8400-350e6fac2ab2.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e27c56c6-fd72-4917-96d1-d7f9f8236fa2.jpg",
+        "https://cards.scryfall.io/small/front/f/d/fd6a3c48-b01e-4462-a4a1-8d5009a6a844.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7ef67487-c8e5-49bb-b0f7-e073ff2e31f1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-u-hybrid-gold",
+      "nome": {
+        "pt": "Cartas híbridas douradas incomuns",
+        "en": "Uncommon Hybrid Gold Cards"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/a/cadf8cc5-ea30-46b6-99b4-e6f19eb46306.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f088f625-9c72-4949-8e53-c2313397a197.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42b8d797-b01d-49cf-9818-d84bba17029d.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6fc177ec-dcd5-409d-a278-d84c3e6d28fa.jpg",
+        "https://cards.scryfall.io/small/front/0/f/0f6782d0-5399-4853-ae6f-0d05372dbf34.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-u-tricolor",
+      "nome": {
+        "pt": "Ciclo tricolor incomum",
+        "en": "Uncommon Tricolored Cycle"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/6/568785f1-47c7-4011-926f-44693f7e0233.jpg",
+        "https://cards.scryfall.io/small/front/d/b/dbabaf1d-0220-438d-8263-e23d8010fe24.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e02e9e6-4cff-404a-94a3-e844ef7cadee.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90f1f430-d6a5-4380-95f2-9e0fc9e81597.jpg",
+        "https://cards.scryfall.io/small/front/3/b/3bb8fb53-000a-4a04-afdf-38f2cd052c72.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bbd-c-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores comum",
+        "en": "Common Two-Color Cycle"
+      },
+      "setCode": "bbd",
+      "setName": "Battlebond",
+      "year": 2018,
+      "rarity": "common",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/9/e92b32f0-01bd-4501-b0ad-90d2c296077a.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cdf9f3fb-40f5-4833-8638-5ddc2ba591f3.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2c87088f-6613-413b-aef9-0ef08c6b637f.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35d7389d-0a65-4db2-ac3b-1ec369a84161.jpg",
+        "https://cards.scryfall.io/small/front/3/8/382fba19-78d3-4aa3-9508-c7c1f13e0b33.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bbd-friend-foe",
+      "nome": {
+        "pt": "Cartas de amigo ou inimigo",
+        "en": "Friend or Foe Cards"
+      },
+      "setCode": "bbd",
+      "setName": "Battlebond",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/e/3ea0c6c5-f782-40bf-a0c9-ee7e97963146.jpg",
+        "https://cards.scryfall.io/small/front/1/7/17eed02c-e2af-4642-b411-1b20494109a7.jpg",
+        "https://cards.scryfall.io/small/front/7/3/73f2e058-c1a8-4a66-b1da-1b3885c6736f.jpg",
+        "https://cards.scryfall.io/small/front/3/9/39107560-58d5-4a7d-84a0-df26f89856b4.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b816ce6e-d876-4c6d-83ed-e3887dcfa5d5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bbd-r-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores raro",
+        "en": "Rare Two-Color Cycle"
+      },
+      "setCode": "bbd",
+      "setName": "Battlebond",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/4/c43f47e3-ebb8-4d6e-a00c-4c190e2d3daf.jpg",
+        "https://cards.scryfall.io/small/front/d/a/da097d1a-6e51-41d7-8dfe-f26acfb0038f.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b1969ce-3bf1-4beb-bbf8-22edfda8e3f8.jpg",
+        "https://cards.scryfall.io/small/front/8/7/87e2ee71-293d-452b-89a5-b15990186f5b.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3a3bae04-6da2-485d-812e-ea2f7e45a9f3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bfz-color-landfall",
+      "nome": {
+        "pt": "Cartas com Landfall por cor",
+        "en": "Color Landfall Cards"
+      },
+      "setCode": "bfz",
+      "setName": "Battle for Zendikar",
+      "year": 2015,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/c/7c366f25-93c7-4088-88a4-64d3ee18a89a.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5b55cf5e-4499-4e3a-9748-7b1568286b5a.jpg",
+        "https://cards.scryfall.io/small/front/7/9/793bb4e0-8fdd-440e-9e6e-92a899794cae.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ce837a65-a588-4b50-b298-f4ca37dbd06d.jpg",
+        "https://cards.scryfall.io/small/front/7/4/74c3276b-2cbc-4266-b16a-bf72c044d95b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bfz-landfall-2-2-pump",
+      "nome": {
+        "pt": "Cartas com Landfall que dão +2/+2",
+        "en": "Landfall 2/2 Pump Cards"
+      },
+      "setCode": "bfz",
+      "setName": "Battle for Zendikar",
+      "year": 2015,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/5/95d9668e-05dc-41c4-9326-ef4c0e15dd80.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11b45809-87fc-409d-942a-1f31f68d27ac.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d4d1e1e1-fa24-4e78-a77c-4d41a58b8aa0.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88318272-8192-4d6d-a22a-eca87abb480d.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0c3d4afc-5bb7-4159-9a11-f9c989dd9043.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bfz-retreat",
+      "nome": {
+        "pt": "Retiradas",
+        "en": "Retreats"
+      },
+      "setCode": "bfz",
+      "setName": "Battle for Zendikar",
+      "year": 2015,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/b/4b65101f-808a-40b8-8864-ee84c00d2496.jpg",
+        "https://cards.scryfall.io/small/front/6/8/68684c8e-dc19-4a56-b511-4e21140b137f.jpg",
+        "https://cards.scryfall.io/small/front/4/8/48505c90-ee73-40ad-b774-a6f4bfffff4b.jpg",
+        "https://cards.scryfall.io/small/front/f/7/f7a9ce97-ef6d-468c-b389-8d19c76174c2.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53884f2a-6749-4d85-be64-82919eb30e39.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-c-gift",
+      "nome": {
+        "pt": "Cartas com Presente comuns",
+        "en": "Common Gift Cards"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/c/3c7b3b25-d4b3-4451-9f5c-6eb369541175.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7e24fe6a-607b-49b8-9fca-cecb1e40de7f.jpg",
+        "https://cards.scryfall.io/small/front/7/4/742c0409-9abd-4559-b52e-932cc90c531a.jpg",
+        "https://cards.scryfall.io/small/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-c-offspring",
+      "nome": {
+        "pt": "Cartas com Prole comuns",
+        "en": "Common Offspring Cards"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/d/4d70b99d-c8bf-4a56-8957-cf587fe60b81.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1c671eab-d1ef-4d79-94eb-8b85f0d18699.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42f66c4a-feaa-4ba6-aa56-955b43329a9e.jpg",
+        "https://cards.scryfall.io/small/front/0/3/03bf1296-e347-4070-8c6f-5c362c2f9364.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c96b01f5-83de-4237-a68d-f946c53e31a6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-m-mono-calamity",
+      "nome": {
+        "pt": "Calamidades monocolores míticas",
+        "en": "Mythic Mono-Color Calamities"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/c/fc310a26-b6a0-4e42-98ab-bdfd7b06cb63.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f2bf6ba-cd1a-4382-9572-6dfbcf6ed0c6.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cf3320ec-c4e8-405a-982d-e009c58c9e21.jpg",
+        "https://cards.scryfall.io/small/front/8/6/8659789c-6a2c-439f-a348-b9b1b06c55b8.jpg",
+        "https://cards.scryfall.io/small/front/a/e/ae4f3aaf-3960-48cd-b34b-32e4ae5ae088.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-r-talent",
+      "nome": {
+        "pt": "Talentos raros",
+        "en": "Rare Talents"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/d/ad5ea98a-e36e-4ab9-b4da-cc572f3777db.jpg",
+        "https://cards.scryfall.io/small/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9a52b7fe-87ae-425b-85fd-b24e6e0395f1.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b9e51d9-189b-4dd6-87cb-628ea6373e81.jpg",
+        "https://cards.scryfall.io/small/front/9/4/941b0afc-0e8f-45f2-ae7f-07595e164611.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-season",
+      "nome": {
+        "pt": "Estações",
+        "en": "Seasons"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33bf9c60-4e58-48a4-8e53-abef7ab3b671.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5713bb4-bdd9-4253-b6b9-e590532ed773.jpg",
+        "https://cards.scryfall.io/small/front/c/c/cc540652-916b-45c5-ae5a-0a0bc557cee1.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84352565-558b-4f9b-a411-532147806a78.jpg",
+        "https://cards.scryfall.io/small/front/7/1/71dd3c27-e0d5-434e-a0f3-4a95245e21c2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-u-offspring",
+      "nome": {
+        "pt": "Cartas com Prole incomuns",
+        "en": "Uncommon Offspring Cards"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/7/97ff118f-9c3c-43a2-8085-980c7fe7d227.jpg",
+        "https://cards.scryfall.io/small/front/3/6/362ee125-35a0-46cd-a201-e6797d12d33a.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53a938a7-0154-4350-87cb-00da24ec3824.jpg",
+        "https://cards.scryfall.io/small/front/d/c/dc2c1de0-6233-469a-be72-a050b97d2c8f.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0de60cf7-fa82-4b6f-9f88-6590fba5c863.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-u-talent",
+      "nome": {
+        "pt": "Talentos incomuns",
+        "en": "Uncommon Talents"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/15fa581a-724e-4196-a9a3-ff84c54bdb7d.jpg",
+        "https://cards.scryfall.io/small/front/b/2/b299889a-03d6-4659-b0e1-f0830842e40f.jpg",
+        "https://cards.scryfall.io/small/front/4/8/485dc8d8-9e44-4a0f-9ff6-fa448e232290.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4bb318fa-481d-40a7-978e-f01b49101ae0.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9a31863-9649-4a4f-99e4-c93729938bd7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-valley-caller",
+      "nome": {
+        "pt": "Invocadores do Vale",
+        "en": "Valley Callers"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/a/ba629ca8-a368-4282-8a61-9bf6a5c217f0.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90b12da0-f666-471d-95f5-15d8c9b31c92.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4da80a9a-b1d5-4fc5-92f7-36946195d0c7.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0812db4-b7d1-4cf7-aaa5-9c0e784079a1.jpg",
+        "https://cards.scryfall.io/small/front/7/2/7256451f-0122-452a-88e8-0fb0f6bea3f3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-block-zen-monocolor-pw",
+      "nome": {
+        "pt": "Planeswalkers monocolores de Zendikar",
+        "en": "Zendikar Mono-Color Planeswalkers"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2009,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d608df31-bcc6-4fec-89f1-5cefe5c2ec99.jpg",
+        "https://cards.scryfall.io/small/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg",
+        "https://cards.scryfall.io/small/front/4/3/43da8995-77da-4ec4-94a5-5e7932a3c969.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b4c26ab-0f7b-4163-b9e4-a415b91352a6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-archetype",
+      "nome": {
+        "pt": "Arquétipos",
+        "en": "Archetypes"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/e/8e6c4afb-6a94-4519-91c6-9824fed2892c.jpg",
+        "https://cards.scryfall.io/small/front/3/d/3de0f770-b62b-4a9d-bea7-6bb7bc2020ad.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f326b9c5-063b-4c53-a696-11cd89fc88d8.jpg",
+        "https://cards.scryfall.io/small/front/1/3/13946413-c76d-41a8-a699-404fd56b2067.jpg",
+        "https://cards.scryfall.io/small/front/3/1/3145ca68-7a9d-4161-9456-518591251b56.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-devotion-x",
+      "nome": {
+        "pt": "Mágicas de X por Devoção",
+        "en": "Devotion X Spells"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/d/cd8980af-c3fa-4027-917a-4a3d441c0a75.jpg",
+        "https://cards.scryfall.io/small/front/8/1/816a6ff7-cede-4346-b3e6-aee33aefac3a.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb129def-4055-4b12-9944-39406b451553.jpg",
+        "https://cards.scryfall.io/small/front/d/3/d361851d-e2d4-4912-ba08-81913f6b6e08.jpg",
+        "https://cards.scryfall.io/small/front/4/0/40eb76b3-b527-4ed8-8ce3-d3de48562b6e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-fated-spell",
+      "nome": {
+        "pt": "Mágicas com Fadado",
+        "en": "Fated Spells"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/1/8158b330-2868-4147-907e-4d86e44cfaad.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9e5ba99d-d95d-4a3b-b6b6-a5e2589d538e.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a55878ec-a903-4694-8709-e29fa88b2c28.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66ea1aeb-bd42-4960-b40f-e7c2fd1efb5c.jpg",
+        "https://cards.scryfall.io/small/front/6/2/622e1afc-0d06-4c01-abef-3b3e93bd21c3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-inspired-token",
+      "nome": {
+        "pt": "Cartas com Inspirado",
+        "en": "Inspired Cards"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/8/984c2db0-5a79-47b8-8a42-5674c6d9d0fd.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06c8b3b9-f0fb-4cc1-8916-82ee2c74f089.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1c236a33-fb20-41f4-8946-beb65d1cf684.jpg",
+        "https://cards.scryfall.io/small/front/3/b/3bc2c65e-3cba-4813-9949-87e15f592247.jpg",
+        "https://cards.scryfall.io/small/front/8/0/80856020-f569-4d73-8c44-7b48535a69e8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-nyxborn",
+      "nome": {
+        "pt": "Nyxborn",
+        "en": "Nyxborn"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/4/64204816-6e1d-4bf8-acd0-8f83ca7eb8c7.jpg",
+        "https://cards.scryfall.io/small/front/6/5/65371de6-13a2-401f-9334-ae9e19619487.jpg",
+        "https://cards.scryfall.io/small/front/7/6/76f79804-cd90-472b-9d09-3c71e4c6be22.jpg",
+        "https://cards.scryfall.io/small/front/b/2/b2081bf0-09f5-4c95-b4cc-48a8784294d4.jpg",
+        "https://cards.scryfall.io/small/front/9/1/91a78895-5e09-46a5-8a74-a07f0befc4e5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-tapping-aura",
+      "nome": {
+        "pt": "Auras que viram",
+        "en": "Tapping Auras"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/0/e0741582-0c7b-4d5b-83a9-dd8862de1f24.jpg",
+        "https://cards.scryfall.io/small/front/d/3/d38cfe97-77b3-4423-95ac-88eb850cf854.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a51db556-b3e8-4628-9e39-6353023b0696.jpg",
+        "https://cards.scryfall.io/small/front/d/d/dd3a0128-4499-498d-9721-b1fd70ea84b4.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bc036932-38c2-42df-9922-2d901028f2b8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-u-bestow",
+      "nome": {
+        "pt": "Criaturas com Conceder incomuns",
+        "en": "Uncommon Bestow Enchantments"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/3/73b1e720-c7cd-450a-a8af-61fcbca7eb24.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9a79cee0-6023-42bc-a934-69b99fd5fb02.jpg",
+        "https://cards.scryfall.io/small/front/0/1/017e8cfb-7cb0-403c-b8be-abee22369661.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a018d5ea-5229-40ca-b7c5-31d3e8ebb894.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cd8447c3-4fce-4971-a3d7-e5671fe269f5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bng-u-tribute",
+      "nome": {
+        "pt": "Criaturas com Tributo incomuns",
+        "en": "Uncommon Tribute Creatures"
+      },
+      "setCode": "bng",
+      "setName": "Born of the Gods",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/9/f95a0bf4-10c7-4afa-8cf6-e31196cc2bd5.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5ba93d9a-94cd-4d90-860a-f567793a5be4.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1c2b1eeb-6cc9-48a7-a068-afa1011c45f2.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c28fa4f8-4b87-41dc-802d-dfd160ccf1a8.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee0683b2-8bc2-4c6a-964e-b909693b68c1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-baku",
+      "nome": {
+        "pt": "Baku",
+        "en": "Baku"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/8/e86e084a-f5cb-49f5-8de2-5729d00e1aba.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fe9140fc-9d50-4e63-aae6-1ba2974a25a3.jpg",
+        "https://cards.scryfall.io/small/front/0/0/005edd3a-238d-471a-8d5b-2df735c49f67.jpg",
+        "https://cards.scryfall.io/small/front/7/8/78bfd388-3648-4bc3-8c10-d6b3b79a9479.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7c7ba032-66d6-41bd-af4f-9853b031a474.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-flip-creature",
+      "nome": {
+        "pt": "Criaturas flipáveis",
+        "en": "Flip Creatures"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/5/758abd53-6ad2-406e-8615-8e48678405b4.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca03131a-9bd4-4fba-b95c-90f1831e86e7.jpg",
+        "https://cards.scryfall.io/small/front/2/8/28f72260-c8f9-4c44-92b5-23cef6690fdd.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1fe2b76f-ddb7-49d5-933b-ccb06be5d46f.jpg",
+        "https://cards.scryfall.io/small/front/7/3/73636ca0-2309-4bb3-9300-8bd0c0bb5b31.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-kami-patron",
+      "nome": {
+        "pt": "Kami padroeiros",
+        "en": "Kami Patrons"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/0/102ee72e-5fb8-4059-9dfa-98004e222c27.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e5fcd6f-1653-44bf-a796-4c9ff9adf390.jpg",
+        "https://cards.scryfall.io/small/front/6/2/622e5d64-11ec-4eb5-8160-b2fb8a333812.jpg",
+        "https://cards.scryfall.io/small/front/1/8/18325283-ace8-414b-bf48-2ed36b5a9c24.jpg",
+        "https://cards.scryfall.io/small/front/6/d/6d6787c4-170a-45b6-8792-af3ea32ef538.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-m-sac-spirit",
+      "nome": {
+        "pt": "Espíritos de sacrifício míticos",
+        "en": "Mythic Sacrifice Spirits"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/4/44e4f5e6-935e-429f-89b4-4571376f442e.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b015ae03-c083-4e4a-b4a2-88e55aef9001.jpg",
+        "https://cards.scryfall.io/small/front/8/0/801c2b46-c7a7-44d6-ae38-5d34bf00c404.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53bb08f9-355d-443e-8f08-a20ef7322e78.jpg",
+        "https://cards.scryfall.io/small/front/b/3/b32c342f-ee1a-461c-9082-d2f6d9412f54.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-nomana-splice-arcane",
+      "nome": {
+        "pt": "Mágicas Arcanas com Unir gratuito",
+        "en": "Free Splice Arcane Spells"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/e/3ed548e0-9196-4bfc-9cfd-149abb945574.jpg",
+        "https://cards.scryfall.io/small/front/3/2/329ae5c2-4f97-4315-b03f-c061eed3ed79.jpg",
+        "https://cards.scryfall.io/small/front/1/a/1aad5179-4b73-498e-85c5-1fc363d26223.jpg",
+        "https://cards.scryfall.io/small/front/7/1/716ae2ca-800a-4cc0-8cb1-fe8d6495306f.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66b70649-12f8-47b9-9959-40323684a777.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bok-shoal",
+      "nome": {
+        "pt": "Cardumes",
+        "en": "Shoals"
+      },
+      "setCode": "bok",
+      "setName": "Betrayers of Kamigawa",
+      "year": 2005,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/8/78ca16f8-336a-444b-9f78-e97a3f20a3bc.jpg",
+        "https://cards.scryfall.io/small/front/1/5/15589745-4c0a-4edf-ad45-3b7fa45e70c5.jpg",
+        "https://cards.scryfall.io/small/front/d/9/d92f4129-19fc-4ee9-9e3d-77fcf1563e4b.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b915daa-d239-4460-bd6b-e1327fdf7f51.jpg",
+        "https://cards.scryfall.io/small/front/4/a/4a6af212-2a94-4ddf-acdc-d70fafa1c5ee.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bro-c-mulch",
+      "nome": {
+        "pt": "Mágicas de moagem comuns",
+        "en": "Common Mulch Spells"
+      },
+      "setCode": "bro",
+      "setName": "The Brothers' War",
+      "year": 2022,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/a/7ad55575-6053-43b1-9496-bcb1ea25e2a1.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b0eab397-25a6-4377-8e12-e8acef9675cf.jpg",
+        "https://cards.scryfall.io/small/front/2/f/2fee3328-75c2-4d13-86e1-bf3a40fbf538.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d462d30c-9060-46d6-b5b3-cac476ee2ce1.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c6988b6-ade0-4cd5-b27c-146e5e7ae91f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bro-m-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos míticos",
+        "en": "Mythic Color Artifacts"
+      },
+      "setCode": "bro",
+      "setName": "The Brothers' War",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d6d74d2e-7382-4fe3-ac3e-6906203ffcc7.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62d37423-3445-412a-9abd-0480da404637.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c4825e3-c549-4bcb-84b5-2d0782c5c4e5.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2498b591-4a80-459f-a639-fe4cf8880be2.jpg",
+        "https://cards.scryfall.io/small/front/3/8/38fc1715-4ddb-4404-83c6-0b8a61922578.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c13-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "c13",
+      "setName": "Commander 2013",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/7/573efd66-afe0-4555-b064-1528fd84c577.jpg",
+        "https://cards.scryfall.io/small/front/d/f/dfd7e77a-bfc0-4d8c-b6fd-a190d9ecf3cf.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a979eee2-56f2-4d8f-946f-a2667bf99cb5.jpg",
+        "https://cards.scryfall.io/small/front/3/f/3f7f2417-12de-4e57-9714-d878880a1208.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a1b922ce-c398-43d4-9f79-2d15f28eae2f.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 951,
+    "pagina": 1,
+    "porPagina": 100
+  }
+}

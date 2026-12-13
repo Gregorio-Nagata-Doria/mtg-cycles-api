@@ -31,6 +31,9 @@
 	  <ItemGroup>
     <EmbeddedResource Include="Integracao\Seed\*.sql" />
   </ItemGroup>
+	<ItemGroup>
+		<None Update="Snapshot\dados_reais.sql" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
 
 
 </Project>

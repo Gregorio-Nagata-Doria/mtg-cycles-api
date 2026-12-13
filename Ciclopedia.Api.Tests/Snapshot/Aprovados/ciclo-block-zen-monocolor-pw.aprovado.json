@@ -1,0 +1,115 @@
+{
+  "slug": "cycle-block-zen-monocolor-pw",
+  "cartas": [
+    {
+      "nome": {
+        "pt": null,
+        "en": "Gideon Jura"
+      },
+      "typeLine": {
+        "pt": "Planeswalker — Gideon",
+        "en": "Legendary Planeswalker — Gideon"
+      },
+      "image": "https://cards.scryfall.io/normal/front/d/6/d608df31-bcc6-4fec-89f1-5cefe5c2ec99.jpg?1783915451",
+      "scryfallId": "d608df31-bcc6-4fec-89f1-5cefe5c2ec99",
+      "set": "cmm",
+      "collectorNumber": "822",
+      "rarity": "mythic",
+      "cmc": 5,
+      "releasedAt": "2023-08-04",
+      "cores": [
+        "W"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Jace, o Escultor de Mentes",
+        "en": "Jace, the Mind Sculptor"
+      },
+      "typeLine": {
+        "pt": "Planeswalker — Jace",
+        "en": "Legendary Planeswalker — Jace"
+      },
+      "image": "https://cards.scryfall.io/normal/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1783930196",
+      "scryfallId": "c8817585-0d32-4d56-9142-0d29512e86a9",
+      "set": "2xm",
+      "collectorNumber": "56",
+      "rarity": "mythic",
+      "cmc": 4,
+      "releasedAt": "2020-08-07",
+      "cores": [
+        "U"
+      ]
+    },
+    {
+      "nome": {
+        "pt": null,
+        "en": "Sorin Markov"
+      },
+      "typeLine": {
+        "pt": "Planeswalker — Sorin",
+        "en": "Legendary Planeswalker — Sorin"
+      },
+      "image": "https://cards.scryfall.io/normal/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg?1783941077",
+      "scryfallId": "e25b3a89-3a99-4e02-bf0c-a3cf450da1a1",
+      "set": "m12",
+      "collectorNumber": "109",
+      "rarity": "mythic",
+      "cmc": 6,
+      "releasedAt": "2011-07-15",
+      "cores": [
+        "B"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Chandra Incandescente",
+        "en": "Chandra Ablaze"
+      },
+      "typeLine": {
+        "pt": "Planeswalker — Chandra",
+        "en": "Legendary Planeswalker — Chandra"
+      },
+      "image": "https://cards.scryfall.io/normal/front/4/3/43da8995-77da-4ec4-94a5-5e7932a3c969.jpg?1783942147",
+      "scryfallId": "43da8995-77da-4ec4-94a5-5e7932a3c969",
+      "set": "zen",
+      "collectorNumber": "120",
+      "rarity": "mythic",
+      "cmc": 6,
+      "releasedAt": "2009-10-02",
+      "cores": [
+        "R"
+      ]
+    },
+    {
+      "nome": {
+        "pt": null,
+        "en": "Nissa Revane"
+      },
+      "typeLine": {
+        "pt": "Planeswalker — Nissa",
+        "en": "Legendary Planeswalker — Nissa"
+      },
+      "image": "https://cards.scryfall.io/normal/front/1/b/1b4c26ab-0f7b-4163-b9e4-a415b91352a6.jpg?1783942134",
+      "scryfallId": "1b4c26ab-0f7b-4163-b9e4-a415b91352a6",
+      "set": "zen",
+      "collectorNumber": "170",
+      "rarity": "mythic",
+      "cmc": 4,
+      "releasedAt": "2009-10-02",
+      "cores": [
+        "G"
+      ]
+    }
+  ],
+  "nome": {
+    "pt": "Planeswalkers monocolores de Zendikar",
+    "en": "Zendikar Mono-Color Planeswalkers"
+  },
+  "setCode": null,
+  "setName": null,
+  "year": 2009,
+  "rarity": "mythic",
+  "structure": "5-mono",
+  "colors": "WUBRG"
+}

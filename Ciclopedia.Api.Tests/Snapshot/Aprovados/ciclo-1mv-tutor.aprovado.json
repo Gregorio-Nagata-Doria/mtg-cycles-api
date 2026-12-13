@@ -1,0 +1,115 @@
+{
+  "slug": "cycle-1mv-tutor",
+  "cartas": [
+    {
+      "nome": {
+        "pt": "Tutor Esclarecido",
+        "en": "Enlightened Tutor"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea",
+        "en": "Instant"
+      },
+      "image": "https://cards.scryfall.io/normal/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516",
+      "scryfallId": "1c9675fb-1a89-420f-aea8-50e0642f549c",
+      "set": "dmr",
+      "collectorNumber": "6",
+      "rarity": "rare",
+      "cmc": 1,
+      "releasedAt": "2023-01-13",
+      "cores": [
+        "W"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Tutor Místico",
+        "en": "Mystical Tutor"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea",
+        "en": "Instant"
+      },
+      "image": "https://cards.scryfall.io/normal/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg?1783918491",
+      "scryfallId": "36fa9a0b-b0c9-43ea-ba11-99d7982f974e",
+      "set": "dmr",
+      "collectorNumber": "60",
+      "rarity": "rare",
+      "cmc": 1,
+      "releasedAt": "2023-01-13",
+      "cores": [
+        "U"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Tutor Vampírico",
+        "en": "Vampiric Tutor"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea",
+        "en": "Instant"
+      },
+      "image": "https://cards.scryfall.io/normal/front/3/4/34a0203f-9cce-43a4-9cb7-8ce6647895cd.jpg?1783918468",
+      "scryfallId": "34a0203f-9cce-43a4-9cb7-8ce6647895cd",
+      "set": "dmr",
+      "collectorNumber": "108",
+      "rarity": "mythic",
+      "cmc": 1,
+      "releasedAt": "2023-01-13",
+      "cores": [
+        "B"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Transação Aleatória",
+        "en": "Gamble"
+      },
+      "typeLine": {
+        "pt": "Feitiço",
+        "en": "Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg?1783918462",
+      "scryfallId": "8e37fae5-ddd0-4e16-8581-71579f89d9c5",
+      "set": "dmr",
+      "collectorNumber": "121",
+      "rarity": "rare",
+      "cmc": 1,
+      "releasedAt": "2023-01-13",
+      "cores": [
+        "R"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Tutor Proficiente",
+        "en": "Worldly Tutor"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea",
+        "en": "Instant"
+      },
+      "image": "https://cards.scryfall.io/normal/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434",
+      "scryfallId": "f39aa2e9-e294-4ce6-bf5e-e1f579101a7a",
+      "set": "dmr",
+      "collectorNumber": "185",
+      "rarity": "rare",
+      "cmc": 1,
+      "releasedAt": "2023-01-13",
+      "cores": [
+        "G"
+      ]
+    }
+  ],
+  "nome": {
+    "pt": "Tutores",
+    "en": "Tutors"
+  },
+  "setCode": "dmr",
+  "setName": "Dominaria Remastered",
+  "year": 2023,
+  "rarity": "rare",
+  "structure": "5-mono",
+  "colors": "WUBRG"
+}

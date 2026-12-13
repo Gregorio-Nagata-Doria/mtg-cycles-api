@@ -1,0 +1,2009 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-jud-incarnation",
+      "nome": {
+        "pt": "Encarnações",
+        "en": "Incarnations"
+      },
+      "setCode": "jud",
+      "setName": "Judgment",
+      "year": 2002,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/8/58095f6b-d937-4871-b3af-5c6a1d9c04b3.jpg",
+        "https://cards.scryfall.io/small/front/4/4/44670666-9028-4b4a-a5af-a3bf35fc6a21.jpg",
+        "https://cards.scryfall.io/small/front/3/7/37de06dc-c0c1-4edb-9732-2d16dbabfb31.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa2920af-e6a1-4939-ab59-67af4430e5b8.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9f4b7fc-8793-43af-ade3-b23846a80457.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-jud-wish",
+      "nome": {
+        "pt": "Desejos",
+        "en": "Wishes"
+      },
+      "setCode": "jud",
+      "setName": "Judgment",
+      "year": 2002,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/c/dc409ded-41f3-4f14-8199-72a9fe98bac0.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca097675-5e82-493d-beab-9fc11efd7492.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7bf134c9-a50d-4eff-a5a8-7cfe6a010080.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1c9b692a-e832-4612-a6ec-93b52f6a0410.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2478a8d2-ca44-4c42-8d75-dd9cb1b59f61.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-living-weapon",
+      "nome": {
+        "pt": "Armas vivas",
+        "en": "Living Weapons"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/7/97873c66-6bff-4d79-850c-1e2663098ef4.jpg",
+        "https://cards.scryfall.io/small/front/a/b/ab8b1ec2-9303-4722-8644-b3bc1a5c387f.jpg",
+        "https://cards.scryfall.io/small/front/f/d/fd4aade3-b1e3-43d1-b4a8-6b55ecdb4327.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f9cc132f-d4c1-4bc4-9c9e-f63ab5e7d094.jpg",
+        "https://cards.scryfall.io/small/front/3/4/34c599c7-bcc1-4005-b830-1fa4811af66e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-m-foretell-spell",
+      "nome": {
+        "pt": "Mágicas com Prever míticas",
+        "en": "Mythic Foretell Spells"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/a/ea660d42-a441-48d8-98c1-00933cde94a4.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2ac5bca0-35fe-47be-a78c-d5eac68a3bfa.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c5bbffb9-1f1c-40e5-97f4-29bf1fc68625.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb3377d9-eec3-49b9-a3a7-e540d2038f51.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-m-god",
+      "nome": {
+        "pt": "Deuses míticos",
+        "en": "Mythic Gods"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/6/f6cd7465-9dd0-473c-ac5e-dd9e2f22f5f6.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d131784-c1a3-463e-a37b-b720af67ab62.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea7e4c65-b4c4-4795-9475-3cba71c50ea5.jpg",
+        "https://cards.scryfall.io/small/front/2/2/22a6a5f1-1405-4efb-af3e-e1f58d664e99.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-rune",
+      "nome": {
+        "pt": "Runas",
+        "en": "Runes"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/e/0e31b716-f325-445a-9098-9ca75d7b35a4.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d5c1a271-2107-462a-9d4a-9c7fbcfa8d77.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6f75a5e5-70df-49c3-abe1-8cc6975f5171.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47faee66-b274-466a-890e-bb396dda943d.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5c0d507b-fc08-46cb-b092-484fa4adeef6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-snow-scaler",
+      "nome": {
+        "pt": "Criaturas que crescem com Neve",
+        "en": "Snow Scalers"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/6/b65c215d-562d-4c7c-bc9f-b1d741050158.jpg",
+        "https://cards.scryfall.io/small/front/e/4/e4386e5c-32b1-4096-a93f-fedd1a4801fc.jpg",
+        "https://cards.scryfall.io/small/front/d/8/d8606f40-0af4-443b-a413-a88dc3e8f32e.jpg",
+        "https://cards.scryfall.io/small/front/b/2/b251aa7c-d011-4b52-ab92-415d536c0182.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42f01f4d-491e-4f25-a017-a0d9c437ac8c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/3/c3ea690f-fd4e-4d05-b815-22d97736e894.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e5c54795-d555-4972-b72d-b2d2374bed9b.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88bf1a67-61f7-4f03-b677-a874b64c989e.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c91b356-b5d8-4239-bb45-dec7f673868d.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75720c1b-8b04-4e45-ab47-018c04576e83.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-gearhulk",
+      "nome": {
+        "pt": "Gearhulks",
+        "en": "Gearhulks"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/b/7b10947b-c276-41c4-b72c-efcddd94d13b.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d52868cb-087e-4f91-91bc-455f2e2e7cd7.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0f43147-4552-48fd-be0a-0629b9a0ad69.jpg",
+        "https://cards.scryfall.io/small/front/0/1/0130b99e-5b2f-4482-b141-752e59b72c31.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-puzzleknot",
+      "nome": {
+        "pt": "Nós-enigma",
+        "en": "Puzzleknots"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/0/00d594df-c51b-4936-9af1-536dab1792ae.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7a1c11ca-c81b-451e-a767-68865827e06d.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d123031-6702-4d49-a788-42eb6dbc569e.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b1639c3-f22d-4246-9252-219a4b2b2999.jpg",
+        "https://cards.scryfall.io/small/front/8/9/899d7420-f16d-4910-adf7-6deff47ecf1e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-thriving-creature",
+      "nome": {
+        "pt": "Criaturas prósperas",
+        "en": "Thriving Creatures"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/e/8edc7c57-9298-4fad-a0c2-4b75b944e2ce.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61a112a3-ae4e-4aba-86ac-74a8960a6326.jpg",
+        "https://cards.scryfall.io/small/front/5/2/52ba911b-6a52-4430-8f61-63bdae25c16a.jpg",
+        "https://cards.scryfall.io/small/front/b/b/bbc3184a-eeda-4f22-92de-257c20cff6e2.jpg",
+        "https://cards.scryfall.io/small/front/5/a/5acf10ec-f2dd-4569-909b-ac52a9ed6adf.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-banner",
+      "nome": {
+        "pt": "Estandartes",
+        "en": "Banners"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/8/7855528a-ede9-49a9-8749-795a004fd927.jpg",
+        "https://cards.scryfall.io/small/front/6/8/684dc050-a66b-4364-9880-56f383db6c0a.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fe10c56d-a8e1-495d-a03a-0b920b44182f.jpg",
+        "https://cards.scryfall.io/small/front/1/6/1695cf35-8f7c-4674-bfd3-43520b13d084.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9990bdff-c27a-447f-b530-d8b7614fe9a0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-c-3mno-creature",
+      "nome": {
+        "pt": "Criaturas de seis manas em três cores comuns",
+        "en": "Common Six-Mana Three-Color Creatures"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/b/1b7f7158-4a31-4a1c-bf3b-574c0b09276a.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8986cb2e-76e0-41f3-8810-3d11c39a527a.jpg",
+        "https://cards.scryfall.io/small/front/1/9/192d77ef-e8b5-44e2-842b-2c1f342c1e69.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7df9759e-1072-4a6a-be57-f73b15bf3847.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5d9aa9b-1ed4-46db-89d1-6c9593c29f55.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-charm",
+      "nome": {
+        "pt": "Charms",
+        "en": "Charms"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/f/8f7b7598-35b0-4bb5-8347-8c868500f846.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca268705-ef04-4bf1-8a5d-866bb3e5bb61.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c35fb7a3-7c7f-4470-b1ad-5b8709a608e6.jpg",
+        "https://cards.scryfall.io/small/front/9/9/993c9028-9b1b-4903-81b2-3cf4f37b7229.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e2ee3e36-a849-42b0-b84b-027a08427c35.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-khan",
+      "nome": {
+        "pt": "Khans",
+        "en": "Khans"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/8/c8b432a7-53da-4480-b571-e6feb1364a3a.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f210adb7-b389-4672-a3eb-0ced9bfe190c.jpg",
+        "https://cards.scryfall.io/small/front/1/3/13f4bafe-0d21-47ba-8f16-0274107d618c.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffa2b070-952e-4242-83bb-3e73135ceeeb.jpg",
+        "https://cards.scryfall.io/small/front/0/3/03032d89-caca-43ff-b2ea-028e376c829c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-r-2mno-creature",
+      "nome": {
+        "pt": "Criaturas de cinco manas em três cores raras",
+        "en": "Rare Five-Mana Three-Color Creatures"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/c/6c5bb5d2-181a-44ea-9b56-87f8d96bf634.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75a8df73-0141-4c07-87d8-b1f34a4b374b.jpg",
+        "https://cards.scryfall.io/small/front/2/9/297c336b-3f70-4518-b1f1-7b773774895d.jpg",
+        "https://cards.scryfall.io/small/front/4/0/408e3f12-53d5-45f4-8ccc-6c00f8a9c6fe.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb39e674-919d-4db6-9ac1-cfa1cca02207.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-r-two-color",
+      "nome": {
+        "pt": "Ciclo de duas cores raro",
+        "en": "Rare Two-Color Cycle"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "rare",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/2/32374918-1bcb-4516-96af-f27da752517e.jpg",
+        "https://cards.scryfall.io/small/front/3/9/39643107-8873-42f6-9b4d-b546a0a976ba.jpg",
+        "https://cards.scryfall.io/small/front/5/5/557e8303-a021-4257-b41a-7d25f04618c8.jpg",
+        "https://cards.scryfall.io/small/front/4/c/4c64af58-963d-497b-ab95-104839d96b94.jpg",
+        "https://cards.scryfall.io/small/front/a/b/ab4e0b33-dad1-4443-a7c7-a7bab067d04a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-reveal-morpher",
+      "nome": {
+        "pt": "Criaturas com Metamorfose reveladora",
+        "en": "Reveal Morphers"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/8/a8684039-e4d9-4e48-9a41-7ccf4a795507.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9ff29b2c-2156-45fd-a2dd-655b8d208197.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c9c67b11-a82e-4a25-88a4-5771ab5c4f00.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53926b92-adf0-4bb2-873f-103d9a1bdda8.jpg",
+        "https://cards.scryfall.io/small/front/f/7/f77258fc-8683-4656-84a3-4df4ea2a8435.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-u-2mno-creature",
+      "nome": {
+        "pt": "Criaturas de cinco manas em três cores incomuns",
+        "en": "Uncommon Five-Mana Three-Color Creatures"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/5/a5c69876-809d-4af3-9fd6-3bac41541dad.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d6341345-55a6-43f3-915a-c03afea92ec3.jpg",
+        "https://cards.scryfall.io/small/front/0/4/04135bf7-2bcf-4a92-80f0-6d5eefca551b.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d6912c5b-6aff-4506-96ca-acb5ce660322.jpg",
+        "https://cards.scryfall.io/small/front/a/e/ae0de2c9-957e-41ee-8899-b93e6f1091dc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lci-c-craft",
+      "nome": {
+        "pt": "Cartas com Confeccionar comuns",
+        "en": "Common Craft Cards"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/9/099a1d1c-72ba-468e-9385-8f93e1fce001.jpg",
+        "https://cards.scryfall.io/small/front/a/c/ac5e9a53-cc4f-4ced-8088-5a73d619eae3.jpg",
+        "https://cards.scryfall.io/small/front/d/b/dbaa9a2d-e9fd-4746-a26c-f99ae731f024.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1d8d8ef-c8b2-4e7c-89e4-b381dff20584.jpg",
+        "https://cards.scryfall.io/small/front/7/8/78b1b412-228a-4e05-a4b3-8159ebf54dc6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lci-god",
+      "nome": {
+        "pt": "Deuses",
+        "en": "Gods"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1ca79dd4-67fc-496c-96fc-489b039c4932.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a9d71007-bc04-4dff-ad3f-e2c0b5b4400e.jpg",
+        "https://cards.scryfall.io/small/front/6/2/627c392c-4d18-4eb2-a4e8-c668f61f5487.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0cbc43a3-8cba-4988-9de1-c89aedd79ada.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lci-r-land-dfc",
+      "nome": {
+        "pt": "Terrenos de face dupla raros",
+        "en": "Rare Double-Faced Lands"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "rare",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/a/4a6bec46-1acd-4726-b8d9-3045ac6a2ea2.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf573fb7-fa6c-4df7-8e5e-1e071585361e.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99255a66-b868-45fc-a2a9-0c89bd851b69.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d61d8895-7f2e-4c77-951f-4f1a49e96f57.jpg",
+        "https://cards.scryfall.io/small/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-boon",
+      "nome": {
+        "pt": "Bênçãos",
+        "en": "Boons"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/2/e28de37e-84d5-4dc7-b36c-e14da5924729.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70e7ddf2-5604-41e7-bb9d-ddd03d3e9d0b.jpg",
+        "https://cards.scryfall.io/small/front/e/b/ebb6664d-23ca-456e-9916-afcd6f26aa7f.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d573ef03-4730-45aa-93dd-e45ac1dbaf4a.jpg",
+        "https://cards.scryfall.io/small/front/3/6/367dbefe-3366-408e-9fcf-7dc00f8cc201.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-circle-protection",
+      "nome": {
+        "pt": "Círculos de Proteção",
+        "en": "Circles of Protection"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "common",
+      "structure": null,
+      "colors": "W",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/d/edab2933-5970-4a17-ac00-abcd2c048fdc.jpg",
+        "https://cards.scryfall.io/small/front/8/4/848b1a7f-e8ba-40b5-92b7-af1e963a0319.jpg",
+        "https://cards.scryfall.io/small/front/1/a/1ae32d20-b438-4f43-b603-e8f706ecfb03.jpg",
+        "https://cards.scryfall.io/small/front/b/3/b3dd94c5-42f6-4148-be6e-2a3a4226cc0e.jpg",
+        "https://cards.scryfall.io/small/front/9/2/92df19c9-e127-42d9-8dd2-7fa5a7095428.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-lace",
+      "nome": {
+        "pt": "Mágicas do ciclo Lace",
+        "en": "Lace Spells"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/f/2facf462-55cd-4da4-997f-2cf4add75628.jpg",
+        "https://cards.scryfall.io/small/front/2/3/23749375-1416-47a4-9251-52f41fe2fae9.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6ff1cefc-62cb-4525-b0c5-2b09603b4314.jpg",
+        "https://cards.scryfall.io/small/front/7/2/72ea2048-57bc-43d5-8987-33ca727f1a97.jpg",
+        "https://cards.scryfall.io/small/front/3/8/38cb601b-a35c-412e-b386-e77dad3daa54.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-lucky-charm",
+      "nome": {
+        "pt": "Amuletos da sorte",
+        "en": "Lucky Charms"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/6/76693233-7961-4b7e-80f2-ed90e494c4aa.jpg",
+        "https://cards.scryfall.io/small/front/5/7/5786de12-cade-43c2-a6b0-0c5b294b9d0e.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9964d8d8-dc97-4e5f-9f52-173f7e2c37fd.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a2931ae0-7836-4000-b9ec-f2029ebf5d96.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcae01a2-171b-47cd-87be-f1e4e5314326.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-moxen",
+      "nome": {
+        "pt": "Moxen",
+        "en": "Moxen"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/0/b0e1427c-05cd-465b-be59-97ed6e39f7ba.jpg",
+        "https://cards.scryfall.io/small/front/9/2/92bcd1ce-19b1-4d78-8b09-95242ca08d76.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8ebe4be7-e12a-4596-a899-fbd5b152e879.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8945585f-4773-493d-a0fe-d707db910b38.jpg",
+        "https://cards.scryfall.io/small/front/8/2/82da0972-b17b-4600-9efd-e9430a0db04b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-slush-art",
+      "nome": {
+        "pt": "Cartas de arte reaproveitada",
+        "en": "Slush Art Cards"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/1/c15e8a42-89de-42bc-8d5f-33426d207c3a.jpg",
+        "https://cards.scryfall.io/small/front/b/6/b6cef408-5b4b-49f6-9531-be544815b93f.jpg",
+        "https://cards.scryfall.io/small/front/9/6/96c21429-98d3-416b-be00-6aa9c4c5a006.jpg",
+        "https://cards.scryfall.io/small/front/b/1/b13bf496-f3c0-4c13-8282-e7abfab6a198.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55fe6449-1f23-43dc-adee-d144cd505b5c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-ward",
+      "nome": {
+        "pt": "Cartas com Guarda",
+        "en": "Ward Cards"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "W",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/15967a39-303f-457d-bcde-51837c8d63e1.jpg",
+        "https://cards.scryfall.io/small/front/9/3/93f9f0f2-e1cc-4740-888c-1336c6de0a27.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f6118b2-fe01-425a-a2ed-6d7c42286c8e.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0c64c01-c2aa-470b-88c6-3d3e4a969649.jpg",
+        "https://cards.scryfall.io/small/front/4/9/49b22665-1501-420a-82ad-f71f6768bcf8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-anti-landwalk-enchant",
+      "nome": {
+        "pt": "Encantamentos contra Transposição",
+        "en": "Anti-Landwalk Enchantments"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/d/cd860a1d-aa17-4579-b9b1-d101d2416387.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cf05e5c9-b7e4-4bd8-ab73-b54565710527.jpg",
+        "https://cards.scryfall.io/small/front/9/4/94e2aa9e-af6a-41c6-99a8-ca9335730ddb.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a432d6ae-a17f-484b-ad55-4b4b6674ba8d.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0d78f0fc-3ab2-46ee-b5a9-55ae97d08c1a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-battery",
+      "nome": {
+        "pt": "Baterias",
+        "en": "Batteries"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/0/d0c66e64-e357-457d-8302-b3a1fc0c56ce.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35393661-2c53-46f0-bb33-2390d552b060.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4671fa01-4a9e-4cd9-8154-b0d45e11b702.jpg",
+        "https://cards.scryfall.io/small/front/3/6/363cc5d6-70f8-4a3c-92bd-8f49774bdce2.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35fbbe41-d21b-4028-905f-054c44d30eb2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-color-wash-instant",
+      "nome": {
+        "pt": "Mágicas Instantâneas de lavagem de cor",
+        "en": "Color Wash Instants"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/6/461d7c11-3a7d-42c2-bb6b-0a43779e6842.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11d1f02d-533e-4b77-a72a-ff5f91ae0626.jpg",
+        "https://cards.scryfall.io/small/front/e/d/eda7177f-1354-4008-aaaa-2c8b823ed5e9.jpg",
+        "https://cards.scryfall.io/small/front/2/9/29a50f72-9524-4440-9380-9d3e0b693351.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f323c3bb-cece-4035-b1a7-c4817cf7a08c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-elder-dragon",
+      "nome": {
+        "pt": "Dragões Anciões",
+        "en": "Elder Dragons"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/c/2c1dbc62-ceb5-4540-ae38-901e5deafc75.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8cd7d7e1-f928-4429-9a59-ba0590a78e98.jpg",
+        "https://cards.scryfall.io/small/front/a/d/ad64874d-ce33-4e0a-bcca-723f129ef415.jpg",
+        "https://cards.scryfall.io/small/front/7/2/729feb73-4581-4f9d-ba47-bece72481b86.jpg",
+        "https://cards.scryfall.io/small/front/2/2/22ea73ec-1325-4437-a23f-dcda1767c713.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-glyph",
+      "nome": {
+        "pt": "Glifos",
+        "en": "Glyphs"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/a/ba1384e5-d140-4074-9548-250af09cb413.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee39da13-4b8a-4796-a7c2-aaa11992d573.jpg",
+        "https://cards.scryfall.io/small/front/3/3/332bfce9-052d-42e9-a407-4a1dd59e0f2a.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e9c153c-9224-491b-bc84-8a9f0a83ee5a.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a67e8214-a192-4143-9d5e-d0e254e1bf6e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-c-sliver",
+      "nome": {
+        "pt": "Slivers comuns",
+        "en": "Common Slivers"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/2/82846d31-4981-4ef1-85c3-703569146a84.jpg",
+        "https://cards.scryfall.io/small/front/7/9/79a53c29-6753-4f6b-b4ee-00c1adf7e9c6.jpg",
+        "https://cards.scryfall.io/small/front/5/0/507097eb-6b50-47ae-a545-df76b743b2bd.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca9aea1a-6f50-4f66-9f36-2e214dce41b4.jpg",
+        "https://cards.scryfall.io/small/front/3/0/30a60b2d-aeeb-4dbf-bf1a-20a274fe323f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-gempalm",
+      "nome": {
+        "pt": "Gempalms",
+        "en": "Gempalms"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/b/dbc66291-fdcc-4106-8875-94d2b0a70deb.jpg",
+        "https://cards.scryfall.io/small/front/6/7/67bda65b-2e26-4531-9f6a-952df314c8f7.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e9943ac-9e3f-4ee0-b5fd-3b0fb17097d8.jpg",
+        "https://cards.scryfall.io/small/front/2/6/2687c311-fd0c-4fe0-bce8-e3f412216796.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f93d89f5-3e77-4dc0-935b-e6f6a3e968d2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-invoker",
+      "nome": {
+        "pt": "Invocadores",
+        "en": "Invokers"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/c/4c66afc4-3d6d-4ce7-acfc-a4ad34aa3e99.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16184709-f370-40cc-91f2-849a44ac451a.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fea393a4-58c8-4a42-bd95-a3312504f2e2.jpg",
+        "https://cards.scryfall.io/small/front/1/3/13a68534-2d9a-47e9-9d2a-cb6df4362aa9.jpg",
+        "https://cards.scryfall.io/small/front/9/4/94d0235d-7176-44a2-8e95-eb231f4af441.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-muse",
+      "nome": {
+        "pt": "Musas",
+        "en": "Muses"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/c/6c45fd87-7b44-4e1a-b30f-41220b69d9e6.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9e36cf11-5dfb-4593-8335-f739b7c7829c.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa432e4e-ff23-4ad2-8d0a-403efee86f11.jpg",
+        "https://cards.scryfall.io/small/front/4/c/4cbc94fb-9e3f-4075-bb6a-8f04862dc585.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35b13321-e429-4497-aef2-93a9df421d38.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-r-sliver",
+      "nome": {
+        "pt": "Slivers raros",
+        "en": "Rare Slivers"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/3/1346fa14-1d9f-4c6a-887d-d3a93de00743.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8bf966ff-0fd0-404d-be91-5b0c21035d73.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c04ab6b6-27ee-4c93-a87c-cbc3743f4faf.jpg",
+        "https://cards.scryfall.io/small/front/9/0/9091d908-456f-4127-857d-b22fdb4f2fd9.jpg",
+        "https://cards.scryfall.io/small/front/3/3/33803c12-1d78-49fe-a3a3-7f47c60a96b6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lgn-u-sliver",
+      "nome": {
+        "pt": "Slivers incomuns",
+        "en": "Uncommon Slivers"
+      },
+      "setCode": "lgn",
+      "setName": "Legions",
+      "year": 2003,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/2/e264369a-ab81-4938-9fa6-7c3e069442f4.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f68c4c2-91b5-4ffe-9dff-a6834038aa94.jpg",
+        "https://cards.scryfall.io/small/front/b/e/bec97e3c-7b75-4abb-a50e-86bc8cc3bf06.jpg",
+        "https://cards.scryfall.io/small/front/a/8/a8d6f7a6-7b6a-44f4-be04-7c02806b9f09.jpg",
+        "https://cards.scryfall.io/small/front/f/d/fdf5a106-5fb7-40e4-82a7-db559302a923.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-c-changeling",
+      "nome": {
+        "pt": "Changelings comuns",
+        "en": "Common Changelings"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/2/f2258bd3-e38b-4029-a9fb-f9ae86dbbc3a.jpg",
+        "https://cards.scryfall.io/small/front/0/6/068518d2-f061-4061-b208-158e991156b6.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6f1d8e26-304b-4571-9b33-7713265d9bbf.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d4732342-71a4-4079-b549-f4454945273a.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa41edf8-88a1-46dd-8315-b0afe7e14b7e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-clash-counter-creature",
+      "nome": {
+        "pt": "Criaturas com marcador por Confronto",
+        "en": "Clash Counter Creatures"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/9/e9fdb060-8f4d-453a-9516-92c390fbc85a.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a439c0ca-0cb2-4293-825e-1a72159953b9.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f2459953-a4b5-4a9c-85ed-928b684d7240.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d116839f-6a3a-4a2e-a3ab-ea177c012746.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f2a2b029-02ba-46b0-88a2-99025727cc56.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-command",
+      "nome": {
+        "pt": "Comandos",
+        "en": "Commands"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/e/8ee73fe8-d52b-43bb-ab91-5545192be676.jpg",
+        "https://cards.scryfall.io/small/front/8/2/829e3d6e-5d7c-4cc4-a7a6-7cbf5a7442ba.jpg",
+        "https://cards.scryfall.io/small/front/7/5/752bf7fd-c49e-42fa-bbdd-8ca5d4c89b2b.jpg",
+        "https://cards.scryfall.io/small/front/5/1/512367a2-f8f6-4c28-9eb3-8e04d2694e4b.jpg",
+        "https://cards.scryfall.io/small/front/4/0/40d2c5b9-cef9-4763-8e65-e3b1418c0ad3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-incarnation",
+      "nome": {
+        "pt": "Encarnações",
+        "en": "Incarnations"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/154a335d-188d-49c3-af6d-c8e702b4b3ba.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2eec6ab7-afbe-46ea-a7a6-6b678256f33e.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b608658-9150-439b-b0a0-4a994722b95c.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5f560199-7703-4e2a-8e2d-5728f6efef46.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5cede0be-1bdd-4392-beaf-b83d0b780eb7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/a/da70a20f-213e-4d79-a46f-1ef1fc3f4a51.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cd702cf1-10ca-4448-9fb1-b6de635e839c.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba98d363-194b-4bc0-b9fe-987c498ab6fa.jpg",
+        "https://cards.scryfall.io/small/front/6/3/63056eb9-4257-4530-8ff4-6909a2cedf47.jpg",
+        "https://cards.scryfall.io/small/front/8/5/85004079-f9fa-4a05-904d-a77782c4165c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-lorwyn-five",
+      "nome": {
+        "pt": "Os cinco de Lorwyn",
+        "en": "Lorwyn Five"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/a/2a1470a6-d09d-4a2a-84a6-d56e32ed237a.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cdffb058-1af0-41bb-956a-ae10e092c389.jpg",
+        "https://cards.scryfall.io/small/front/1/6/1662fcb1-f142-43ff-b682-6827dea2ff7e.jpg",
+        "https://cards.scryfall.io/small/front/3/1/317e7ab7-7639-4877-aae2-3746563f2ec9.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca6f13a2-9243-4ce9-9f71-bed74355b781.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-r-changeling",
+      "nome": {
+        "pt": "Changelings raros",
+        "en": "Rare Changelings"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/d/adfff880-cbf6-4085-bc05-c72658b75f25.jpg",
+        "https://cards.scryfall.io/small/front/e/1/e148481d-a969-40d9-9335-d0e06ad8245b.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b870a7aa-0836-4e3e-8be9-3299bdaded81.jpg",
+        "https://cards.scryfall.io/small/front/3/9/39938a5a-385b-47ba-a07b-8917cba14fd3.jpg",
+        "https://cards.scryfall.io/small/front/1/5/15401ca4-f6cd-400e-8e5e-ea47493b56a4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-token-fuel",
+      "nome": {
+        "pt": "Combustível de fichas",
+        "en": "Token Fuel"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9e344859-7248-4498-8303-252f196a007b.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f240d225-9fbf-438a-93c3-5fef325035e8.jpg",
+        "https://cards.scryfall.io/small/front/0/4/040e1039-1943-4c2d-aa98-b7f9519de321.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb0d4d3f-d3ad-4c70-b9af-9bfcdd9efd1f.jpg",
+        "https://cards.scryfall.io/small/front/3/1/311c5f1d-7e3b-4397-b05b-f20bde2dc164.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-typal-cantrip",
+      "nome": {
+        "pt": "Cantrips de tipo de criatura",
+        "en": "Typal Cantrips"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/0/e0b61fb2-11e5-45ae-873d-85f79f161950.jpg",
+        "https://cards.scryfall.io/small/front/f/d/fd13d2c1-3db7-4fdc-9321-57c9d6e8c3ae.jpg",
+        "https://cards.scryfall.io/small/front/5/6/568586ca-8a02-4a77-bd65-c0b4a74c429d.jpg",
+        "https://cards.scryfall.io/small/front/0/4/046fa2db-4c73-401a-b9a4-b039554be625.jpg",
+        "https://cards.scryfall.io/small/front/0/f/0fe6051f-6252-4ad1-90ab-d21705a708d1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-typal-revealer",
+      "nome": {
+        "pt": "Reveladores de tipo de criatura",
+        "en": "Typal Revealers"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/a/6a7a9110-6aea-460b-91fa-5f8a507160e7.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9e07a38a-2d88-4b01-9634-f24cbc8d96d6.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b7184715-3ed3-4f56-9bf3-ff431cca86be.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b6ea1c8-ca58-4240-adb7-71cd49664414.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f9c411a0-b8dd-4394-852a-a29dbcec953b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lrw-u-changeling",
+      "nome": {
+        "pt": "Changelings incomuns",
+        "en": "Uncommon Changelings"
+      },
+      "setCode": "lrw",
+      "setName": "Lorwyn",
+      "year": 2007,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/4/24f0c586-a1a5-4907-801a-7815c4dceb39.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a72b078e-e324-4775-9d38-08943017a48e.jpg",
+        "https://cards.scryfall.io/small/front/d/7/d7218726-dfa2-4d13-a210-5d54024e2d27.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f2e8f24-2ee1-4516-bf60-7fe6a0c4baec.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d5b9719-2861-477e-bb78-225fd03d7bbc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "ltc",
+      "setName": "Tales of Middle-earth Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c7ac04c-8510-468b-aa6f-f249bde9ff87.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56a66d3b-3308-4db7-8fc1-97bb85bdcbf3.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56910251-6339-4f8b-b863-29caab4965d8.jpg",
+        "https://cards.scryfall.io/small/front/6/4/6487ccbf-f6cd-45a6-8514-2c458b655ef2.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0a7a648-125a-4cf4-bf8b-e1773d8723ff.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "ltc",
+      "setName": "Tales of Middle-earth Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/d/dd4a00ff-2206-4e12-a0ab-61ed82c9e6c5.jpg",
+        "https://cards.scryfall.io/small/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg",
+        "https://cards.scryfall.io/small/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg",
+        "https://cards.scryfall.io/small/front/8/f/8fa46d54-563d-4b5c-9c69-5ab37dd529b3.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltr-landcycler",
+      "nome": {
+        "pt": "Cicladores de terreno",
+        "en": "Landcyclers"
+      },
+      "setCode": "ltr",
+      "setName": "The Lord of the Rings: Tales of Middle-earth",
+      "year": 2023,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/1/c1bd3bc0-77bd-40fe-b4f1-835a04cb6e41.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0ce44270-a684-4489-9077-521456e6dfaa.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a6539e26-b63b-4725-9407-caaf451de084.jpg",
+        "https://cards.scryfall.io/small/front/6/9/6989018c-37b1-4282-a4af-9cc97f160b4d.jpg",
+        "https://cards.scryfall.io/small/front/8/5/85d22d5d-3875-42ff-b51e-c6e21db201f5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltr-u-saga",
+      "nome": {
+        "pt": "Sagas incomuns",
+        "en": "Uncommon Sagas"
+      },
+      "setCode": "ltr",
+      "setName": "The Lord of the Rings: Tales of Middle-earth",
+      "year": 2023,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/a/9ae65f96-7bfd-4390-88bf-764c26bf4668.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb11c04f-6f17-4da4-bbf6-0bd09de6e544.jpg",
+        "https://cards.scryfall.io/small/front/6/a/6a780abd-f276-40d3-b2af-d2e47d858d3d.jpg",
+        "https://cards.scryfall.io/small/front/0/4/04dcef75-6f98-4233-ae32-6fe41724c8e0.jpg",
+        "https://cards.scryfall.io/small/front/2/7/27347256-2ac4-4b12-b288-0a8d578a1ff2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m10-enemy-hate",
+      "nome": {
+        "pt": "Cartas de hate em cores inimigas",
+        "en": "Enemy Hosers"
+      },
+      "setCode": "m10",
+      "setName": "Magic 2010",
+      "year": 2009,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/6/c69ffb67-0454-48b1-8043-e7f8fb12bb54.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4dc68a06-9d79-4be8-b4ce-ecd4d0e4ce29.jpg",
+        "https://cards.scryfall.io/small/front/7/7/77b32384-985b-484a-a96f-66b23f3d0208.jpg",
+        "https://cards.scryfall.io/small/front/c/4/c425d61c-f224-4ba6-a32e-44e3a3954c1b.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a216a729-6283-4c2b-90fe-ec8f3b9c570f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m10-typal-lord",
+      "nome": {
+        "pt": "Lordes de tipo de criatura",
+        "en": "Typal Lords"
+      },
+      "setCode": "m10",
+      "setName": "Magic 2010",
+      "year": 2009,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/6/e6c26b98-790e-403b-b94b-261a4c92e721.jpg",
+        "https://cards.scryfall.io/small/front/b/9/b9826a2e-361e-4701-9177-0907c0c6dc9f.jpg",
+        "https://cards.scryfall.io/small/front/6/3/639b48f0-3426-46cf-b857-4611f7de4826.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5c8a4a4-1611-4188-9c59-8aefb016b5ad.jpg",
+        "https://cards.scryfall.io/small/front/5/4/544bc214-e32d-4370-a15f-62812a0420be.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-c-pw-signature",
+      "nome": {
+        "pt": "Mágicas características comuns",
+        "en": "Common Signature Spells"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/8/089b1057-ed1f-45a5-ba95-28aa51713764.jpg",
+        "https://cards.scryfall.io/small/front/3/6/3662d1cc-1279-409f-9f0a-9c15c3407103.jpg",
+        "https://cards.scryfall.io/small/front/3/3/33122581-39fd-44a0-b928-f73e39a0c0f1.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9a5111b5-4911-47f9-bea7-18c4550e167d.jpg",
+        "https://cards.scryfall.io/small/front/8/6/863c9a10-d83f-415b-adf2-2d0f870410b2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-enemy-hate",
+      "nome": {
+        "pt": "Cartas de hate em cores inimigas",
+        "en": "Enemy Hosers"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/6/c69ffb67-0454-48b1-8043-e7f8fb12bb54.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4dc68a06-9d79-4be8-b4ce-ecd4d0e4ce29.jpg",
+        "https://cards.scryfall.io/small/front/7/7/77b32384-985b-484a-a96f-66b23f3d0208.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cf23a422-25a7-4c8a-9cff-24563ec20ea7.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7e354ce5-b4c1-4a9c-99d1-7624301b594b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-leyline",
+      "nome": {
+        "pt": "Leylines",
+        "en": "Leylines"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/262de9ae-d641-4f0e-af6a-03ce0e1c91d3.jpg",
+        "https://cards.scryfall.io/small/front/d/7/d7dbb092-3bb0-445e-ab26-d939cac92a73.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e012d4f3-c387-4910-981b-7532fd355296.jpg",
+        "https://cards.scryfall.io/small/front/5/1/51a2eec5-f892-4466-b6c6-960626ba5640.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5318113-9dfb-492c-9151-de90951d881e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-titan",
+      "nome": {
+        "pt": "Titãs",
+        "en": "Titans"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/8/d8db2b8e-dce9-49b7-833f-381ee55288cb.jpg",
+        "https://cards.scryfall.io/small/front/0/6/065addc8-c235-43cc-a54f-b582826e5df1.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fa6d385-6b8e-45ad-83dc-b477799c05a5.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f1e4a028-6462-4373-9864-a8adfc78d52b.jpg",
+        "https://cards.scryfall.io/small/front/f/e/feee9327-b937-46ba-a2aa-6c015ab6cdd5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-typal-lord",
+      "nome": {
+        "pt": "Lordes de tipo de criatura",
+        "en": "Typal Lords"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/d/2d7da2c3-95d7-464f-af3d-fd891fd148f1.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed43af3c-1070-45d9-9de6-17d07a6ef3c0.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f99b0735-cc3c-48dc-a7ad-b7d9eea45e54.jpg",
+        "https://cards.scryfall.io/small/front/7/8/78563012-b724-4b6e-94e9-8504d3f76d59.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fcb80b4c-35a1-461b-8bad-2679b1dd2e05.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-u-pw-signature",
+      "nome": {
+        "pt": "Mágicas características incomuns",
+        "en": "Uncommon Signature Spells"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/7/f70d1452-6b61-4c63-841f-4256ac498e9f.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b79bea30-3210-4944-b146-3624c9869f45.jpg",
+        "https://cards.scryfall.io/small/front/0/d/0d995382-57a6-40a4-9050-31f57cb8dae3.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84a460bb-276f-45f7-b0da-8457eb3192eb.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5eaa6257-614b-4f39-b7fa-ea5f12f94b64.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m12-c-pw-signature",
+      "nome": {
+        "pt": "Mágicas características comuns",
+        "en": "Common Signature Spells"
+      },
+      "setCode": "m12",
+      "setName": "Magic 2012",
+      "year": 2011,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c71eb81-a077-4c85-a4ce-4ad664486bee.jpg",
+        "https://cards.scryfall.io/small/front/9/7/970f4f34-f834-41a7-aff1-7cef82cefc74.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f14a435-811d-4057-93a9-ce74aa852a09.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b3850f0-13ed-40c5-8423-8b196132a97a.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b8d8806c-43c5-4c6c-9420-6210a17ec2b0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m12-mage",
+      "nome": {
+        "pt": "Magos",
+        "en": "Mages"
+      },
+      "setCode": "m12",
+      "setName": "Magic 2012",
+      "year": 2011,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/8/f82e6a81-6a45-45f9-829d-332859a32257.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a473897f-49eb-4e0f-a5b6-ea75e10be91a.jpg",
+        "https://cards.scryfall.io/small/front/e/a/eabd38e6-1e59-42d2-bd1a-555c77cf6747.jpg",
+        "https://cards.scryfall.io/small/front/0/f/0f69ccfc-e2a9-40af-b8ab-85bffe62c0f4.jpg",
+        "https://cards.scryfall.io/small/front/3/2/32d6c8d3-04a1-4b35-b7d1-18bed82beaf4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m12-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m12",
+      "setName": "Magic 2012",
+      "year": 2011,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c58b63c-e3e5-4575-849c-9a6a00821286.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg",
+        "https://cards.scryfall.io/small/front/b/e/beb039db-7367-4af1-8d85-4951f58e2732.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9945307b-d49d-4d21-bba0-2aebba68d57a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m12-r-pw-signature",
+      "nome": {
+        "pt": "Mágicas características raras",
+        "en": "Rare Signature Spells"
+      },
+      "setCode": "m12",
+      "setName": "Magic 2012",
+      "year": 2011,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/b/bb0a0d33-8862-433b-a078-82472e5f9af0.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47c6b294-3840-4007-a4e3-67309f6581dd.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2cb62846-c5da-4c7c-b0d7-9b677dce68d1.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e8371c83-d7c5-4432-8511-cb3c1dc7d59f.jpg",
+        "https://cards.scryfall.io/small/front/5/6/563c6959-9131-40a6-97ec-12baf6fb7ca0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/b/bb1552a8-27b4-4a95-9022-6fdd59aca28f.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bc1a6867-921d-4912-afae-c3c445ad81e7.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abc382f3-fdb9-4987-acf4-bf1ac4fd2ef7.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa078518-0ce2-4c6f-9061-aa7e22ed7493.jpg",
+        "https://cards.scryfall.io/small/front/8/0/80acb6dc-a9bd-4f12-9025-623416bdfc32.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-legend-spell",
+      "nome": {
+        "pt": "Mágicas de lendas",
+        "en": "Legend Spells"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/9/295096bb-1857-4224-bc7b-307b38cfd338.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c2cd809c-557a-42a5-950b-56b5b47b325b.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e00a2b22-a473-44ae-919f-29bc8be05543.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84df41e9-e973-4441-b17f-434517134d46.jpg",
+        "https://cards.scryfall.io/small/front/3/f/3f9ebf02-56b3-492e-88fb-2e95f13f5764.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33e44e04-8330-49ca-906c-bb9bf0bc84ce.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00cbe506-7332-4d29-9404-b7c6e1e791d8.jpg",
+        "https://cards.scryfall.io/small/front/b/e/beb039db-7367-4af1-8d85-4951f58e2732.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9945307b-d49d-4d21-bba0-2aebba68d57a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-pw-hallmark",
+      "nome": {
+        "pt": "Marcas de Planeswalker",
+        "en": "Planeswalker Hallmarks"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/5/35716e37-1bb2-41e2-bb55-e65126b01ce3.jpg",
+        "https://cards.scryfall.io/small/front/5/8/5870d18e-0303-4722-b7f2-a751f8e372be.jpg",
+        "https://cards.scryfall.io/small/front/d/3/d3f49232-2853-427f-8c20-322e09a3ccde.jpg",
+        "https://cards.scryfall.io/small/front/a/c/aca215b1-7b98-49ce-afae-eeb61058125a.jpg",
+        "https://cards.scryfall.io/small/front/e/b/eb77f6a8-a9d6-4fdd-996e-70877199ebab.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-pw-signature",
+      "nome": {
+        "pt": "Mágicas características",
+        "en": "Signature Spells"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/5/3570c4d9-cd42-4aca-9421-ac44e057a785.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16829504-385c-4154-8e6d-f3fbaf273890.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1cf0c01d-a4a0-43fb-970d-e428e9ac63d7.jpg",
+        "https://cards.scryfall.io/small/front/2/5/25335fee-d320-4622-bcf4-292400dee52b.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5eaa6257-614b-4f39-b7fa-ea5f12f94b64.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-sedge-creature",
+      "nome": {
+        "pt": "Criaturas de tipo de terreno",
+        "en": "Sedge Creatures"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/1/01597ede-94e7-44a4-93c2-7fd1db11e92a.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06f6aab1-c400-4d87-b68e-f36552e7417f.jpg",
+        "https://cards.scryfall.io/small/front/8/4/8422e109-de8d-46ea-a7f8-d5ccb6340497.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0811f91-ed92-4a8e-badd-ae5054e7707d.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7e380b99-0173-4083-a4a2-222ad98b904a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-shandalar-ring",
+      "nome": {
+        "pt": "Anéis de Shandalar",
+        "en": "Shandalar Rings"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/7/a7c740a8-1bbc-4ec8-a72c-01aee9e48f3d.jpg",
+        "https://cards.scryfall.io/small/front/2/0/2082e04f-f972-424e-a724-7a5975215538.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1ee2e94f-5b06-4df0-ba87-4499b1ee4dba.jpg",
+        "https://cards.scryfall.io/small/front/5/4/546e9fc1-03ff-4ae5-9488-51bf2e627486.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47e2aa59-63dc-4e28-8cdc-2ca868ff8f59.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-iconic-creature",
+      "nome": {
+        "pt": "Criaturas icônicas",
+        "en": "Iconic Creatures"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/3/531cba81-afd7-4be4-adec-87edb77ba2a9.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f566741d-a847-4f24-b6fc-7873f0797d59.jpg",
+        "https://cards.scryfall.io/small/front/3/8/3884c05b-c10e-4f1d-a8bd-8b5118657972.jpg",
+        "https://cards.scryfall.io/small/front/2/7/27ce2b55-45bf-4852-a74a-d0b17c6c9c3f.jpg",
+        "https://cards.scryfall.io/small/front/4/3/438bd3c1-98f2-4fcc-8521-995c6c5c1a79.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-magus-staff",
+      "nome": {
+        "pt": "Cajados dos Magi",
+        "en": "Magus Staves"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/2/624fe171-8bd8-4156-b40e-74e2a847d380.jpg",
+        "https://cards.scryfall.io/small/front/6/d/6d6befbd-4fe3-4338-b8ea-13b8b70a7664.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f86bf36b-b83f-4451-8cdc-2a4ccffb93c7.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90a1f830-d19a-4ebf-9573-09b677693dd6.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d207f03d-4c7b-444f-bf95-e63f7004d525.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33e44e04-8330-49ca-906c-bb9bf0bc84ce.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00cbe506-7332-4d29-9404-b7c6e1e791d8.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcb4f983-a4b4-46df-830d-ab3d892c93bb.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a96d0c67-e9f4-46d9-bd74-13a8606fdfe3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-pw-signature",
+      "nome": {
+        "pt": "Mágicas características",
+        "en": "Signature Spells"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/8/583bfbc1-638b-4de5-b865-0b00a69dd073.jpg",
+        "https://cards.scryfall.io/small/front/f/6/f67852a6-ae75-44e7-9e2d-d458c7b9d869.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a734c33c-4fa0-4f7a-943c-14a8aecea1a6.jpg",
+        "https://cards.scryfall.io/small/front/c/a/ca08d3ce-a3a7-49ca-aa2f-4dcdacbf923d.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88b24651-1814-440e-a415-a96c03e51544.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-r-enemy-hate",
+      "nome": {
+        "pt": "Cartas de hate em cores inimigas raras",
+        "en": "Rare Enemy Hosers"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/c/5cfb0f4a-e273-4ffb-91cd-dd1a7b6f6a8f.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e032d1dd-6efc-4f6c-ad3b-30fe74845edf.jpg",
+        "https://cards.scryfall.io/small/front/9/8/98370735-5303-40d4-9e80-cdb40dee18e2.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a94295dc-d078-4f3f-9856-bd0a1899a9ca.jpg",
+        "https://cards.scryfall.io/small/front/5/a/5a5ce47d-ea4f-4e15-adb6-5bb66981ed24.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-r-sliver",
+      "nome": {
+        "pt": "Slivers raros",
+        "en": "Rare Slivers"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/2/a26bb68b-1830-470a-8cea-91edc7db0c57.jpg",
+        "https://cards.scryfall.io/small/front/4/2/425f5d1b-9989-4fd1-88e2-6c3108aefa0b.jpg",
+        "https://cards.scryfall.io/small/front/8/5/85cb40e3-c3ed-4b3f-88ad-6f1305297c6f.jpg",
+        "https://cards.scryfall.io/small/front/3/6/3655d837-945f-4ff5-8952-cff5f7b2d18f.jpg",
+        "https://cards.scryfall.io/small/front/7/7/7745f6a9-400c-4200-9732-86c54247de46.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/7/a79662d5-3b6f-4c5a-8540-63c201027b66.jpg",
+        "https://cards.scryfall.io/small/front/4/2/425da4aa-4374-41b0-a665-568a04f57c38.jpg",
+        "https://cards.scryfall.io/small/front/1/0/109b28dc-c0d1-4b88-b18e-074ac0464e03.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2e2a0e9e-0e45-4af1-9f03-6fd3652933f9.jpg",
+        "https://cards.scryfall.io/small/front/6/5/65cd97cd-6d6e-4512-a050-6851b7527567.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-paragon",
+      "nome": {
+        "pt": "Paradigmas",
+        "en": "Paragons"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/6/361c66c3-b4eb-48aa-a967-255a8db60977.jpg",
+        "https://cards.scryfall.io/small/front/5/a/5afc32ed-c1a9-4c37-bfe0-562818c046fc.jpg",
+        "https://cards.scryfall.io/small/front/3/3/33d7de75-b6e1-44f5-ae1c-e095b41e8d0b.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3ad97067-2b6b-4e60-817c-6414e2739806.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97c3fcca-480f-4acf-b74f-0f37b46fa799.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/9/f9302ba8-7ff2-4eaa-a32d-eedd94f0bb79.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99713bb4-186f-42b6-aa66-e94ec8858e6a.jpg",
+        "https://cards.scryfall.io/small/front/6/0/6087f146-f468-472a-b248-fc7386ea3e63.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e92cc35d-4e97-4be2-8c53-cce68c3374ca.jpg",
+        "https://cards.scryfall.io/small/front/0/7/07eb2476-488b-4610-8567-f0456601f7fd.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-same-color-enhancer",
+      "nome": {
+        "pt": "Reforços da mesma cor",
+        "en": "Same-Color Enhancers"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "common",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/4/6481bf34-192c-4102-8336-4d2d007d9e3c.jpg",
+        "https://cards.scryfall.io/small/front/a/f/af13770d-dddb-4b78-9cd3-4a0dc50472f4.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3125137-bd18-488e-b45e-6fc23828c5bd.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08835364-f82d-4047-8f35-bd8b64760dfc.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d2971049-b916-4b76-b18f-8650d8d2545d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-sedge-creature",
+      "nome": {
+        "pt": "Criaturas de tipo de terreno",
+        "en": "Sedge Creatures"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/f/efedfd1e-5073-47e2-9137-5f2bf4e436e3.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7af346ac-32a6-49a8-986d-834b2c8c0478.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11da48a7-903d-43f5-8085-1b3790ed079a.jpg",
+        "https://cards.scryfall.io/small/front/4/1/4189a909-2e20-4dc7-894c-21446da5b0cf.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e9925c5-98d5-4eb9-8aaa-a96b63a5812d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-sliver",
+      "nome": {
+        "pt": "Slivers",
+        "en": "Slivers"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/e/ae9b4111-ca9f-435b-81c4-0abf65d1384b.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb110a55-c8f9-4627-82c2-edb10db4f380.jpg",
+        "https://cards.scryfall.io/small/front/8/8/888ca52b-1270-4587-804d-1d08b07d7c5d.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b78b8268-b090-4012-a3ba-5daab491f78d.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8db38bd9-bf58-41ca-84b9-f3582670143e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-wall",
+      "nome": {
+        "pt": "Muralhas",
+        "en": "Walls"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/3/734e29ed-9732-4a94-909b-226bb4955930.jpg",
+        "https://cards.scryfall.io/small/front/6/5/65a80677-0d0e-440f-a64f-10ebdb5014a2.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66d46b81-3131-4561-beca-ccf4a0973610.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6f8ac968-3d00-40d8-80b5-e6fe08025de2.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a76ec859-59a6-45b2-bbd8-6f89453fe3ec.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-dig-spell",
+      "nome": {
+        "pt": "Mágicas de escavação",
+        "en": "Dig Spells"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": null,
+      "colors": "WBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/3/d38ad178-35a5-44ad-b80a-d746f3e6a45c.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e960fb5a-70cc-490d-99cf-99bc65485cfb.jpg",
+        "https://cards.scryfall.io/small/front/b/9/b96a7320-089a-4a7e-813f-49ca1620df76.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f320e9f2-963d-468a-bf7a-726ef11e886d.jpg",
+        "https://cards.scryfall.io/small/front/5/8/584e0528-01c2-49fb-aa4a-098172bb17a7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-elder-dragon",
+      "nome": {
+        "pt": "Dragões Anciões",
+        "en": "Elder Dragons"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/e/1e90c638-d4b2-4243-bbc4-1cc10516c40f.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4663bd13-243e-4b8c-9ca8-158576b58803.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d19fdc00-21eb-48dc-966a-6b634dc5a2c4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-monocolor-legend",
+      "nome": {
+        "pt": "Lendas monocolores",
+        "en": "Mono-Color Legends"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/f/2ffcbcda-2ba3-45e7-80c0-85ea3b7eea0c.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19316cbb-d1af-4ab7-b588-78637503e986.jpg",
+        "https://cards.scryfall.io/small/front/7/4/74e49567-8ad6-4ce9-a55d-4db5e0fd9532.jpg",
+        "https://cards.scryfall.io/small/front/5/4/54a4c37d-5eeb-42c9-9688-c2ed0d5044cd.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36d4574a-3266-4497-b145-fb25820d8a7f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/c/4c565076-5db2-47ea-8ee0-4a4fd7bb353d.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e5e12371-f05c-41cf-92ca-7cb17c2f7f1a.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a7939170-f84e-44c6-b8bc-a180cf7f85d9.jpg",
+        "https://cards.scryfall.io/small/front/3/5/3553a70e-75de-4a8c-9b20-92cd4a317101.jpg",
+        "https://cards.scryfall.io/small/front/6/8/681fbd66-b622-4f20-a860-f101aff21109.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-precon-c",
+      "nome": {
+        "pt": "Comuns de precon",
+        "en": "Preconstructed Commons"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "common",
+      "structure": null,
+      "colors": "WBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/6/36b4c374-42a4-4912-8a74-a11c3fa0e065.jpg",
+        "https://cards.scryfall.io/small/front/6/a/6a27ce41-69e7-4b86-9b9c-1a724d0728e9.jpg",
+        "https://cards.scryfall.io/small/front/3/4/34750304-c536-47d4-922d-a3654c37ffbc.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e60b6c02-c1f1-4ab9-bd62-ae3b447a898f.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7ad452a4-be42-4d2f-a161-2b327f423b9c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-precon-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers de precon",
+        "en": "Preconstructed Planeswalkers"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/4/b4a22ecc-3a5c-44a1-bb52-bbeffa2dbf17.jpg",
+        "https://cards.scryfall.io/small/front/2/7/277dbeea-103c-4c5b-8981-3f5f7e60c66a.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4d2cbc2c-dbe3-4ecb-8fbe-785cb80b9e76.jpg",
+        "https://cards.scryfall.io/small/front/5/9/59715c84-8eed-41ad-aaf9-cfcce4445254.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8c185555-acd4-461a-821a-b21b7b0914a5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-precon-pw-enhanced",
+      "nome": {
+        "pt": "Planeswalkers de precon aprimorados",
+        "en": "Enhanced Preconstructed Planeswalkers"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "uncommon",
+      "structure": null,
+      "colors": "WBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/c/dc2e1a93-4b5c-4f89-9e11-1693dee64b63.jpg",
+        "https://cards.scryfall.io/small/front/e/3/e39502fd-193c-4526-8dd8-0cd8c822552c.jpg",
+        "https://cards.scryfall.io/small/front/0/7/07135c4d-b4de-4054-800a-11090ed32692.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d4b406cf-738b-4e65-ac00-b1c36ded5f96.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8cf74535-31e3-4d2c-b42a-072580fa4ba0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-precon-r",
+      "nome": {
+        "pt": "Ciclo de precon raro",
+        "en": "Preconstructed Rare Cycle"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/a/1a1d95b9-aa18-41e2-b972-93fda25e0b11.jpg",
+        "https://cards.scryfall.io/small/front/0/3/037f6792-ab41-4bcd-a0a3-a4af4a801eb7.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee347d62-867e-40c2-bf4a-0ac2f627e24c.jpg",
+        "https://cards.scryfall.io/small/front/d/3/d389b8db-5866-4146-a379-f24b6463622b.jpg",
+        "https://cards.scryfall.io/small/front/3/2/323f3c76-5e79-43e6-ae78-f555810edbc3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-signature-spell",
+      "nome": {
+        "pt": "Mágicas características",
+        "en": "Signature Spells"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/a/1aebbb57-31b3-4289-815e-4f529e29f3ea.jpg",
+        "https://cards.scryfall.io/small/front/1/7/17f2aaf5-6c1f-4663-865f-6cdd5640485a.jpg",
+        "https://cards.scryfall.io/small/front/7/5/750e6246-c28d-46ed-9966-26706f6d3172.jpg",
+        "https://cards.scryfall.io/small/front/e/d/edfa8c8c-8013-46d5-8e80-3d9285fe81c8.jpg",
+        "https://cards.scryfall.io/small/front/7/8/784c4711-223d-4b95-a163-87e57f87b8db.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-typal-lord",
+      "nome": {
+        "pt": "Lordes de tipo de criatura",
+        "en": "Typal Lords"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/a/6ad750bc-850b-483b-8910-eb6562f925bc.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d65c22b-7640-4433-930b-4bc381ac7361.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c9699446-b6f5-4e6a-a263-059cbf6e4b7e.jpg",
+        "https://cards.scryfall.io/small/front/2/b/2bc69988-3c2d-4b76-a8c0-05926b9bbd08.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4da3b0bc-84da-4b85-992b-d0700c97157c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-cavalier",
+      "nome": {
+        "pt": "Cavaleiros",
+        "en": "Cavaliers"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/7/f7b1919e-c0c1-4ac7-9061-a337b6fe7273.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5356b11-e505-4838-aecb-327689eeead1.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f03109b9-54a8-4d68-97c2-e42c7d5c2d41.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0c18c541-758b-4237-9961-9637e996e8a5.jpg",
+        "https://cards.scryfall.io/small/front/e/4/e4662a9c-3cbd-41f7-8c15-d048a3826a42.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "uncommon",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/b/2ba18114-af6c-48cd-82c9-eb6541d566bf.jpg",
+        "https://cards.scryfall.io/small/front/3/7/37c66692-2880-4ea2-abaf-8926c6950826.jpg",
+        "https://cards.scryfall.io/small/front/b/9/b9169431-a5b1-42ea-bcf4-6c750d2a2dbb.jpg",
+        "https://cards.scryfall.io/small/front/b/e/be2f4165-f87f-454b-b955-e4477c864e95.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba18cc9a-411d-45c6-bcc3-9e02ef5e2d92.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-doubles",
+      "nome": {
+        "pt": "Cartas que dobram",
+        "en": "Doublers"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/e/aecdc315-95e5-450c-bedc-998eea46cf8c.jpg",
+        "https://cards.scryfall.io/small/front/5/6/5677cd48-de9f-4827-94d7-8a2301945742.jpg",
+        "https://cards.scryfall.io/small/front/0/1/01acc50b-856d-442d-9880-1a892b40643b.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1e94c783-e474-4cbc-a38a-27ad8dd15a7b.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1e1e49b6-ed0f-42f5-af22-6f4aa23ce4ef.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 951,
+    "pagina": 5,
+    "porPagina": 100
+  }
+}

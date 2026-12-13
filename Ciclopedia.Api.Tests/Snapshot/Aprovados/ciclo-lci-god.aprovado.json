@@ -1,0 +1,115 @@
+{
+  "slug": "cycle-lci-god",
+  "cartas": [
+    {
+      "nome": {
+        "pt": "Ojer Taq, Fundação Profunda // Templo da Civilização",
+        "en": "Ojer Taq, Deepest Foundation // Temple of Civilization"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Deus // Terreno",
+        "en": "Legendary Creature — God // Land"
+      },
+      "image": "https://cards.scryfall.io/normal/front/1/c/1ca79dd4-67fc-496c-96fc-489b039c4932.jpg?1783913811",
+      "scryfallId": "1ca79dd4-67fc-496c-96fc-489b039c4932",
+      "set": "lci",
+      "collectorNumber": "26",
+      "rarity": "mythic",
+      "cmc": 6,
+      "releasedAt": "2023-11-17",
+      "cores": [
+        "W"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Ojer Pakpatiq, Era Profunda // Templo do Tempo Cíclico",
+        "en": "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Deus // Terreno",
+        "en": "Legendary Creature — God // Land"
+      },
+      "image": "https://cards.scryfall.io/normal/front/a/9/a9d71007-bc04-4dff-ad3f-e2c0b5b4400e.jpg?1783913797",
+      "scryfallId": "a9d71007-bc04-4dff-ad3f-e2c0b5b4400e",
+      "set": "lci",
+      "collectorNumber": "67",
+      "rarity": "mythic",
+      "cmc": 4,
+      "releasedAt": "2023-11-17",
+      "cores": [
+        "U"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Aclazotz, Traição Profunda // Templo dos Mortos",
+        "en": "Aclazotz, Deepest Betrayal // Temple of the Dead"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Morcego Deus // Terreno",
+        "en": "Legendary Creature — Bat God // Land"
+      },
+      "image": "https://cards.scryfall.io/normal/front/6/2/627c392c-4d18-4eb2-a4e8-c668f61f5487.jpg?1783913789",
+      "scryfallId": "627c392c-4d18-4eb2-a4e8-c668f61f5487",
+      "set": "lci",
+      "collectorNumber": "88",
+      "rarity": "mythic",
+      "cmc": 5,
+      "releasedAt": "2023-11-17",
+      "cores": [
+        "B"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Ojer Axonil, Força Profunda // Templo do Poder",
+        "en": "Ojer Axonil, Deepest Might // Temple of Power"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Deus // Terreno",
+        "en": "Legendary Creature — God // Land"
+      },
+      "image": "https://cards.scryfall.io/normal/front/5/0/50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee.jpg?1783913761",
+      "scryfallId": "50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee",
+      "set": "lci",
+      "collectorNumber": "158",
+      "rarity": "mythic",
+      "cmc": 4,
+      "releasedAt": "2023-11-17",
+      "cores": [
+        "R"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Ojer Kaslem, Crescimento Profundo // Templo da Cultivação",
+        "en": "Ojer Kaslem, Deepest Growth // Temple of Cultivation"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Deus // Terreno",
+        "en": "Legendary Creature — God // Land"
+      },
+      "image": "https://cards.scryfall.io/normal/front/0/c/0cbc43a3-8cba-4988-9de1-c89aedd79ada.jpg?1783913744",
+      "scryfallId": "0cbc43a3-8cba-4988-9de1-c89aedd79ada",
+      "set": "lci",
+      "collectorNumber": "204",
+      "rarity": "mythic",
+      "cmc": 5,
+      "releasedAt": "2023-11-17",
+      "cores": [
+        "G"
+      ]
+    }
+  ],
+  "nome": {
+    "pt": "Deuses",
+    "en": "Gods"
+  },
+  "setCode": "lci",
+  "setName": "The Lost Caverns of Ixalan",
+  "year": 2023,
+  "rarity": "mythic",
+  "structure": "terras",
+  "colors": "WUBRG"
+}

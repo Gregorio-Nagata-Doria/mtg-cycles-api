@@ -1,0 +1,2009 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-afr-m-dragon",
+      "nome": {
+        "pt": "Dragões míticos",
+        "en": "Mythic Dragons"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/26b0e68a-9d4e-42ea-8dac-c47cbed0c6ad.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c3e6025d-d273-4ae4-9929-5e588612f1b3.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e6b3f460-92ba-4af0-aad9-cf86615d4177.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c788c6a6-20d9-4a93-a898-330b085226c4.jpg",
+        "https://cards.scryfall.io/small/front/7/7/77ceba8b-de19-4db8-b5a7-f5df49bf241f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-afr-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "afr",
+      "setName": "Adventures in the Forgotten Realms",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/c/8ca4ffff-404e-4e8e-8fd6-4e64d4828fc7.jpg",
+        "https://cards.scryfall.io/small/front/2/f/2fa5e4c7-12fa-4ec4-bd4b-752e367306c7.jpg",
+        "https://cards.scryfall.io/small/front/4/2/420a5689-d73e-4dda-82fd-8b8897ff5b55.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7be5b866-d479-4698-98b2-87a973f6b8f6.jpg",
+        "https://cards.scryfall.io/small/front/b/a/bab81bc0-0369-469e-9296-6d9681697b21.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-god",
+      "nome": {
+        "pt": "Deuses",
+        "en": "Gods"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/2/f2cc79cf-d4db-4236-b3e2-fd12662b2a74.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cbda3b24-f2a6-4bcf-9a0a-bab69ffa8069.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4bc07386-909f-4946-9120-3acb58622e2f.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36ed9f9d-99a7-49f4-b0ad-d71355809d32.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50f23c47-278c-4188-8fb4-ae20a0c423c5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-4mnno",
+      "nome": {
+        "pt": "Ciclo de oito manas em três cores",
+        "en": "Eight-Mana Three-Color Cycle"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/3/43b789ea-df50-49a5-bd64-3b74b4042f83.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e2539ff7-2b7d-47e3-bd77-3138a6c42d2b.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0fc130e-57ed-40a7-a9ba-d689e7dc3698.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56d6e8a2-d1b0-4aae-95f5-6ecc5718d454.jpg",
+        "https://cards.scryfall.io/small/front/8/9/89185829-5c93-4fd9-8c56-11820be6a970.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/1/316b1fd1-5ec4-4bdc-938b-cbace1bb3f42.jpg",
+        "https://cards.scryfall.io/small/front/2/4/249c188d-c11d-46f7-a2d8-a67df4ba401b.jpg",
+        "https://cards.scryfall.io/small/front/6/5/6589eaa8-95ec-4c97-8155-185487560ae6.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70206cff-9f54-4e27-982c-b0093a51d358.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d485fe46-ed24-4b55-8ddc-ac2fdf4eec93.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-arb-legend",
+      "nome": {
+        "pt": "Lendas",
+        "en": "Legends"
+      },
+      "setCode": "arb",
+      "setName": "Alara Reborn",
+      "year": 2009,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d643c335-e3a7-461d-a024-095795ab6770.jpg",
+        "https://cards.scryfall.io/small/front/4/1/418f8ecb-544b-430c-8ae9-61aaaf2dfba6.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11e22185-47d0-465b-8181-afe194af5cac.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3c1a69e5-d099-4b13-8072-f341430f31a1.jpg",
+        "https://cards.scryfall.io/small/front/7/9/7956a90f-e27b-4d5a-bc23-70e878b2dfeb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-m-mono-calamity",
+      "nome": {
+        "pt": "Calamidades monocolores míticas",
+        "en": "Mythic Mono-Color Calamities"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/c/fc310a26-b6a0-4e42-98ab-bdfd7b06cb63.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1f2bf6ba-cd1a-4382-9572-6dfbcf6ed0c6.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cf3320ec-c4e8-405a-982d-e009c58c9e21.jpg",
+        "https://cards.scryfall.io/small/front/8/6/8659789c-6a2c-439f-a348-b9b1b06c55b8.jpg",
+        "https://cards.scryfall.io/small/front/a/e/ae4f3aaf-3960-48cd-b34b-32e4ae5ae088.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-blb-season",
+      "nome": {
+        "pt": "Estações",
+        "en": "Seasons"
+      },
+      "setCode": "blb",
+      "setName": "Bloomburrow",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33bf9c60-4e58-48a4-8e53-abef7ab3b671.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5713bb4-bdd9-4253-b6b9-e590532ed773.jpg",
+        "https://cards.scryfall.io/small/front/c/c/cc540652-916b-45c5-ae5a-0a0bc557cee1.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84352565-558b-4f9b-a411-532147806a78.jpg",
+        "https://cards.scryfall.io/small/front/7/1/71dd3c27-e0d5-434e-a0f3-4a95245e21c2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-block-zen-monocolor-pw",
+      "nome": {
+        "pt": "Planeswalkers monocolores de Zendikar",
+        "en": "Zendikar Mono-Color Planeswalkers"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2009,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d608df31-bcc6-4fec-89f1-5cefe5c2ec99.jpg",
+        "https://cards.scryfall.io/small/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg",
+        "https://cards.scryfall.io/small/front/4/3/43da8995-77da-4ec4-94a5-5e7932a3c969.jpg",
+        "https://cards.scryfall.io/small/front/1/b/1b4c26ab-0f7b-4163-b9e4-a415b91352a6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bro-m-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos míticos",
+        "en": "Mythic Color Artifacts"
+      },
+      "setCode": "bro",
+      "setName": "The Brothers' War",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d6d74d2e-7382-4fe3-ac3e-6906203ffcc7.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62d37423-3445-412a-9abd-0480da404637.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c4825e3-c549-4bcb-84b5-2d0782c5c4e5.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2498b591-4a80-459f-a639-fe4cf8880be2.jpg",
+        "https://cards.scryfall.io/small/front/3/8/38fc1715-4ddb-4404-83c6-0b8a61922578.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c13-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "c13",
+      "setName": "Commander 2013",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/7/573efd66-afe0-4555-b064-1528fd84c577.jpg",
+        "https://cards.scryfall.io/small/front/d/f/dfd7e77a-bfc0-4d8c-b6fd-a190d9ecf3cf.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a979eee2-56f2-4d8f-946f-a2667bf99cb5.jpg",
+        "https://cards.scryfall.io/small/front/3/f/3f7f2417-12de-4e57-9714-d878880a1208.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a1b922ce-c398-43d4-9f79-2d15f28eae2f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c13-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "c13",
+      "setName": "Commander 2013",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/d/3d61a4d4-f0d5-4bc4-8977-57bbb3d97776.jpg",
+        "https://cards.scryfall.io/small/front/5/7/57afa796-db46-45ff-91bd-f02922e5f33d.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abf8df47-405c-42d8-be9e-0f0d0a49589b.jpg",
+        "https://cards.scryfall.io/small/front/8/3/83f9aeb8-05ba-49d9-a834-62f42fcd295b.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc411c52-3ee2-4fe4-983d-3fa43b516237.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c13-reprint-commander",
+      "nome": {
+        "pt": "Comandantes reimpressos",
+        "en": "Reprint Commanders"
+      },
+      "setCode": "c13",
+      "setName": "Commander 2013",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/0/309d95ad-e46c-4407-894d-d4cfdc7017f8.jpg",
+        "https://cards.scryfall.io/small/front/d/b/db128616-3ea9-426a-adfb-6c9f334f66ad.jpg",
+        "https://cards.scryfall.io/small/front/6/7/67a492b5-a392-497c-907d-29d3ede7e486.jpg",
+        "https://cards.scryfall.io/small/front/1/9/199d862e-d043-47f1-b097-76877b260608.jpg",
+        "https://cards.scryfall.io/small/front/0/a/0a521587-8304-45da-9b65-6b4e2e29e5c2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c14-historical-legend",
+      "nome": {
+        "pt": "Lendas históricas",
+        "en": "Historical Legends"
+      },
+      "setCode": "c14",
+      "setName": "Commander 2014",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/4/c410d530-e9fc-4dc0-a4bd-70bd70aaf0c7.jpg",
+        "https://cards.scryfall.io/small/front/1/5/156945db-4575-48ae-b9c9-e3b341353cd7.jpg",
+        "https://cards.scryfall.io/small/front/b/b/bbd9aba4-6db6-417b-8515-5617f0acdc9b.jpg",
+        "https://cards.scryfall.io/small/front/4/c/4c174e92-bc2a-42ba-9ce7-8c9fdf0a27f0.jpg",
+        "https://cards.scryfall.io/small/front/2/2/224d904a-5972-4152-878a-9a922e7a55b6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c14-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "c14",
+      "setName": "Commander 2014",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/a/9a226eae-1c77-45a9-9115-f846b76681a3.jpg",
+        "https://cards.scryfall.io/small/front/8/0/80eec0bd-9eb4-4360-b97b-9c7985a63343.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf472be9-f375-455e-a800-7af5258f4e59.jpg",
+        "https://cards.scryfall.io/small/front/c/d/cda40e31-ba99-4565-ad92-7c687ff44bd9.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c6ef042-1a69-4b16-abae-4f436dbadbbd.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c15-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "c15",
+      "setName": "Commander 2015",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/6/6638891f-018f-4ae7-99ae-e45ee56f8cfa.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8cf01688-7046-4242-8647-d1c226ae53f7.jpg",
+        "https://cards.scryfall.io/small/front/4/c/4cfcf0e1-1918-4442-b18a-e872f5055f30.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee333196-20e2-4414-8bb4-5cae6b88893e.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5c3ac233-29f7-4ed7-9363-85022d72f633.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c15-experience-commander",
+      "nome": {
+        "pt": "Comandantes com marcador de experiência",
+        "en": "Experience Commanders"
+      },
+      "setCode": "c15",
+      "setName": "Commander 2015",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/a/4abe142e-7e87-464b-be2a-ad2fc7aebd51.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c049d734-cb1c-4c38-b276-7e5ac9c81254.jpg",
+        "https://cards.scryfall.io/small/front/e/f/ef1b62ff-dbb3-4500-9d64-a3047ce193ec.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0ea2c3a-c36d-44e8-bc46-5361f5f9d0e7.jpg",
+        "https://cards.scryfall.io/small/front/f/4/f43bf91d-bc08-417f-a549-64919c24052a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c15-reprint-commander",
+      "nome": {
+        "pt": "Comandantes reimpressos",
+        "en": "Reprint Commanders"
+      },
+      "setCode": "c15",
+      "setName": "Commander 2015",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/4/a43eab14-4e5e-4788-8bbe-2a780d1dc566.jpg",
+        "https://cards.scryfall.io/small/front/3/5/352d056d-6e7d-4647-acd8-69eb6cdcdf51.jpg",
+        "https://cards.scryfall.io/small/front/1/a/1a9a3b8d-a100-4a53-bf3c-10509d587c45.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b844055-7581-4fbf-a0c9-6c4e9328a83e.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0c6ace49-ee77-460a-88be-fc1c7705302f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c16-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "c16",
+      "setName": "Commander 2016",
+      "year": 2016,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/3/c34ae834-775e-447a-a330-0270c227c667.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b585ce8-77a3-4755-8aa6-aee83724bbab.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97fa8615-2b6c-445a-bcaf-44a7e847bf65.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5b483db6-b614-4af1-820a-42a4ee0c8707.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c219dd22-433c-4f6a-a0c4-fae12239291c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c20-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "c20",
+      "setName": "Commander 2020",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/3/23736c5f-bd1c-4505-8639-5fb92cd74b21.jpg",
+        "https://cards.scryfall.io/small/front/0/3/039d25d4-ce26-4ecf-bbf5-42187cf0230a.jpg",
+        "https://cards.scryfall.io/small/front/0/5/05b837a2-5773-4340-87f9-b4d6a43deb27.jpg",
+        "https://cards.scryfall.io/small/front/4/4/447db519-7825-4330-99e7-a2429e1f6b2e.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c07de85d-343e-49e0-b438-ddf1342ab654.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c20-bonder-partner",
+      "nome": {
+        "pt": "Parceiros com Vínculo",
+        "en": "Bonder Partners"
+      },
+      "setCode": "c20",
+      "setName": "Commander 2020",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/6/168d7532-c925-4a96-a756-2ce4dd0fec33.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16a86a35-f7e5-434d-bf44-61ae7cb0f98b.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00b9ac91-51e4-4653-ac2a-da166a894f2a.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b4fdcd5-5346-46a8-b1a4-84ddb74089e0.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d5e857aa-06b7-4bce-b56d-6f6be5cfc77b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c20-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "c20",
+      "setName": "Commander 2020",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/0/80bc07d5-bdbb-4a6d-8958-0c172ea80245.jpg",
+        "https://cards.scryfall.io/small/front/6/e/6e660d42-f5d3-452a-9662-74e18a1ae9e4.jpg",
+        "https://cards.scryfall.io/small/front/e/b/ebc57f73-a517-463e-8d55-56aa996d091e.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f990cd78-2165-446f-a116-ae55d7a0f00d.jpg",
+        "https://cards.scryfall.io/small/front/6/3/639df7bc-b87d-4bf5-8005-8eabc54e955b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c20-monster-partner",
+      "nome": {
+        "pt": "Parceiros monstro",
+        "en": "Monster Partners"
+      },
+      "setCode": "c20",
+      "setName": "Commander 2020",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/9/9955d172-0b24-4c61-9dee-c935a1f26da2.jpg",
+        "https://cards.scryfall.io/small/front/1/1/11c0e89b-ab29-4739-a88e-1e7966d87d25.jpg",
+        "https://cards.scryfall.io/small/front/c/4/c44cfa67-6276-4d23-9f25-a0576bfe1d25.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc9cbc83-b9e3-4a22-948b-5a71112154c1.jpg",
+        "https://cards.scryfall.io/small/front/0/6/066c8f63-52e6-475e-8d27-6ee37e92fc05.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c20-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "c20",
+      "setName": "Commander 2020",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WURG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/6/9675ba74-3e3c-4570-bdc0-44b90de7953b.jpg",
+        "https://cards.scryfall.io/small/front/d/d/ddbecd25-250e-4a49-b007-698b36551254.jpg",
+        "https://cards.scryfall.io/small/front/7/3/736b07e8-4eb4-492d-a323-3125823ae090.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8d64871b-6ee5-426b-9828-125cb9c7746d.jpg",
+        "https://cards.scryfall.io/small/front/a/8/a83ca3a1-82a9-4f47-b0b8-21687afd705b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c21-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "c21",
+      "setName": "Commander 2021",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/d/fd2fc2d4-c4fb-4dcb-93fa-aaf8c1182f15.jpg",
+        "https://cards.scryfall.io/small/front/b/7/b73d2f5a-028d-4d5f-9b52-9328872bbf5e.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c381bc2-d26e-4d7e-9a0b-a8f7d2d802be.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56d93855-c749-4bdf-9a90-4f69f4226e46.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5dd7dd1a-6dd1-43c3-8298-7db703d384a1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-c21-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "c21",
+      "setName": "Commander 2021",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/c/6cb82b10-d785-4e20-84ac-0660d49be8ad.jpg",
+        "https://cards.scryfall.io/small/front/5/8/5815fe6e-e26b-4918-a090-55d6442722c1.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d495e084-92ec-4675-b6aa-8ade2775b796.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea1ab937-8647-4c83-99d5-6a40dffa4c9b.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42a97ec1-f613-49a5-9236-7fded1a81f3b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-clb-ancient-dragon",
+      "nome": {
+        "pt": "Dragões Anciões",
+        "en": "Ancient Dragons"
+      },
+      "setCode": "clb",
+      "setName": "Commander Legends: Battle for Baldur's Gate",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/2/421395b1-2694-42fd-bb90-0007e78adefc.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ced18935-4ce9-466e-a88d-2b14ff8f989f.jpg",
+        "https://cards.scryfall.io/small/front/6/4/6430c61b-407d-471d-9012-07f1ddef28aa.jpg",
+        "https://cards.scryfall.io/small/front/3/8/3836dddd-a7e4-499f-ad49-ce298aa65720.jpg",
+        "https://cards.scryfall.io/small/front/7/8/781af4dd-9e3c-48af-80e9-b52c427d2120.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cmd-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "cmd",
+      "setName": "Commander 2011",
+      "year": 2011,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/7/c7eb0144-34f8-43e1-95fe-f2ca62d88e5d.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7fa40fde-2c11-4dec-b788-01f8d90198df.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c09448cf-70c9-494d-90e2-63a958b49bcd.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb073d5b-9515-492d-9b2d-0f64e85f1da8.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9ecadcd7-f40d-4c4e-b897-366c7bcae5f1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cmd-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "cmd",
+      "setName": "Commander 2011",
+      "year": 2011,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/1/91194df8-4066-4235-a829-2b688ba4afcb.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4b71d89b-7ba4-406f-8736-ac62b9864f21.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f851b861-4e9c-4422-8156-37d7bf2928cd.jpg",
+        "https://cards.scryfall.io/small/front/7/1/716d0b3b-bac9-4fb8-882e-bd6171864043.jpg",
+        "https://cards.scryfall.io/small/front/2/0/20ffedd2-0575-4050-b687-fa1212966c46.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cmr-m-partner",
+      "nome": {
+        "pt": "Parceiros míticos",
+        "en": "Mythic Partners"
+      },
+      "setCode": "cmr",
+      "setName": "Commander Legends",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/0/c0bdd07d-9fb9-4ee4-80db-494ee0cba58d.jpg",
+        "https://cards.scryfall.io/small/front/7/1/714c3a1f-7b30-4ed8-8f38-6176758741fb.jpg",
+        "https://cards.scryfall.io/small/front/8/f/8f244716-78ab-46f5-b6e9-fc1e6db28052.jpg",
+        "https://cards.scryfall.io/small/front/4/8/48caf4c4-745c-4072-bf3d-1a3fa7c3bc9c.jpg",
+        "https://cards.scryfall.io/small/front/4/c/4c3560ae-b1f6-4269-a9eb-1a45247b6232.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cmr-m-sorcery",
+      "nome": {
+        "pt": "Feitiços míticos",
+        "en": "Mythic Sorceries"
+      },
+      "setCode": "cmr",
+      "setName": "Commander Legends",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/2/72db8e30-e3a4-4141-9ea3-7db4a060ec8e.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2d0e725b-2250-4189-9682-73461b5cfed2.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c04d8edb-7350-4ab5-b721-390784c66329.jpg",
+        "https://cards.scryfall.io/small/front/2/d/2def4384-7175-4a26-a5a0-8f2c5b5ad71c.jpg",
+        "https://cards.scryfall.io/small/front/a/d/ada14bc8-4549-4a73-8cbb-9a43698deb36.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cns-m-monocolor",
+      "nome": {
+        "pt": "Ciclo monocolor mítico",
+        "en": "Mythic Mono-Color Cycle"
+      },
+      "setCode": "cns",
+      "setName": "Conspiracy",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/9/396fc960-f199-4d0b-afec-a8346eeaedd0.jpg",
+        "https://cards.scryfall.io/small/front/1/7/170926b9-4bfa-4a9b-a297-db1672bc48d9.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d497a5a3-65fb-4c12-b3f2-8ce4cf4e0f6f.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a01f829b-22aa-4988-9698-5e1ebceb1dd8.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c34b4335-5cd0-4c9d-979e-a4b99b6576a1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dft-gearhulk",
+      "nome": {
+        "pt": "Gearhulks",
+        "en": "Gearhulks"
+      },
+      "setCode": "dft",
+      "setName": "Aetherdrift",
+      "year": 2025,
+      "rarity": "mythic",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/d/3dea5b45-925c-4732-8e9d-fa8232792736.jpg",
+        "https://cards.scryfall.io/small/front/4/4/44bfb0f7-18ca-4f6e-ba64-92120010456e.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5e2d09e-b9f5-4a0d-96d3-984b5c2c387d.jpg",
+        "https://cards.scryfall.io/small/front/7/3/73431628-b9b0-41e6-8e9b-8a090939b0c1.jpg",
+        "https://cards.scryfall.io/small/front/3/d/3d8493ee-bd06-4583-9908-a0dbcc5be6d7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dmu-tricolor-legend",
+      "nome": {
+        "pt": "Lendas tricolores",
+        "en": "Tricolored Legends"
+      },
+      "setCode": "dmu",
+      "setName": "Dominaria United",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/c/ac148784-b7b6-4aae-bffb-a4cf09f56971.jpg",
+        "https://cards.scryfall.io/small/front/7/2/7261c443-8d27-4d85-8027-2a0271b85e07.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4d987435-2403-4e0f-b19d-693da923ba50.jpg",
+        "https://cards.scryfall.io/small/front/3/0/3027347d-5fd3-47cd-83d4-8c834e00794c.jpg",
+        "https://cards.scryfall.io/small/front/e/7/e775a2e6-e701-4cb8-8c0b-718d3508f6b6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dom-m-legend",
+      "nome": {
+        "pt": "Lendas míticas",
+        "en": "Mythic Legends"
+      },
+      "setCode": "dom",
+      "setName": "Dominaria",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/3/93be6799-7b9d-44d4-84dc-2961692b5a85.jpg",
+        "https://cards.scryfall.io/small/front/5/7/57168712-73dc-411c-9d13-f0c43202cb9a.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffb4dbe8-15fa-467f-9366-66382b192113.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16db785c-cf82-4caa-aef6-8c61d9bec7c6.jpg",
+        "https://cards.scryfall.io/small/front/5/2/5233ad7b-2903-4736-b13a-5cd4a275eb61.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dsk-m-room",
+      "nome": {
+        "pt": "Salas míticas",
+        "en": "Mythic Rooms"
+      },
+      "setCode": "dsk",
+      "setName": "Duskmourn: House of Horror",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/5/c5ee6651-9946-4bae-b21e-6cf28fa77b13.jpg",
+        "https://cards.scryfall.io/small/front/c/2/c2e085dd-a448-4f5a-9cfa-5c2034234e7c.jpg",
+        "https://cards.scryfall.io/small/front/4/8/48237c98-5067-47a8-af74-7b9bce57c6a4.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a128e6d1-b90f-45a1-b587-f8c29bd0ec8c.jpg",
+        "https://cards.scryfall.io/small/front/0/a/0adcd4e5-d542-4293-8774-ace2305ef820.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dsk-overlord",
+      "nome": {
+        "pt": "Overlords",
+        "en": "Overlords"
+      },
+      "setCode": "dsk",
+      "setName": "Duskmourn: House of Horror",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/b/6bcafc2e-cef6-412d-8c5d-1658c3337292.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fca5de8-9cda-4370-9f72-4462f8cfd696.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b911653-7b96-4cf3-a907-13c5c53a14f7.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d58d3545-043a-457a-8324-facc3c2363ec.jpg",
+        "https://cards.scryfall.io/small/front/0/5/05d08ff1-edcc-4c76-96e0-683b3da36ebb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dtk-dragonlord",
+      "nome": {
+        "pt": "Senhores Dragões",
+        "en": "Dragonlords"
+      },
+      "setCode": "dtk",
+      "setName": "Dragons of Tarkir",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/908042f3-0d03-4edf-816a-ec846a1e315f.jpg",
+        "https://cards.scryfall.io/small/front/a/4/a42b2c9c-1650-468e-94d6-e09b3518447f.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2eae504d-d4a9-440f-8ceb-df967cc50494.jpg",
+        "https://cards.scryfall.io/small/front/1/c/1cbf8933-32a1-4892-9bdc-89464ed9ce1b.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ce0c3b45-cf1d-4d85-9fe3-fb26b4b15dfd.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ecl-incarnation",
+      "nome": {
+        "pt": "Encarnações",
+        "en": "Incarnations"
+      },
+      "setCode": "ecl",
+      "setName": "Lorwyn Eclipsed",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/f/affb4500-2704-49fc-bbb4-02ed4bfb3b76.jpg",
+        "https://cards.scryfall.io/small/front/c/6/c6409eca-bef6-4f3a-8bbb-d69ec5dbfc13.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd82c9e4-9871-4e6d-b691-ee00b4b9a3c6.jpg",
+        "https://cards.scryfall.io/small/front/d/b/db9aa986-ac2a-44bb-a88b-04c5d0d502b2.jpg",
+        "https://cards.scryfall.io/small/front/b/9/b9f71c3b-0840-475f-9c17-fdacbc7f3213.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-eld-court-artifact",
+      "nome": {
+        "pt": "Artefatos de Corte",
+        "en": "Court Artifacts"
+      },
+      "setCode": "eld",
+      "setName": "Throne of Eldraine",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/9/79093d00-362d-4d07-8a0a-cf5e1ccf9c0f.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08b89af1-7b22-4153-b42d-a2ea4e0f320c.jpg",
+        "https://cards.scryfall.io/small/front/e/b/eb69473f-de99-43a7-b094-429465ae735c.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg",
+        "https://cards.scryfall.io/small/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-extraplanar-praetor",
+      "nome": {
+        "pt": "Pretores",
+        "en": "Praetors"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/4/44dcab01-1d13-4dfc-ae2f-fbaa3dd35087.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c57b4876-5387-4f73-b8e2-8e7bdca8b0bc.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg",
+        "https://cards.scryfall.io/small/front/d/9/d9a4ec18-1da4-43c6-a79a-03fbd4aef3db.jpg",
+        "https://cards.scryfall.io/small/front/9/2/92613468-205e-488b-930d-11908477e9f8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-fdn-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "fdn",
+      "setName": "Foundations",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/9/59793f1c-8c7e-433e-9c09-40aa3ce931a1.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5dabdea9-2015-49b9-853d-4f7e1262eab3.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb28d217-795e-4320-a032-cd713f7ecc8a.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a22d21ec-0fb3-4574-a803-6442ec13167e.jpg",
+        "https://cards.scryfall.io/small/front/3/8/38769247-42a1-4571-9071-6d59fe28650a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-frf-hybrid-ability",
+      "nome": {
+        "pt": "Habilidades híbridas",
+        "en": "Hybrid Abilities"
+      },
+      "setCode": "frf",
+      "setName": "Fate Reforged",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/c/fc3a4e7d-6667-4c2f-b6b4-484f401b0455.jpg",
+        "https://cards.scryfall.io/small/front/d/c/dc4850e4-acb9-458d-952f-b3952cab2a5b.jpg",
+        "https://cards.scryfall.io/small/front/a/b/ab8ec769-99cd-4542-9b4d-61ee41b622bc.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bfbd8cd1-465c-4501-94ba-5a3402f30ded.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2e0c6628-04f1-4800-baa8-bcaefe64f59f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-gn2-mythic",
+      "nome": {
+        "pt": "Míticas",
+        "en": "Mythics"
+      },
+      "setCode": "gn2",
+      "setName": "Game Night 2019",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/c/ecbeac44-9392-4522-8ff5-87079386bd0a.jpg",
+        "https://cards.scryfall.io/small/front/0/f/0faa9eea-fbf1-41f7-9def-1ec3d5134a53.jpg",
+        "https://cards.scryfall.io/small/front/1/7/17b2ed72-d0f0-4d8d-bb5e-dce08d157466.jpg",
+        "https://cards.scryfall.io/small/front/a/c/acb3ce9b-ee4f-410a-8db3-e87aeb0a4444.jpg",
+        "https://cards.scryfall.io/small/front/d/b/dbcdbf7a-9294-47ad-9f93-c16b78c7463a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-gnt-mythic",
+      "nome": {
+        "pt": "Míticas",
+        "en": "Mythics"
+      },
+      "setCode": "gnt",
+      "setName": "Game Night",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/6/762fa38f-a760-4e84-bdd5-c14cbc21db72.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3a679564-9bd1-4dec-81ee-d97d0291a040.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ce9cf26d-f214-4e76-b000-8dd895cce8d9.jpg",
+        "https://cards.scryfall.io/small/front/5/9/5973744a-72c3-48e6-b99a-8f6d634c06bb.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f524a232-7158-4f85-880e-fede2f9d35d1.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-grn-m-guild-spell",
+      "nome": {
+        "pt": "Mágicas de guilda míticas",
+        "en": "Mythic Guild Spells"
+      },
+      "setCode": "grn",
+      "setName": "Guilds of Ravnica",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/5/85edf6f9-b863-41e2-bb51-857ea2798090.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2cc2b646-0181-4f0a-a141-00ca56069a06.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5cf45aa-ed34-4add-a2ec-fc11f8c15ffa.jpg",
+        "https://cards.scryfall.io/small/front/2/7/270a0863-7d07-43f0-925d-a8ce0383a1cb.jpg",
+        "https://cards.scryfall.io/small/front/0/7/0782e090-209c-428f-966a-17f3ceab2903.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-gtc-m-monocolor",
+      "nome": {
+        "pt": "Ciclo monocolor mítico",
+        "en": "Mythic Mono-Color Cycle"
+      },
+      "setCode": "gtc",
+      "setName": "Gatecrash",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/3/93d0509a-a863-4d9c-b39f-625a8cc1a547.jpg",
+        "https://cards.scryfall.io/small/front/6/1/612beb8f-2ab1-4a8b-84c5-c47d19d400ab.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75b83fe5-fd00-4532-bc67-07836abfc99c.jpg",
+        "https://cards.scryfall.io/small/front/0/b/0bc3401f-935b-45ce-b1e6-300a5d9dfd4f.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8bae725f-e582-4377-a855-51af035cdac3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-iko-apex",
+      "nome": {
+        "pt": "Cartas de ápice",
+        "en": "Apex Cards"
+      },
+      "setCode": "iko",
+      "setName": "Ikoria: Lair of Behemoths",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/c/8ca6eb5a-8bc9-4091-bcfb-b207f0afd188.jpg",
+        "https://cards.scryfall.io/small/front/5/1/51fdeeb7-9868-4fc2-9c53-806244cd5488.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed7b0256-d342-4523-9516-6a007bf51825.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c9f07625-fbd8-4581-8568-eb3cfb2a4c1e.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9fc99c81-d112-4811-9bba-77a14d904692.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-iko-legendary-human",
+      "nome": {
+        "pt": "Humanos lendários",
+        "en": "Legendary Humans"
+      },
+      "setCode": "iko",
+      "setName": "Ikoria: Lair of Behemoths",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/c/2c3227ae-0c72-478a-a6dd-661aaf718038.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5dd13a6c-23d3-44ce-a628-cb1c19d777c4.jpg",
+        "https://cards.scryfall.io/small/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5f03c944-1929-4cb2-a373-d57eefa29ed1.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fecbf0a3-ebe1-43b6-a720-462ba19002eb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-j21-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "j21",
+      "setName": "Jumpstart: Historic Horizons",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/f/8f4c701d-8a2c-44bf-9e36-f37936179244.jpg",
+        "https://cards.scryfall.io/small/front/b/4/b42c67ad-847b-43af-b885-f55a8d859434.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a6830e11-2f85-45b0-bd1f-cc66e5aa92c5.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2a43b352-d84b-4714-bbcd-3ad282c8aa9d.jpg",
+        "https://cards.scryfall.io/small/front/e/4/e4148be2-ce02-40a0-aca5-8c646f45ad71.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-j22-m-mono-legend",
+      "nome": {
+        "pt": "Lendas monocolores míticas",
+        "en": "Mythic Mono-Color Legends"
+      },
+      "setCode": "j22",
+      "setName": "Jumpstart 2022",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/3/f3a5a044-d474-43f4-95a9-e67808908e6c.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1e1d50c3-3219-49cb-8f63-c1faff93215c.jpg",
+        "https://cards.scryfall.io/small/front/2/f/2fce5989-a2a0-4825-b90a-a1f78659b6e0.jpg",
+        "https://cards.scryfall.io/small/front/8/5/85c18d01-62cd-45c2-94b8-a63a4239311d.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b71345a-c3e8-4b35-beb7-6347e41d7626.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-m-foretell-spell",
+      "nome": {
+        "pt": "Mágicas com Prever míticas",
+        "en": "Mythic Foretell Spells"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/a/ea660d42-a441-48d8-98c1-00933cde94a4.jpg",
+        "https://cards.scryfall.io/small/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2ac5bca0-35fe-47be-a78c-d5eac68a3bfa.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c5bbffb9-1f1c-40e5-97f4-29bf1fc68625.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb3377d9-eec3-49b9-a3a7-e540d2038f51.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-khm-m-god",
+      "nome": {
+        "pt": "Deuses míticos",
+        "en": "Mythic Gods"
+      },
+      "setCode": "khm",
+      "setName": "Kaldheim",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/6/f6cd7465-9dd0-473c-ac5e-dd9e2f22f5f6.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d131784-c1a3-463e-a37b-b720af67ab62.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea7e4c65-b4c4-4795-9475-3cba71c50ea5.jpg",
+        "https://cards.scryfall.io/small/front/2/2/22a6a5f1-1405-4efb-af3e-e1f58d664e99.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-gearhulk",
+      "nome": {
+        "pt": "Gearhulks",
+        "en": "Gearhulks"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/b/7b10947b-c276-41c4-b72c-efcddd94d13b.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d52868cb-087e-4f91-91bc-455f2e2e7cd7.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg",
+        "https://cards.scryfall.io/small/front/e/0/e0f43147-4552-48fd-be0a-0629b9a0ad69.jpg",
+        "https://cards.scryfall.io/small/front/0/1/0130b99e-5b2f-4482-b141-752e59b72c31.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-khan",
+      "nome": {
+        "pt": "Khans",
+        "en": "Khans"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/8/c8b432a7-53da-4480-b571-e6feb1364a3a.jpg",
+        "https://cards.scryfall.io/small/front/f/2/f210adb7-b389-4672-a3eb-0ced9bfe190c.jpg",
+        "https://cards.scryfall.io/small/front/1/3/13f4bafe-0d21-47ba-8f16-0274107d618c.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffa2b070-952e-4242-83bb-3e73135ceeeb.jpg",
+        "https://cards.scryfall.io/small/front/0/3/03032d89-caca-43ff-b2ea-028e376c829c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lci-god",
+      "nome": {
+        "pt": "Deuses",
+        "en": "Gods"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1ca79dd4-67fc-496c-96fc-489b039c4932.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a9d71007-bc04-4dff-ad3f-e2c0b5b4400e.jpg",
+        "https://cards.scryfall.io/small/front/6/2/627c392c-4d18-4eb2-a4e8-c668f61f5487.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0cbc43a3-8cba-4988-9de1-c89aedd79ada.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "ltc",
+      "setName": "Tales of Middle-earth Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c7ac04c-8510-468b-aa6f-f249bde9ff87.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56a66d3b-3308-4db7-8fc1-97bb85bdcbf3.jpg",
+        "https://cards.scryfall.io/small/front/5/6/56910251-6339-4f8b-b863-29caab4965d8.jpg",
+        "https://cards.scryfall.io/small/front/6/4/6487ccbf-f6cd-45a6-8514-2c458b655ef2.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0a7a648-125a-4cf4-bf8b-e1773d8723ff.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ltc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "ltc",
+      "setName": "Tales of Middle-earth Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/d/dd4a00ff-2206-4e12-a0ab-61ed82c9e6c5.jpg",
+        "https://cards.scryfall.io/small/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg",
+        "https://cards.scryfall.io/small/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg",
+        "https://cards.scryfall.io/small/front/8/f/8fa46d54-563d-4b5c-9c69-5ab37dd529b3.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m11-titan",
+      "nome": {
+        "pt": "Titãs",
+        "en": "Titans"
+      },
+      "setCode": "m11",
+      "setName": "Magic 2011",
+      "year": 2010,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/8/d8db2b8e-dce9-49b7-833f-381ee55288cb.jpg",
+        "https://cards.scryfall.io/small/front/0/6/065addc8-c235-43cc-a54f-b582826e5df1.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fa6d385-6b8e-45ad-83dc-b477799c05a5.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f1e4a028-6462-4373-9864-a8adfc78d52b.jpg",
+        "https://cards.scryfall.io/small/front/f/e/feee9327-b937-46ba-a2aa-6c015ab6cdd5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m12-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m12",
+      "setName": "Magic 2012",
+      "year": 2011,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1c58b63c-e3e5-4575-849c-9a6a00821286.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg",
+        "https://cards.scryfall.io/small/front/b/e/beb039db-7367-4af1-8d85-4951f58e2732.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9945307b-d49d-4d21-bba0-2aebba68d57a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33e44e04-8330-49ca-906c-bb9bf0bc84ce.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00cbe506-7332-4d29-9404-b7c6e1e791d8.jpg",
+        "https://cards.scryfall.io/small/front/b/e/beb039db-7367-4af1-8d85-4951f58e2732.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9945307b-d49d-4d21-bba0-2aebba68d57a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-iconic-creature",
+      "nome": {
+        "pt": "Criaturas icônicas",
+        "en": "Iconic Creatures"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/3/531cba81-afd7-4be4-adec-87edb77ba2a9.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f566741d-a847-4f24-b6fc-7873f0797d59.jpg",
+        "https://cards.scryfall.io/small/front/3/8/3884c05b-c10e-4f1d-a8bd-8b5118657972.jpg",
+        "https://cards.scryfall.io/small/front/2/7/27ce2b55-45bf-4852-a74a-d0b17c6c9c3f.jpg",
+        "https://cards.scryfall.io/small/front/4/3/438bd3c1-98f2-4fcc-8521-995c6c5c1a79.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/3/33e44e04-8330-49ca-906c-bb9bf0bc84ce.jpg",
+        "https://cards.scryfall.io/small/front/2/8/2801a4ad-5d44-4414-af62-458c7f90dad6.jpg",
+        "https://cards.scryfall.io/small/front/0/0/00cbe506-7332-4d29-9404-b7c6e1e791d8.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcb4f983-a4b4-46df-830d-ab3d892c93bb.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a96d0c67-e9f4-46d9-bd74-13a8606fdfe3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m15-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m15",
+      "setName": "Magic 2015",
+      "year": 2014,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/9/f9302ba8-7ff2-4eaa-a32d-eedd94f0bb79.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99713bb4-186f-42b6-aa66-e94ec8858e6a.jpg",
+        "https://cards.scryfall.io/small/front/6/0/6087f146-f468-472a-b248-fc7386ea3e63.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e92cc35d-4e97-4be2-8c53-cce68c3374ca.jpg",
+        "https://cards.scryfall.io/small/front/0/7/07eb2476-488b-4610-8567-f0456601f7fd.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-elder-dragon",
+      "nome": {
+        "pt": "Dragões Anciões",
+        "en": "Elder Dragons"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/e/1e90c638-d4b2-4243-bbc4-1cc10516c40f.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50c1de2c-1acc-47c8-9b5e-a9dae3da8a49.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4663bd13-243e-4b8c-9ca8-158576b58803.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d19fdc00-21eb-48dc-966a-6b634dc5a2c4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/c/4c565076-5db2-47ea-8ee0-4a4fd7bb353d.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e5e12371-f05c-41cf-92ca-7cb17c2f7f1a.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a7939170-f84e-44c6-b8bc-a180cf7f85d9.jpg",
+        "https://cards.scryfall.io/small/front/3/5/3553a70e-75de-4a8c-9b20-92cd4a317101.jpg",
+        "https://cards.scryfall.io/small/front/6/8/681fbd66-b622-4f20-a860-f101aff21109.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m19-precon-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers de precon",
+        "en": "Preconstructed Planeswalkers"
+      },
+      "setCode": "m19",
+      "setName": "Core Set 2019",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/4/b4a22ecc-3a5c-44a1-bb52-bbeffa2dbf17.jpg",
+        "https://cards.scryfall.io/small/front/2/7/277dbeea-103c-4c5b-8981-3f5f7e60c66a.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4d2cbc2c-dbe3-4ecb-8fbe-785cb80b9e76.jpg",
+        "https://cards.scryfall.io/small/front/5/9/59715c84-8eed-41ad-aaf9-cfcce4445254.jpg",
+        "https://cards.scryfall.io/small/front/8/c/8c185555-acd4-461a-821a-b21b7b0914a5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-cavalier",
+      "nome": {
+        "pt": "Cavaleiros",
+        "en": "Cavaliers"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/7/f7b1919e-c0c1-4ac7-9061-a337b6fe7273.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5356b11-e505-4838-aecb-327689eeead1.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f03109b9-54a8-4d68-97c2-e42c7d5c2d41.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0c18c541-758b-4237-9961-9637e996e8a5.jpg",
+        "https://cards.scryfall.io/small/front/e/4/e4662a9c-3cbd-41f7-8c15-d048a3826a42.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers",
+        "en": "Planeswalkers"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/9/79883468-a37c-4894-8d05-6a4d150b7d59.jpg",
+        "https://cards.scryfall.io/small/front/0/2/0240f9eb-e1b2-4b41-94b0-b00ad2850825.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f764be3-dd3f-44b1-a4a6-807d1387590b.jpg",
+        "https://cards.scryfall.io/small/front/4/9/49d2a680-4f3b-4bfa-b77b-d2dfaced9f23.jpg",
+        "https://cards.scryfall.io/small/front/5/9/592c5e27-c538-425e-b41f-1d6708428853.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-precon-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers de precon",
+        "en": "Preconstructed Planeswalkers"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/b/dba41e5f-66b8-4459-8a07-bbe893216f1e.jpg",
+        "https://cards.scryfall.io/small/front/8/4/84ae9595-8e76-4d8c-a08c-00434be75672.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf20ea7b-e480-4b0e-b080-888f24d3c08d.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d1c6c4b-62ab-4d44-a2d7-64b44d163606.jpg",
+        "https://cards.scryfall.io/small/front/f/7/f7ead409-3bce-47c8-ace7-498c38522369.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m20-wedge-legend",
+      "nome": {
+        "pt": "Lendas de cunha",
+        "en": "Wedge Legends"
+      },
+      "setCode": "m20",
+      "setName": "Core Set 2020",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/f/1f400655-f495-4b21-ab9e-57fe4d845d45.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fe28de73-76f3-4a9e-a020-dbe5921b9be5.jpg",
+        "https://cards.scryfall.io/small/front/5/9/594cb7dc-ea88-4909-ab40-1d40fecc9817.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb53a29d-2de2-4874-a6f3-0fecbfa14cf2.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a1001d43-e11b-4e5e-acd4-4a50ef89977f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m21-precon-planeswalker",
+      "nome": {
+        "pt": "Planeswalkers de precon",
+        "en": "Preconstructed Planeswalkers"
+      },
+      "setCode": "m21",
+      "setName": "Core Set 2021",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/2688b45d-9d74-4d9f-9a63-29c82b48d64f.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62d05287-ad7f-4de8-9f68-8f36c62fae72.jpg",
+        "https://cards.scryfall.io/small/front/9/2/921e3dc3-f8eb-4498-a6a8-b424952230cd.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1e49ce44-5286-4310-88c2-f8a1402b113b.jpg",
+        "https://cards.scryfall.io/small/front/4/8/48133629-4a5b-4c91-b496-2ee94f6cbc4c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mh2-incarnation",
+      "nome": {
+        "pt": "Encarnações",
+        "en": "Incarnations"
+      },
+      "setCode": "mh2",
+      "setName": "Modern Horizons 2",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/7/47a6234f-309f-4e03-9263-66da48b57153.jpg",
+        "https://cards.scryfall.io/small/front/7/0/701256d5-1389-48b7-9581-d6037209bd06.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e6befbc4-1320-4f26-bd9f-b1814fedda10.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd281158-8180-40b9-a5b7-03cfc712d81a.jpg",
+        "https://cards.scryfall.io/small/front/e/b/eb0e0404-4846-4891-acfa-bd0951ecf9c6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mh3-flip-walker",
+      "nome": {
+        "pt": "Planeswalkers flipáveis",
+        "en": "Flip Planeswalkers"
+      },
+      "setCode": "mh3",
+      "setName": "Modern Horizons 3",
+      "year": 2024,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/d/0d16e8e0-31b2-4389-afd6-783c501f6fa0.jpg",
+        "https://cards.scryfall.io/small/front/1/d/1d7474fc-0042-4be9-81f3-5f66f4b16740.jpg",
+        "https://cards.scryfall.io/small/front/4/3/438d8a26-ddc9-4829-8aff-22d6af6575cf.jpg",
+        "https://cards.scryfall.io/small/front/2/a/2a717b98-cdac-416d-bf6c-f6b6638e65d1.jpg",
+        "https://cards.scryfall.io/small/front/6/8/68239b41-b7db-4044-b672-6808c2c342ec.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mid-adversary",
+      "nome": {
+        "pt": "Adversários",
+        "en": "Adversaries"
+      },
+      "setCode": "mid",
+      "setName": "Innistrad: Midnight Hunt",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/7/773199f9-c83b-4a77-8342-9f1552ecf595.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7c67fe04-814f-4051-bd13-7c8ee40a6c08.jpg",
+        "https://cards.scryfall.io/small/front/e/6/e6b9b8fc-c30d-49e7-bb6c-219380d73a82.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed557e51-32bd-476f-99f8-d7b1738495c5.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf3ce5c5-ea31-4f6d-84dd-430f52c49c4e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-moc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "moc",
+      "setName": "March of the Machine Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/5/35db4bfe-78e1-46b1-a70b-728ceede94b2.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19d0acaa-bfbf-4155-a9b0-5b39c3c87361.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55a45de4-cc76-4aa0-a1dc-24df8e495215.jpg",
+        "https://cards.scryfall.io/small/front/8/0/80804f25-efc3-44a2-bbae-9a97fec98009.jpg",
+        "https://cards.scryfall.io/small/front/3/0/30b2f2fd-8087-4fa8-9eb7-bf9b89a5dfb9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-moc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "moc",
+      "setName": "March of the Machine Commander",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/4/a485c2c3-c90b-43b4-bb00-c1b811b4b392.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f0d31ae7-8580-402a-a917-3d626a9e1f49.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a209bda2-f0bf-4417-94f9-b73eff0b4217.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc707be-9286-4ba1-90f6-475265d19ed2.jpg",
+        "https://cards.scryfall.io/small/front/4/a/4a9aa899-752b-4106-89ba-9475ee777d41.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mom-praetor",
+      "nome": {
+        "pt": "Pretores",
+        "en": "Praetors"
+      },
+      "setCode": "mom",
+      "setName": "March of the Machine",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/8/d8999135-ddb1-4e4c-b885-e25f23dac3d3.jpg",
+        "https://cards.scryfall.io/small/front/4/1/41c83142-b948-4ee5-a486-41306d2bb411.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b.jpg",
+        "https://cards.scryfall.io/small/front/7/1/712fb9e5-bd67-4173-a2d4-061aeb6253b5.jpg",
+        "https://cards.scryfall.io/small/front/e/2/e24b5289-d3b5-4b4d-bb37-69bf2c3b48bc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-morphling",
+      "nome": {
+        "pt": "Morphlings",
+        "en": "Morphlings"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2009,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/1/b11d200b-4bf0-4510-8bdb-9de310516286.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0d09164-f53f-4f80-8166-8faeacaff418.jpg",
+        "https://cards.scryfall.io/small/front/3/3/337b6047-3f8d-4530-9e45-b5ce397a2829.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a2ba03cd-1347-46e6-9117-2b22ce62a645.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16691f25-8d6f-4edd-84ad-3209e8a74cf3.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ncc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "ncc",
+      "setName": "New Capenna Commander",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/2/12e71d52-5c75-4798-9fe7-8a34a2bf0c9a.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f0f238f6-3578-4e16-bfd0-2f5a452e46fe.jpg",
+        "https://cards.scryfall.io/small/front/9/2/9235977e-a999-4ed0-83a3-742be87b13bb.jpg",
+        "https://cards.scryfall.io/small/front/3/6/36458554-b8b8-4768-a138-eba615b480af.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f0455a79-15f4-4ea6-87ae-263ce943cfac.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ncc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "ncc",
+      "setName": "New Capenna Commander",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/4/74b8ae28-e169-46be-8180-ebdaf80efd81.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b9850d6-49d3-45ec-9a45-75aa0fce9ee5.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d438237b-c6f7-44d0-a3e6-6ec7d7465d33.jpg",
+        "https://cards.scryfall.io/small/front/4/6/462e887d-6b91-4b31-9487-2780ffe8943f.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee228dcc-3170-4c24-80bc-28bcee07cb43.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ncc-tri-legend-reprint",
+      "nome": {
+        "pt": "Reimpressões de lendas tricolores",
+        "en": "Tricolor Legend Reprints"
+      },
+      "setCode": "ncc",
+      "setName": "New Capenna Commander",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/b/abc9e41e-fd03-4b6f-8f44-17ba94fa44f5.jpg",
+        "https://cards.scryfall.io/small/front/c/6/c658f583-c115-43c7-9986-2c6010549313.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4bcf5b5f-b908-4975-91f7-c4c6f819e0a6.jpg",
+        "https://cards.scryfall.io/small/front/e/8/e83e6d7a-3af0-4955-8004-2310f051e306.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8b4b3c5f-32ea-4208-86d4-bb86e3b8d7d5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-neo-dragon",
+      "nome": {
+        "pt": "Dragões",
+        "en": "Dragons"
+      },
+      "setCode": "neo",
+      "setName": "Kamigawa: Neon Dynasty",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/d/8d2c4063-7322-4041-a870-b95598a03e29.jpg",
+        "https://cards.scryfall.io/small/front/a/f/af7979d8-21f3-40ba-8a2e-7ebad210e48b.jpg",
+        "https://cards.scryfall.io/small/front/9/0/9033cf27-d9e6-49b8-8ee1-c1f38c9680b9.jpg",
+        "https://cards.scryfall.io/small/front/7/3/73b64c17-8a52-4d9d-a28b-7e0e945be059.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06b25752-26be-4189-bc8b-828db6f0e612.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-nph-praetor",
+      "nome": {
+        "pt": "Pretores",
+        "en": "Praetors"
+      },
+      "setCode": "nph",
+      "setName": "New Phyrexia",
+      "year": 2011,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/6/b66390d6-1649-4bfa-92d3-77664650d552.jpg",
+        "https://cards.scryfall.io/small/front/b/d/bd46fc9f-5b92-44d7-8940-2f39b0962b8f.jpg",
+        "https://cards.scryfall.io/small/front/3/b/3bb8347b-8663-40b8-bdfb-411236d2efc8.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b06fcab2-891e-4fa3-8583-068ba56c2e27.jpg",
+        "https://cards.scryfall.io/small/front/0/8/0806adab-6a08-411b-b249-e1c58ade354b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-one-dominus",
+      "nome": {
+        "pt": "Dominus",
+        "en": "Domini"
+      },
+      "setCode": "one",
+      "setName": "Phyrexia: All Will Be One",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/2/8296a455-21d5-498e-9029-2bdf0da855a8.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f1d4b157-2c77-4355-8c65-78dec9d44c85.jpg",
+        "https://cards.scryfall.io/small/front/6/b/6bc26bca-c4d8-4e8b-a96a-9529fc2daed7.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c3a0c7f3-7fb9-43de-a9af-96532c31e5ed.jpg",
+        "https://cards.scryfall.io/small/front/f/b/fb419d9d-e06f-48c8-a4f8-a57f9be39e50.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ori-flip-walker",
+      "nome": {
+        "pt": "Planeswalkers flipáveis",
+        "en": "Flip Planeswalkers"
+      },
+      "setCode": "ori",
+      "setName": "Magic Origins",
+      "year": 2015,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/8/58c39df6-b237-40d1-bdcb-2fe5d05392a9.jpg",
+        "https://cards.scryfall.io/small/front/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f25e1cf-eeb4-458d-8fb2-b3a2f86bdd54.jpg",
+        "https://cards.scryfall.io/small/front/b/0/b0d6caf0-4fa8-4ec5-b7f4-1307474d1b13.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ff0063da-ab6b-499d-8e87-8b34d46f0372.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-rix-m-monocolor",
+      "nome": {
+        "pt": "Ciclo monocolor mítico",
+        "en": "Mythic Mono-Color Cycle"
+      },
+      "setCode": "rix",
+      "setName": "Rivals of Ixalan",
+      "year": 2018,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/2/b2c280c8-3471-4ae1-be96-0f392b095ce2.jpg",
+        "https://cards.scryfall.io/small/front/1/4/14770537-209a-4260-88a4-30f4e2b5ede0.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9da6974f-6753-48ac-98cd-86412cc93726.jpg",
+        "https://cards.scryfall.io/small/front/d/a/daccec32-84c6-4de4-9b00-c497a6ba5de8.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f8965a3a-93fe-4021-a665-b6013bdc86f7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-rna-m-guild-spell",
+      "nome": {
+        "pt": "Mágicas de guilda míticas",
+        "en": "Mythic Guild Spells"
+      },
+      "setCode": "rna",
+      "setName": "Ravnica Allegiance",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/4/6473a93f-879f-4f44-8650-ee05a647c763.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d602e9e6-31ed-4d17-b39c-457b3b182943.jpg",
+        "https://cards.scryfall.io/small/front/8/0/801dd9c6-b159-4e1c-af2c-214c1f573633.jpg",
+        "https://cards.scryfall.io/small/front/0/6/065f63b2-472e-4148-8294-88ed38a5685f.jpg",
+        "https://cards.scryfall.io/small/front/6/d/6d5a6085-bb5d-412e-8831-757996bbc8fb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-rna-m-monocolor",
+      "nome": {
+        "pt": "Ciclo monocolor mítico",
+        "en": "Mythic Mono-Color Cycle"
+      },
+      "setCode": "rna",
+      "setName": "Ravnica Allegiance",
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/0/80164e61-3e94-4e10-9bd1-518b8dc7fc4c.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bed7c69-1302-4c1a-b410-b4e6c4ef4c0c.jpg",
+        "https://cards.scryfall.io/small/front/8/b/8be01b8d-e0ef-44d1-ac97-39bb5a0e76be.jpg",
+        "https://cards.scryfall.io/small/front/b/e/be941a2e-4eb0-45b3-9da0-834053907a65.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6f11029a-b24d-4248-834f-b852b56857f6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-rtr-m-monocolor",
+      "nome": {
+        "pt": "Ciclo monocolor mítico",
+        "en": "Mythic Mono-Color Cycle"
+      },
+      "setCode": "rtr",
+      "setName": "Return to Ravnica",
+      "year": 2012,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/1/f10d82f7-7759-457e-a9bb-f9a5bd968f82.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d4df3a38-678e-42dc-a3fd-d1d399368f07.jpg",
+        "https://cards.scryfall.io/small/front/b/4/b421dcc9-0299-416d-86bc-c70ef49bcf98.jpg",
+        "https://cards.scryfall.io/small/front/f/1/f17c6478-dd80-4854-9560-bfc5ef597872.jpg",
+        "https://cards.scryfall.io/small/front/5/4/543d55cb-3a6b-4620-af25-10ae74ed32c4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-scd-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "scd",
+      "setName": "Starter Commander Decks",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "5-aliadas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/8/e8510a1e-62ca-462c-b036-d1312729f27d.jpg",
+        "https://cards.scryfall.io/small/front/d/e/de3278de-a045-4290-b05f-3b19e7055091.jpg",
+        "https://cards.scryfall.io/small/front/4/d/4d8fd87c-caf7-402e-b543-e35ba3007bcb.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19e4d494-e8b3-4ae2-93e3-70c65ab90f15.jpg",
+        "https://cards.scryfall.io/small/front/7/1/719f172b-f9ad-4960-af66-757eb54147f6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-snc-leader",
+      "nome": {
+        "pt": "Líderes",
+        "en": "Leaders"
+      },
+      "setCode": "snc",
+      "setName": "Streets of New Capenna",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/e/ae25db8c-3d10-4196-b002-9d2aabd5f4de.jpg",
+        "https://cards.scryfall.io/small/front/f/9/f9c69d75-651f-4b75-b65d-79999d2069f6.jpg",
+        "https://cards.scryfall.io/small/front/7/1/716a44b4-f6b0-4f14-a270-6442aed3251f.jpg",
+        "https://cards.scryfall.io/small/front/e/e/ee0a078d-045f-401b-a561-dcb1ad02bf62.jpg",
+        "https://cards.scryfall.io/small/front/b/a/ba4fa4c8-f09f-4d97-a7d1-1b93caf7d4f9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-alt-commander",
+      "nome": {
+        "pt": "Comandantes alternativos",
+        "en": "Alternate Commanders"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/4/d47ebf19-b3fa-48a2-851a-254d32b0305a.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c133a860-7b8d-485d-b9a2-bf8ae3a68f47.jpg",
+        "https://cards.scryfall.io/small/front/9/1/916d3e31-3243-47b3-b7d2-ce9a6dd47aba.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a2d14b99-15e2-4e96-89a2-7e0ee5dc059f.jpg",
+        "https://cards.scryfall.io/small/front/8/6/86f97dd8-8647-4938-aee0-690bb715f88b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-soc-face-commander",
+      "nome": {
+        "pt": "Comandantes principais",
+        "en": "Face Commanders"
+      },
+      "setCode": "soc",
+      "setName": "Secrets of Strixhaven Commander",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/6/76b6c35a-bb92-4ad3-8f85-88b9bafc6266.jpg",
+        "https://cards.scryfall.io/small/front/0/7/0742f19d-179c-43c4-ab95-4160c56b4384.jpg",
+        "https://cards.scryfall.io/small/front/a/5/a5b3dbb2-c090-4118-9e47-56c16202572c.jpg",
+        "https://cards.scryfall.io/small/front/6/0/605afac4-d2e5-4e68-97d2-3ac2ead5f3a9.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9fe237b8-c02c-41ea-9fc4-b771b91d2157.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-dragon",
+      "nome": {
+        "pt": "Dragões",
+        "en": "Dragons"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/1/71a6701f-40f1-43ef-bff5-a5907fd67cd6.jpg",
+        "https://cards.scryfall.io/small/front/1/7/1742c9cd-5ba0-4335-9999-acc7f9d4f73c.jpg",
+        "https://cards.scryfall.io/small/front/7/6/767ff9fa-4e7f-421a-b911-45186b520ae1.jpg",
+        "https://cards.scryfall.io/small/front/0/1/015afe31-af3c-4c9b-9997-d7c33b915a33.jpg",
+        "https://cards.scryfall.io/small/front/e/d/ed7b2361-97c6-49e2-bf0b-4770f4ffe2f0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-emeritus",
+      "nome": {
+        "pt": "Eméritos",
+        "en": "Emeriti"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/8/9869a753-5e41-4098-ab41-e75b4396ec50.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75961d36-acf6-425f-9698-0bf52af74f31.jpg",
+        "https://cards.scryfall.io/small/front/7/e/7eb9e83d-515d-4911-a06b-9982200277b2.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f58dba4f-1abb-47a3-a684-29c32bab95c0.jpg",
+        "https://cards.scryfall.io/small/front/a/c/ac095763-6f4e-4d4e-9c99-414646368f8d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sos-lesson",
+      "nome": {
+        "pt": "Lições",
+        "en": "Lessons"
+      },
+      "setCode": "sos",
+      "setName": "Secrets of Strixhaven",
+      "year": 2026,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9ebc4ecf-2fa2-4ab8-afde-3b91cf5eadb6.jpg",
+        "https://cards.scryfall.io/small/front/5/d/5d7086a7-dc42-468a-a2cf-a6f89030f947.jpg",
+        "https://cards.scryfall.io/small/front/f/4/f4ab2d9b-c73d-478d-aac7-4d3bb24296d2.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d01fe6e9-49ee-4708-833e-75cd5a9f167c.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abe8332f-c76e-44e2-9427-d1228453abec.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spe-face-legend",
+      "nome": {
+        "pt": "Lendas principais",
+        "en": "Face Legends"
+      },
+      "setCode": "spe",
+      "setName": "Marvel's Spider-Man Eternal",
+      "year": 2025,
+      "rarity": "mythic",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/1/415bf221-215b-4c9f-b995-8d31ca95adc0.jpg",
+        "https://cards.scryfall.io/small/front/e/c/eca05fe2-f203-4e7c-ae90-41f1f2ae94cb.jpg",
+        "https://cards.scryfall.io/small/front/e/a/eab647ce-fe86-450d-b5e8-ebcda631f6a1.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa0ccd32-63c8-47a2-8de1-5845dad8e682.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61c17573-437e-4ffb-811f-8390d388d5a7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-tmdfc",
+      "nome": {
+        "pt": "Cartas de face dupla modais transformáveis",
+        "en": "Transforming Modal Double-Faced Cards"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "mythic",
+      "structure": null,
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/0/b0f1597f-1dc7-465e-8fcb-0afe61bcca46.jpg",
+        "https://cards.scryfall.io/small/front/9/f/9f8b4d9b-208a-4673-a617-5e3edd069c33.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3ce33422-5dba-4a42-8375-dd8ccc692a7b.jpg",
+        "https://cards.scryfall.io/small/front/d/5/d5c53af9-7150-4e78-8771-2de7980aa307.jpg",
+        "https://cards.scryfall.io/small/front/f/3/f3455651-e643-445e-9489-51e4e24fca4c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-stx-dragon-founder",
+      "nome": {
+        "pt": "Dragões fundadores",
+        "en": "Dragon Founders"
+      },
+      "setCode": "stx",
+      "setName": "Strixhaven: School of Mages",
+      "year": 2021,
+      "rarity": "mythic",
+      "structure": "5-inimigas",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/b/ab701909-83d6-4d39-9a84-e6a9b2cb38d6.jpg",
+        "https://cards.scryfall.io/small/front/0/4/04ea9067-ad50-4c43-ae4d-3f66890cd898.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06c9158c-064b-4d12-b860-d2c1450d1897.jpg",
+        "https://cards.scryfall.io/small/front/3/b/3bd62ee4-e654-44ba-a650-889782cc9ac3.jpg",
+        "https://cards.scryfall.io/small/front/9/3/93f786a2-a7b7-4f9e-92e8-9a6a11efe290.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 122,
+    "pagina": 1,
+    "porPagina": 100
+  }
+}

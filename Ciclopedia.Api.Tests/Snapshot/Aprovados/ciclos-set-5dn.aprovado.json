@@ -1,0 +1,69 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-5dn-beacon",
+      "nome": {
+        "pt": "Faróis",
+        "en": "Beacons"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/0/601bb6d1-77f4-4ffe-94d0-bed74c33013b.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3ab166c9-af3e-4e65-88ed-9766b046c95b.jpg",
+        "https://cards.scryfall.io/small/front/2/4/246a0e0c-cf75-46ec-a65b-e6d3d371f28a.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0fae532-7189-450e-aa7f-e639163278fc.jpg",
+        "https://cards.scryfall.io/small/front/5/b/5bc629de-18a3-4780-9df6-28ee54a34b81.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-5dn-bringer",
+      "nome": {
+        "pt": "Bringers",
+        "en": "Bringers"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "rare",
+      "structure": "5-mono",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/e/9e5a7117-b1e2-46bd-873e-baf9d9fac009.jpg",
+        "https://cards.scryfall.io/small/front/4/5/45dc82a0-f054-4614-a7b9-4c5a7c9d2a77.jpg",
+        "https://cards.scryfall.io/small/front/5/4/54e5e882-02d4-4d69-aabf-ae9bf31f2923.jpg",
+        "https://cards.scryfall.io/small/front/1/6/16a58bb1-4c4d-41f2-9c69-d3c3a8a8ab09.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bc208f3e-5a6a-4fae-8a7c-2bed28ad0c41.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-5dn-mm-attach-equipment",
+      "nome": {
+        "pt": "Equipamentos que se anexam sozinhos",
+        "en": "Auto-Attaching Equipment"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg",
+        "https://cards.scryfall.io/small/front/9/5/9565f076-54a6-43d6-bcf0-dcb932f6c116.jpg",
+        "https://cards.scryfall.io/small/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a65ad83a-7374-435d-a5bd-2dd455fa6420.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc31145-19b4-4dbe-8756-f49791aa147e.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 3,
+    "pagina": 1,
+    "porPagina": 24
+  }
+}

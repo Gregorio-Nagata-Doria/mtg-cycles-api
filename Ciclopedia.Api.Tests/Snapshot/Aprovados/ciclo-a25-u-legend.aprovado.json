@@ -1,0 +1,115 @@
+{
+  "slug": "cycle-a25-u-legend",
+  "cartas": [
+    {
+      "nome": {
+        "pt": null,
+        "en": "Kongming, \"Sleeping Dragon\""
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Humano Conselheiro",
+        "en": "Legendary Creature — Human Advisor"
+      },
+      "image": "https://cards.scryfall.io/normal/front/7/0/70c9e4fd-e987-4653-abb1-e32971745db2.jpg?1783935196",
+      "scryfallId": "70c9e4fd-e987-4653-abb1-e32971745db2",
+      "set": "a25",
+      "collectorNumber": "20",
+      "rarity": "uncommon",
+      "cmc": 4,
+      "releasedAt": "2018-03-16",
+      "cores": [
+        "W"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Jalira, Polimorfista-mestre",
+        "en": "Jalira, Master Polymorphist"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Humano Mago",
+        "en": "Legendary Creature — Human Wizard"
+      },
+      "image": "https://cards.scryfall.io/normal/front/1/f/1f9719c8-2dfe-4141-9ede-2ee3a282b5e9.jpg?1783935176",
+      "scryfallId": "1f9719c8-2dfe-4141-9ede-2ee3a282b5e9",
+      "set": "a25",
+      "collectorNumber": "63",
+      "rarity": "uncommon",
+      "cmc": 4,
+      "releasedAt": "2018-03-16",
+      "cores": [
+        "U"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "A Sombra de Ihsan",
+        "en": "Ihsan's Shade"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Sombra Cavaleiro",
+        "en": "Legendary Creature — Shade Knight"
+      },
+      "image": "https://cards.scryfall.io/normal/front/f/f/ff128110-b87e-451c-a51d-9f116892e482.jpg?1783935165",
+      "scryfallId": "ff128110-b87e-451c-a51d-9f116892e482",
+      "set": "a25",
+      "collectorNumber": "94",
+      "rarity": "uncommon",
+      "cmc": 6,
+      "releasedAt": "2018-03-16",
+      "cores": [
+        "B"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Zada, Moedora de Edros",
+        "en": "Zada, Hedron Grinder"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária — Goblin Aliado",
+        "en": "Legendary Creature — Goblin Ally"
+      },
+      "image": "https://cards.scryfall.io/normal/front/b/a/baa36309-4bcc-4455-813a-c0243b906792.jpg?1783935137",
+      "scryfallId": "baa36309-4bcc-4455-813a-c0243b906792",
+      "set": "a25",
+      "collectorNumber": "156",
+      "rarity": "uncommon",
+      "cmc": 4,
+      "releasedAt": "2018-03-16",
+      "cores": [
+        "R"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Iwamori dos Punhos Abertos",
+        "en": "Iwamori of the Open Fist"
+      },
+      "typeLine": {
+        "pt": "Criatura Lendária - Monge Humano",
+        "en": "Legendary Creature — Human Monk"
+      },
+      "image": "https://cards.scryfall.io/normal/front/9/c/9c05f3bf-5785-4a53-9c34-cffd7783d107.jpg?1783935131",
+      "scryfallId": "9c05f3bf-5785-4a53-9c34-cffd7783d107",
+      "set": "a25",
+      "collectorNumber": "174",
+      "rarity": "uncommon",
+      "cmc": 4,
+      "releasedAt": "2018-03-16",
+      "cores": [
+        "G"
+      ]
+    }
+  ],
+  "nome": {
+    "pt": "Lendas incomuns",
+    "en": "Uncommon Legends"
+  },
+  "setCode": "a25",
+  "setName": "Masters 25",
+  "year": 2018,
+  "rarity": "uncommon",
+  "structure": "5-mono",
+  "colors": "WUBRG"
+}

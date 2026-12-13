@@ -1,0 +1,120 @@
+{
+  "slug": "cycle-akh-allied-aftermath",
+  "cartas": [
+    {
+      "nome": {
+        "pt": "Falha // Cumprimento",
+        "en": "Failure // Comply"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea // Feitiço",
+        "en": "Instant // Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/b/9/b9623c8c-01b4-4e8f-a5b9-eeea408ec027.jpg?1783936454",
+      "scryfallId": "b9623c8c-01b4-4e8f-a5b9-eeea408ec027",
+      "set": "akh",
+      "collectorNumber": "221",
+      "rarity": "rare",
+      "cmc": 3,
+      "releasedAt": "2017-04-28",
+      "cores": [
+        "W",
+        "U"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Preparar // Lutar",
+        "en": "Prepare // Fight"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea // Feitiço",
+        "en": "Instant // Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/f/5/f59ea6f6-2dff-4e58-9166-57cac03f1d0a.jpg?1783936453",
+      "scryfallId": "f59ea6f6-2dff-4e58-9166-57cac03f1d0a",
+      "set": "akh",
+      "collectorNumber": "220",
+      "rarity": "rare",
+      "cmc": 6,
+      "releasedAt": "2017-04-28",
+      "cores": [
+        "W",
+        "G"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Lixo // Luxo",
+        "en": "Rags // Riches"
+      },
+      "typeLine": {
+        "pt": "Feitiço // Feitiço",
+        "en": "Sorcery // Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/1/1/11d84618-aca9-47dc-ae73-36a2c29f584c.jpg?1783936453",
+      "scryfallId": "11d84618-aca9-47dc-ae73-36a2c29f584c",
+      "set": "akh",
+      "collectorNumber": "222",
+      "rarity": "rare",
+      "cmc": 11,
+      "releasedAt": "2017-04-28",
+      "cores": [
+        "U",
+        "B"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Cortar // Pedaços",
+        "en": "Cut // Ribbons"
+      },
+      "typeLine": {
+        "pt": "Feitiço // Feitiço",
+        "en": "Sorcery // Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/c/6/c6f61e2b-e93b-4dda-95cf-9d0ff198c0a6.jpg?1783936453",
+      "scryfallId": "c6f61e2b-e93b-4dda-95cf-9d0ff198c0a6",
+      "set": "akh",
+      "collectorNumber": "223",
+      "rarity": "rare",
+      "cmc": 4,
+      "releasedAt": "2017-04-28",
+      "cores": [
+        "B",
+        "R"
+      ]
+    },
+    {
+      "nome": {
+        "pt": "Céu // Terra",
+        "en": "Heaven // Earth"
+      },
+      "typeLine": {
+        "pt": "Mágica Instantânea // Feitiço",
+        "en": "Instant // Sorcery"
+      },
+      "image": "https://cards.scryfall.io/normal/front/f/e/fe1a4032-efbb-4f72-9181-994b2b35f598.jpg?1783936452",
+      "scryfallId": "fe1a4032-efbb-4f72-9181-994b2b35f598",
+      "set": "akh",
+      "collectorNumber": "224",
+      "rarity": "rare",
+      "cmc": 3,
+      "releasedAt": "2017-04-28",
+      "cores": [
+        "R",
+        "G"
+      ]
+    }
+  ],
+  "nome": {
+    "pt": "Cartas com Rescaldo de cores aliadas",
+    "en": "Allied Aftermath Cards"
+  },
+  "setCode": "akh",
+  "setName": "Amonkhet",
+  "year": 2017,
+  "rarity": "rare",
+  "structure": "5-aliadas",
+  "colors": "WUBRG"
+}

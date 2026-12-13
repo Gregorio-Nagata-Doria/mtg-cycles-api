@@ -1,0 +1,1009 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-5dn-mm-attach-equipment",
+      "nome": {
+        "pt": "Equipamentos que se anexam sozinhos",
+        "en": "Auto-Attaching Equipment"
+      },
+      "setCode": "5dn",
+      "setName": "Fifth Dawn",
+      "year": 2004,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/9/0/90ea95d0-9f95-462b-a080-22a5da7b2e97.jpg",
+        "https://cards.scryfall.io/small/front/9/5/9565f076-54a6-43d6-bcf0-dcb932f6c116.jpg",
+        "https://cards.scryfall.io/small/front/7/4/749c408a-0a19-44a3-a436-295380573f91.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a65ad83a-7374-435d-a5bd-2dd455fa6420.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc31145-19b4-4dbe-8756-f49791aa147e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-automaton",
+      "nome": {
+        "pt": "Autômatos",
+        "en": "Automatons"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/5/e5f9fa2d-4bf4-4fcb-9b76-fd4a9ff5a58c.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d017798-8278-4f9c-a691-912935c10c20.jpg",
+        "https://cards.scryfall.io/small/front/5/2/52c66c5a-0b1b-4936-9e07-2d169f16c1a6.jpg",
+        "https://cards.scryfall.io/small/front/1/3/138b5fde-417d-4860-aca9-eae7f78b5768.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88b5bae4-be97-4c10-b222-e1e317a8ffbc.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-aer-implement",
+      "nome": {
+        "pt": "Implementos",
+        "en": "Implements"
+      },
+      "setCode": "aer",
+      "setName": "Aether Revolt",
+      "year": 2017,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/5/15b1c8da-604a-42f0-8658-82580700dd31.jpg",
+        "https://cards.scryfall.io/small/front/a/7/a791aa71-00db-422d-a78a-53b121c24db5.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcdee084-0d1a-486a-8361-680d394a5e23.jpg",
+        "https://cards.scryfall.io/small/front/2/c/2cb8eb0c-d7fa-4229-ae65-1890c77b2c7c.jpg",
+        "https://cards.scryfall.io/small/front/2/e/2e45ca82-e387-4df0-890d-d53a7d0dadf7.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-akh-monument",
+      "nome": {
+        "pt": "Monumentos",
+        "en": "Monuments"
+      },
+      "setCode": "akh",
+      "setName": "Amonkhet",
+      "year": 2017,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/9/e9b00377-9acc-47c4-ae2f-b396d7050a15.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7a0a70f2-f2cb-4a08-a1a7-95c8fc3de6e3.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5d20f0a-aa7c-4d40-acb2-2b86666afd53.jpg",
+        "https://cards.scryfall.io/small/front/1/0/104503a6-bca5-48d7-88b1-424f98985d75.jpg",
+        "https://cards.scryfall.io/small/front/5/3/53d2260a-e001-4d03-a108-759591e4d233.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ala-obelisk",
+      "nome": {
+        "pt": "Obeliscos",
+        "en": "Obelisks"
+      },
+      "setCode": "ala",
+      "setName": "Shards of Alara",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/c/0cefe6ab-c018-4b87-8948-295a28f63cb1.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19869e75-0925-45dc-b5d9-6968fbfb35b5.jpg",
+        "https://cards.scryfall.io/small/front/5/2/5200e41f-fe10-4c39-ab12-c6e13fb81a3d.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ffe1a49a-5c1c-4274-a2ed-9a8a44abfaa6.jpg",
+        "https://cards.scryfall.io/small/front/d/f/df6317b0-15fd-4924-9302-41bed2354546.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-bro-m-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos míticos",
+        "en": "Mythic Color Artifacts"
+      },
+      "setCode": "bro",
+      "setName": "The Brothers' War",
+      "year": 2022,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/6/d6d74d2e-7382-4fe3-ac3e-6906203ffcc7.jpg",
+        "https://cards.scryfall.io/small/front/6/2/62d37423-3445-412a-9abd-0480da404637.jpg",
+        "https://cards.scryfall.io/small/front/6/c/6c4825e3-c549-4bcb-84b5-2d0782c5c4e5.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2498b591-4a80-459f-a639-fe4cf8880be2.jpg",
+        "https://cards.scryfall.io/small/front/3/8/38fc1715-4ddb-4404-83c6-0b8a61922578.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-cn2-color-conspiracy",
+      "nome": {
+        "pt": "Conspirações de cor",
+        "en": "Color Conspiracies"
+      },
+      "setCode": "cn2",
+      "setName": "Conspiracy: Take the Crown",
+      "year": 2016,
+      "rarity": "common",
+      "structure": null,
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/b/8bfd6889-90e2-49fe-bd30-7d850dc18db2.jpg",
+        "https://cards.scryfall.io/small/front/7/0/7023889e-924f-495f-b189-82592989d659.jpg",
+        "https://cards.scryfall.io/small/front/d/3/d3914468-d769-4fe3-ae18-0caee9eb1502.jpg",
+        "https://cards.scryfall.io/small/front/c/f/cfbe340b-ca40-4604-bdc6-4b00e7444df4.jpg",
+        "https://cards.scryfall.io/small/front/5/e/5e633e76-ea92-46e5-a0c1-7930109c7712.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dst-affinity-golem",
+      "nome": {
+        "pt": "Golens com Afinidade",
+        "en": "Affinity Golems"
+      },
+      "setCode": "dst",
+      "setName": "Darksteel",
+      "year": 2004,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/d/1df2f4fd-b96a-4537-93a4-38141b0fa577.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4624fff2-e78f-4c13-a444-7e50586cb0b3.jpg",
+        "https://cards.scryfall.io/small/front/6/4/64a86ec3-378f-4fca-b5f7-6dc02d47f7b9.jpg",
+        "https://cards.scryfall.io/small/front/1/9/19239c7b-add3-4537-bdfd-a0f7d38d4d8e.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9915977-bd6b-477a-a495-f7ddbbeb82eb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-dtk-monument",
+      "nome": {
+        "pt": "Monumentos",
+        "en": "Monuments"
+      },
+      "setCode": "dtk",
+      "setName": "Dragons of Tarkir",
+      "year": 2015,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/3/63d52217-a340-4567-9b07-28092a7dc561.jpg",
+        "https://cards.scryfall.io/small/front/d/4/d4df975f-b6ef-4e8e-8be8-529c0ffd8a37.jpg",
+        "https://cards.scryfall.io/small/front/6/2/620cddb7-abf7-4367-8440-815b886db8e0.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8ef29942-a7e3-4e47-9f95-527a5d7e4f1d.jpg",
+        "https://cards.scryfall.io/small/front/3/2/3243e300-1420-4e96-a3d3-610c3723a11f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-eve-skulkin",
+      "nome": {
+        "pt": "Skulkin",
+        "en": "Skulkin"
+      },
+      "setCode": "eve",
+      "setName": "Eventide",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/a/ca66c361-3cea-4f9c-836d-3513f05d6b22.jpg",
+        "https://cards.scryfall.io/small/front/f/f/ff5ed574-4ff2-4f67-8989-d3e47ba1d750.jpg",
+        "https://cards.scryfall.io/small/front/e/a/ea91be37-aca0-484a-ab94-0186073269d2.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3a88f807-96ce-432f-aaf5-d0097d234a4b.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0953373-66e1-4af1-a4ec-cc990e20a1de.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-fem-artifact-boon",
+      "nome": {
+        "pt": "Bênçãos de artefato",
+        "en": "Artifact Boons"
+      },
+      "setCode": "fem",
+      "setName": "Fallen Empires",
+      "year": 1994,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/0/a09030ee-415c-45af-bf08-7623197a314f.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f95de4a-7fae-42bc-9660-39ea7685ca02.jpg",
+        "https://cards.scryfall.io/small/front/8/6/860a9ba3-e4c4-4af9-bdfe-1ada39289fd5.jpg",
+        "https://cards.scryfall.io/small/front/c/3/c3a8cd72-04c0-46f7-a249-f1cecddfdc26.jpg",
+        "https://cards.scryfall.io/small/front/a/a/aa5deb95-79a6-4398-b82a-c1df169550d9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ice-talisman",
+      "nome": {
+        "pt": "Talismãs",
+        "en": "Talismans"
+      },
+      "setCode": "ice",
+      "setName": "Ice Age",
+      "year": 1995,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/3/83585337-56a9-44d2-9ed1-8a959bcfb010.jpg",
+        "https://cards.scryfall.io/small/front/c/e/ce00bb19-983e-427d-be54-ae6daf0ccdde.jpg",
+        "https://cards.scryfall.io/small/front/6/3/63fb8a24-ce53-4a69-be2a-55c6dbba5ee7.jpg",
+        "https://cards.scryfall.io/small/front/0/6/06912236-8225-4eb0-8086-c6a163c69892.jpg",
+        "https://cards.scryfall.io/small/front/a/8/a89b2368-1180-4821-bcb8-8161c18e5538.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-iko-crystal",
+      "nome": {
+        "pt": "Cristais",
+        "en": "Crystals"
+      },
+      "setCode": "iko",
+      "setName": "Ikoria: Lair of Behemoths",
+      "year": 2020,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/d/bdace59f-f025-4717-8eb4-3d1e13b31d2b.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7df435cb-3aeb-490a-8fca-91f3b6936965.jpg",
+        "https://cards.scryfall.io/small/front/c/5/c5bce0fb-53d6-47ee-8c5a-a99e50f67fc9.jpg",
+        "https://cards.scryfall.io/small/front/6/9/6954a5c1-89b1-4edd-814e-8f88fd49cda3.jpg",
+        "https://cards.scryfall.io/small/front/9/1/9138a442-8e8b-465f-bb76-b6af7e6dab6f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-inv-cameo",
+      "nome": {
+        "pt": "Participações especiais",
+        "en": "Cameos"
+      },
+      "setCode": "inv",
+      "setName": "Invasion",
+      "year": 2000,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/9/f9db32fa-64b2-4ef6-88f2-28e758d420bb.jpg",
+        "https://cards.scryfall.io/small/front/4/a/4a3ce135-9c2f-45bd-b2db-c0e00c50c964.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9efdbcad-e2e4-4f54-ade5-920b1853109e.jpg",
+        "https://cards.scryfall.io/small/front/2/5/25976da8-338d-4f46-b8ea-78a0aa3daa35.jpg",
+        "https://cards.scryfall.io/small/front/4/2/42b1ca6c-6ca0-4b02-885a-58cee3fa2aa8.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-inv-dragon-attendant",
+      "nome": {
+        "pt": "Serviçais de Dragão",
+        "en": "Dragon Attendants"
+      },
+      "setCode": "inv",
+      "setName": "Invasion",
+      "year": 2000,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/5/45edc18c-2046-4d0e-92fe-a6cf4aaf1c6f.jpg",
+        "https://cards.scryfall.io/small/front/6/f/6f22b575-443a-4c06-8e75-d4140cbd3660.jpg",
+        "https://cards.scryfall.io/small/front/2/4/24936fa9-41a3-4da5-91cf-c28fa45f47c9.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a26e8130-7fe9-4ef4-98af-928814f5b130.jpg",
+        "https://cards.scryfall.io/small/front/9/8/9857af81-fb95-4dc4-b048-9ce4e96d1eca.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/3/c3ea690f-fd4e-4d05-b815-22d97736e894.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e5c54795-d555-4972-b72d-b2d2374bed9b.jpg",
+        "https://cards.scryfall.io/small/front/8/8/88bf1a67-61f7-4f03-b677-a874b64c989e.jpg",
+        "https://cards.scryfall.io/small/front/9/c/9c91b356-b5d8-4239-bb45-dec7f673868d.jpg",
+        "https://cards.scryfall.io/small/front/7/5/75720c1b-8b04-4e45-ab47-018c04576e83.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-kld-puzzleknot",
+      "nome": {
+        "pt": "Nós-enigma",
+        "en": "Puzzleknots"
+      },
+      "setCode": "kld",
+      "setName": "Kaladesh",
+      "year": 2016,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/0/00d594df-c51b-4936-9af1-536dab1792ae.jpg",
+        "https://cards.scryfall.io/small/front/7/a/7a1c11ca-c81b-451e-a767-68865827e06d.jpg",
+        "https://cards.scryfall.io/small/front/7/d/7d123031-6702-4d49-a788-42eb6dbc569e.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b1639c3-f22d-4246-9252-219a4b2b2999.jpg",
+        "https://cards.scryfall.io/small/front/8/9/899d7420-f16d-4910-adf7-6deff47ecf1e.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ktk-banner",
+      "nome": {
+        "pt": "Estandartes",
+        "en": "Banners"
+      },
+      "setCode": "ktk",
+      "setName": "Khans of Tarkir",
+      "year": 2014,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/8/7855528a-ede9-49a9-8749-795a004fd927.jpg",
+        "https://cards.scryfall.io/small/front/6/8/684dc050-a66b-4364-9880-56f383db6c0a.jpg",
+        "https://cards.scryfall.io/small/front/f/e/fe10c56d-a8e1-495d-a03a-0b920b44182f.jpg",
+        "https://cards.scryfall.io/small/front/1/6/1695cf35-8f7c-4674-bfd3-43520b13d084.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9990bdff-c27a-447f-b530-d8b7614fe9a0.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-lucky-charm",
+      "nome": {
+        "pt": "Amuletos da sorte",
+        "en": "Lucky Charms"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/6/76693233-7961-4b7e-80f2-ed90e494c4aa.jpg",
+        "https://cards.scryfall.io/small/front/5/7/5786de12-cade-43c2-a6b0-0c5b294b9d0e.jpg",
+        "https://cards.scryfall.io/small/front/9/9/9964d8d8-dc97-4e5f-9f52-173f7e2c37fd.jpg",
+        "https://cards.scryfall.io/small/front/a/2/a2931ae0-7836-4000-b9ec-f2029ebf5d96.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcae01a2-171b-47cd-87be-f1e4e5314326.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lea-moxen",
+      "nome": {
+        "pt": "Moxen",
+        "en": "Moxen"
+      },
+      "setCode": "lea",
+      "setName": "Limited Edition Alpha",
+      "year": 1993,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/0/b0e1427c-05cd-465b-be59-97ed6e39f7ba.jpg",
+        "https://cards.scryfall.io/small/front/9/2/92bcd1ce-19b1-4d78-8b09-95242ca08d76.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8ebe4be7-e12a-4596-a899-fbd5b152e879.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8945585f-4773-493d-a0fe-d707db910b38.jpg",
+        "https://cards.scryfall.io/small/front/8/2/82da0972-b17b-4600-9efd-e9430a0db04b.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-leg-battery",
+      "nome": {
+        "pt": "Baterias",
+        "en": "Batteries"
+      },
+      "setCode": "leg",
+      "setName": "Legends",
+      "year": 1994,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/0/d0c66e64-e357-457d-8302-b3a1fc0c56ce.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35393661-2c53-46f0-bb33-2390d552b060.jpg",
+        "https://cards.scryfall.io/small/front/4/6/4671fa01-4a9e-4cd9-8154-b0d45e11b702.jpg",
+        "https://cards.scryfall.io/small/front/3/6/363cc5d6-70f8-4a3c-92bd-8f49774bdce2.jpg",
+        "https://cards.scryfall.io/small/front/3/5/35fbbe41-d21b-4028-905f-054c44d30eb2.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m13-shandalar-ring",
+      "nome": {
+        "pt": "Anéis de Shandalar",
+        "en": "Shandalar Rings"
+      },
+      "setCode": "m13",
+      "setName": "Magic 2013",
+      "year": 2012,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/7/a7c740a8-1bbc-4ec8-a72c-01aee9e48f3d.jpg",
+        "https://cards.scryfall.io/small/front/2/0/2082e04f-f972-424e-a724-7a5975215538.jpg",
+        "https://cards.scryfall.io/small/front/1/e/1ee2e94f-5b06-4df0-ba87-4499b1ee4dba.jpg",
+        "https://cards.scryfall.io/small/front/5/4/546e9fc1-03ff-4ae5-9488-51bf2e627486.jpg",
+        "https://cards.scryfall.io/small/front/4/7/47e2aa59-63dc-4e28-8cdc-2ca868ff8f59.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-m14-magus-staff",
+      "nome": {
+        "pt": "Cajados dos Magi",
+        "en": "Magus Staves"
+      },
+      "setCode": "m14",
+      "setName": "Magic 2014",
+      "year": 2013,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/2/624fe171-8bd8-4156-b40e-74e2a847d380.jpg",
+        "https://cards.scryfall.io/small/front/6/d/6d6befbd-4fe3-4338-b8ea-13b8b70a7664.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f86bf36b-b83f-4451-8cdc-2a4ccffb93c7.jpg",
+        "https://cards.scryfall.io/small/front/9/0/90a1f830-d19a-4ebf-9573-09b677693dd6.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d207f03d-4c7b-444f-bf95-e63f7004d525.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mbs-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "mbs",
+      "setName": "Mirrodin Besieged",
+      "year": 2011,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/9/69959c54-1350-4c64-8e5a-fc8447bb979c.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55d54f08-53f0-41b2-8b86-8244515224eb.jpg",
+        "https://cards.scryfall.io/small/front/5/9/5970d053-e2e8-471b-b342-2e9b9177724c.jpg",
+        "https://cards.scryfall.io/small/front/f/c/fc820134-ae9a-4c99-a869-cee7f1f6d79b.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8ed3c301-8d8e-45fe-902a-af03a79525be.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mir-diamond",
+      "nome": {
+        "pt": "Diamantes",
+        "en": "Diamonds"
+      },
+      "setCode": "mir",
+      "setName": "Mirage",
+      "year": 1996,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/a/2a81b3f1-babc-4bd7-8b87-754c8389ae85.jpg",
+        "https://cards.scryfall.io/small/front/b/c/bcca5bbe-df01-45ea-a6ac-4e3d1cf237c8.jpg",
+        "https://cards.scryfall.io/small/front/4/7/4731eb16-3088-4d4d-80a4-7e39d00c1a87.jpg",
+        "https://cards.scryfall.io/small/front/8/7/87cea56a-b64f-452a-8e4b-40363aabb452.jpg",
+        "https://cards.scryfall.io/small/front/8/9/8959aef9-77bb-45a3-939e-324bd59aec89.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mmq-ramos-artifact",
+      "nome": {
+        "pt": "Artefatos de Ramos",
+        "en": "Ramos Artifacts"
+      },
+      "setCode": "mmq",
+      "setName": "Mercadian Masques",
+      "year": 1999,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/8/78d22400-39f6-444d-b508-783a7df7e945.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a0046226-7563-4345-aa4b-a2c732c2780a.jpg",
+        "https://cards.scryfall.io/small/front/6/b/6b17f541-8e9d-43b0-b688-e3f2e7fa55c8.jpg",
+        "https://cards.scryfall.io/small/front/f/0/f071957c-9bea-4d00-9ffd-30f98d57b8d2.jpg",
+        "https://cards.scryfall.io/small/front/9/a/9a3b999d-8e63-4647-a921-15e169022096.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mor-typal-equipment",
+      "nome": {
+        "pt": "Equipamentos de Parentesco",
+        "en": "Kindred Equipment"
+      },
+      "setCode": "mor",
+      "setName": "Morningtide",
+      "year": 2008,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/3/8/38bb3e3c-1a7d-4bc4-b69d-6a8e9f1b3fe7.jpg",
+        "https://cards.scryfall.io/small/front/2/7/277eed87-6b78-456d-91fb-774c72b3ae8c.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c7978371-9ea8-4264-9a2f-38226ea25018.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c1ab3225-64a9-411e-b22b-1869e958b8e5.jpg",
+        "https://cards.scryfall.io/small/front/a/6/a6d0beb9-3381-423f-b54e-5490b892630a.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-golem",
+      "nome": {
+        "pt": "Golens",
+        "en": "Golems"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/c/ec5e72f6-f573-4e37-9daa-abe6561ab086.jpg",
+        "https://cards.scryfall.io/small/front/3/c/3cf8d47d-6ecb-424a-a908-a6501f308c8e.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1193164-5ee5-40ff-b244-f80d426bbf89.jpg",
+        "https://cards.scryfall.io/small/front/2/8/28aa6682-bf11-4959-9d07-423a55f35199.jpg",
+        "https://cards.scryfall.io/small/front/8/d/8defd53c-3792-4ed3-aee9-cffda2b8a8b6.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-mana-myr",
+      "nome": {
+        "pt": "Myr de mana",
+        "en": "Mana Myr"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/a/5/a52b2dc4-4fb3-4ddf-bdb6-c63e8c8efc09.jpg",
+        "https://cards.scryfall.io/small/front/f/a/fa9b4040-ab49-476b-b101-5ef2b1824e10.jpg",
+        "https://cards.scryfall.io/small/front/0/8/08e17883-0767-40b5-ac44-a52a1ea54993.jpg",
+        "https://cards.scryfall.io/small/front/5/5/555efe5f-848f-44da-92b5-69c8e852f179.jpg",
+        "https://cards.scryfall.io/small/front/b/8/b83a73a2-fedb-40bd-8e29-82a7abd6f211.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-r-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos raros",
+        "en": "Rare Color Artifacts"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/e/b/ebc3824c-11ee-4fec-9397-823783b682d9.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9bfe325c-8d3d-4543-9fcd-214525d4ab2a.jpg",
+        "https://cards.scryfall.io/small/front/3/9/395f719d-1f55-4f1a-a9fb-a178cd589f70.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55e5c69c-43d0-4f5b-8720-40074eb122bb.jpg",
+        "https://cards.scryfall.io/small/front/8/7/87ff2c28-770b-49cb-be10-35429233e048.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-replica",
+      "nome": {
+        "pt": "Réplicas",
+        "en": "Replicas"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/9/b92cce55-22ee-40a7-bb94-4889093f142c.jpg",
+        "https://cards.scryfall.io/small/front/6/3/63282976-e08d-4b8c-bbfc-f6739fdaeaf9.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d11a56e7-30a4-44da-a58b-336f4c0c4882.jpg",
+        "https://cards.scryfall.io/small/front/e/3/e31761a8-1146-4003-9653-881233787ac4.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e5ab68b3-864e-4fe3-a5c5-faa33b45da0f.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-shard",
+      "nome": {
+        "pt": "Ciclo de fragmento",
+        "en": "Shard Cycle"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/1/b1c1d05b-92be-40d7-859f-75293a531a84.jpg",
+        "https://cards.scryfall.io/small/front/e/1/e197af6a-24ac-4f3b-ab3c-736f4057748b.jpg",
+        "https://cards.scryfall.io/small/front/b/1/b13328a9-fc03-4c1b-b1b7-61cd41766300.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abde295d-af41-4b9c-af48-3067befe9383.jpg",
+        "https://cards.scryfall.io/small/front/e/e/eeffcd61-ea1f-4ccd-b3d3-79efa9d4a0cf.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-spellbomb",
+      "nome": {
+        "pt": "Spellbombs",
+        "en": "Spellbombs"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/3/f3792e8b-4ad7-4e2d-994c-c4eaac0fa55f.jpg",
+        "https://cards.scryfall.io/small/front/0/a/0adde668-67af-4a08-a36a-2a49893ab20d.jpg",
+        "https://cards.scryfall.io/small/front/0/9/0950bfe7-2600-4e01-8f54-f03a5c023520.jpg",
+        "https://cards.scryfall.io/small/front/9/7/97b9bab9-12ee-4da5-9d53-d0b82d9279cd.jpg",
+        "https://cards.scryfall.io/small/front/d/2/d23ffdb7-9f8e-4376-9431-cf1c1814f2c4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-mrd-tower",
+      "nome": {
+        "pt": "Torres",
+        "en": "Towers"
+      },
+      "setCode": "mrd",
+      "setName": "Mirrodin",
+      "year": 2003,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/a/8a77391b-5727-4408-bb50-970f7a13a83c.jpg",
+        "https://cards.scryfall.io/small/front/f/5/f5280aef-dfd2-4d52-bc87-4a6d1f2bd173.jpg",
+        "https://cards.scryfall.io/small/front/0/e/0eb67150-53e4-4164-bea5-dd3659469b8e.jpg",
+        "https://cards.scryfall.io/small/front/4/3/433bab44-b644-4e77-a187-bd924d21e91f.jpg",
+        "https://cards.scryfall.io/small/front/7/6/76be1ca8-b68e-436d-86b6-2a2a07da1be9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-nph-shrine",
+      "nome": {
+        "pt": "Santuários",
+        "en": "Shrines"
+      },
+      "setCode": "nph",
+      "setName": "New Phyrexia",
+      "year": 2011,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/b/2/b2ec7b95-667f-43ed-b310-b657befd55a2.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1a8afef-fa50-4aeb-94de-a4d90b1e5631.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61873223-f378-4478-9cf3-f1326eb76834.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d13563c7-abe0-4760-9b4c-841de47dbc46.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9b150924-f83c-410e-aaab-ff2d06c9d356.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-nph-souleater",
+      "nome": {
+        "pt": "Devoradores de almas",
+        "en": "Souleaters"
+      },
+      "setCode": "nph",
+      "setName": "New Phyrexia",
+      "year": 2011,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/a/7a0dfbd3-4b19-4f56-b6c2-7107a3cba4ec.jpg",
+        "https://cards.scryfall.io/small/front/a/b/abbaf916-067d-4834-a55c-b400fe0d8c1f.jpg",
+        "https://cards.scryfall.io/small/front/1/7/171d5213-5bb4-4f5b-9ddd-e2a7ac092ec6.jpg",
+        "https://cards.scryfall.io/small/front/a/0/a069cc07-55eb-4ddb-a548-cbf463d078d3.jpg",
+        "https://cards.scryfall.io/small/front/b/5/b5263269-9f64-43de-9e82-408644dbc628.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ody-egg",
+      "nome": {
+        "pt": "Ovos",
+        "en": "Eggs"
+      },
+      "setCode": "ody",
+      "setName": "Odyssey",
+      "year": 2001,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/f/b/fb988572-1e1d-4b1d-8dc7-78bda966554e.jpg",
+        "https://cards.scryfall.io/small/front/1/f/1fd66433-b0e9-453d-9a27-ea0efb158dac.jpg",
+        "https://cards.scryfall.io/small/front/0/4/044bbf15-e71d-4f47-bac3-bba8021118bd.jpg",
+        "https://cards.scryfall.io/small/front/e/5/e588cc41-4b86-4e93-94e8-dd765b27ab63.jpg",
+        "https://cards.scryfall.io/small/front/7/0/70e888f9-c583-478a-9ef0-2e89db8a8dbb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-one-skullbomb",
+      "nome": {
+        "pt": "Skullbombs",
+        "en": "Skullbombs"
+      },
+      "setCode": "one",
+      "setName": "Phyrexia: All Will Be One",
+      "year": 2023,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/8/e/8e2f0ae2-db68-4338-93f9-9d9268cec41e.jpg",
+        "https://cards.scryfall.io/small/front/6/6/66270dd2-9139-4329-9621-852962836688.jpg",
+        "https://cards.scryfall.io/small/front/c/b/cb530f9d-cf35-48a7-8711-f74b3d9a35a7.jpg",
+        "https://cards.scryfall.io/small/front/1/0/1073aee2-aea6-473d-97c6-248778d79d80.jpg",
+        "https://cards.scryfall.io/small/front/9/8/98c2b2af-739f-413c-8c36-da6f78df0acb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-shm-allied-scarecrow",
+      "nome": {
+        "pt": "Espantalhos de cores aliadas",
+        "en": "Allied Scarecrows"
+      },
+      "setCode": "shm",
+      "setName": "Shadowmoor",
+      "year": 2008,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/4/44793043-82b4-415b-a9ab-d564fdbcd314.jpg",
+        "https://cards.scryfall.io/small/front/4/b/4b46425f-516c-42f5-8df1-79af17d02a4a.jpg",
+        "https://cards.scryfall.io/small/front/3/4/3489ac0a-cbdb-43d5-be73-6cb65ae54a20.jpg",
+        "https://cards.scryfall.io/small/front/5/c/5c7774fd-3460-46e3-9c9c-7aa70f2ff6d8.jpg",
+        "https://cards.scryfall.io/small/front/6/1/61c5d86e-1ce1-4386-b70f-73b24351d6ae.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-color-artifact",
+      "nome": {
+        "pt": "Artefatos coloridos",
+        "en": "Color Artifacts"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/a/0a742da4-638d-4888-94f1-db2f4ada9f94.jpg",
+        "https://cards.scryfall.io/small/front/6/6/6656b6d1-1c92-4da4-8afb-36f11610b0b4.jpg",
+        "https://cards.scryfall.io/small/front/7/b/7b608c28-18cc-47d6-861e-2fd783aa3ade.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7ffe86e1-ad47-4ccb-aa55-119dc681d370.jpg",
+        "https://cards.scryfall.io/small/front/7/9/792e2aed-ce6e-4fa1-a31c-a4574e5cf1f5.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-replica",
+      "nome": {
+        "pt": "Réplicas",
+        "en": "Replicas"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/2/02745a0a-9872-4c30-a25d-61695c5fa9cc.jpg",
+        "https://cards.scryfall.io/small/front/4/8/480311ae-b9af-4fb7-881b-35566598cf07.jpg",
+        "https://cards.scryfall.io/small/front/4/e/4e32d5a8-0916-4728-9cb2-3903262bf873.jpg",
+        "https://cards.scryfall.io/small/front/7/c/7caa3ce3-15a9-40ca-ad45-baff0f276483.jpg",
+        "https://cards.scryfall.io/small/front/3/2/32885a6c-b293-405f-9f2e-9e0dd7d1cb8c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-spellbomb",
+      "nome": {
+        "pt": "Spellbombs",
+        "en": "Spellbombs"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/f/0fa09e06-08fd-4ecd-83fe-f0e0856547a5.jpg",
+        "https://cards.scryfall.io/small/front/9/d/9d93378e-1de2-4954-9458-dd3306f2996e.jpg",
+        "https://cards.scryfall.io/small/front/6/0/603d217b-6375-46fc-992a-8dbd779da1e5.jpg",
+        "https://cards.scryfall.io/small/front/9/1/91e7faa4-160e-47d9-a9a1-5928d9d2b5e4.jpg",
+        "https://cards.scryfall.io/small/front/e/9/e9a29832-8630-498a-9ac3-bc709a6dc95d.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-som-trigon",
+      "nome": {
+        "pt": "Trígonos",
+        "en": "Trigons"
+      },
+      "setCode": "som",
+      "setName": "Scars of Mirrodin",
+      "year": 2010,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/6/26e215e0-836c-4b37-8f9a-9093a535bff1.jpg",
+        "https://cards.scryfall.io/small/front/b/e/be409a80-846c-4883-8aee-c2e3f973fc0f.jpg",
+        "https://cards.scryfall.io/small/front/2/4/241142e0-3a79-4bce-8535-18ae7e392f5e.jpg",
+        "https://cards.scryfall.io/small/front/1/1/1135f3b7-8c6b-47ff-b895-b7127836b0bf.jpg",
+        "https://cards.scryfall.io/small/front/f/8/f8da37ba-52e3-417e-8d7b-6c3e060552a4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-spm-color-coded-artifact",
+      "nome": {
+        "pt": "Artefatos codificados por cor",
+        "en": "Color-Coded Artifacts"
+      },
+      "setCode": "spm",
+      "setName": "Marvel's Spider-Man",
+      "year": 2025,
+      "rarity": "common",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/7/f/7f927f72-fc9b-444f-9e0e-78a5e8e7bcaa.jpg",
+        "https://cards.scryfall.io/small/front/7/6/7675e91f-dba7-4e64-a7ff-1dd56665a4cc.jpg",
+        "https://cards.scryfall.io/small/front/2/4/2495f477-b88c-4938-a86a-f72c3c861188.jpg",
+        "https://cards.scryfall.io/small/front/7/f/7f2c74f5-1cfe-4918-a86b-0d58ac8b7469.jpg",
+        "https://cards.scryfall.io/small/front/9/6/96f869f7-db88-4580-82b7-8749a55e525c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sword-ally-color",
+      "nome": {
+        "pt": "Cartas de cores aliadas",
+        "en": "Ally-Color Cards"
+      },
+      "setCode": null,
+      "setName": null,
+      "year": 2019,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/2/d/2daa3621-8a2c-4b4b-87ac-f981192a0567.jpg",
+        "https://cards.scryfall.io/small/front/a/1/a16fabbe-4557-4067-b882-f2e5dbd8b458.jpg",
+        "https://cards.scryfall.io/small/front/1/6/1670393d-86f0-46fb-b577-f73a1da2a3ed.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c081e5cf-81e2-4afb-a912-8267de29e88d.jpg",
+        "https://cards.scryfall.io/small/front/2/b/2be8d24e-1370-4e85-90f2-66b6d6e9c4a4.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-sword-enemy-color",
+      "nome": {
+        "pt": "Cartas de cores inimigas",
+        "en": "Enemy-Color Cards"
+      },
+      "setCode": "2xm",
+      "setName": "Double Masters",
+      "year": 2020,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/f/1ffe5f80-a2ac-41b8-8fce-fd3485643557.jpg",
+        "https://cards.scryfall.io/small/front/c/7/c7710eb5-c56a-437b-8847-2a829c404d47.jpg",
+        "https://cards.scryfall.io/small/front/2/6/2626d4c9-fcef-4057-a154-7d987a4a4b84.jpg",
+        "https://cards.scryfall.io/small/front/b/3/b378c8bf-85ed-4d28-aec9-4925d12bca4a.jpg",
+        "https://cards.scryfall.io/small/front/4/6/46e6f50b-4b18-4aab-a7b0-869f25bc4c40.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-tdm-monument",
+      "nome": {
+        "pt": "Monumentos",
+        "en": "Monuments"
+      },
+      "setCode": "tdm",
+      "setName": "Tarkir: Dragonstorm",
+      "year": 2025,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/d/2/d2da9024-3b58-4a57-8f7d-4094c193daee.jpg",
+        "https://cards.scryfall.io/small/front/d/0/d0193ad6-39b7-4558-bd3e-36f809332ea2.jpg",
+        "https://cards.scryfall.io/small/front/9/b/9bd0c794-77bc-4d4a-a769-3829e2ce4bdf.jpg",
+        "https://cards.scryfall.io/small/front/4/5/45308e0e-b515-49ac-9960-a24e898dd321.jpg",
+        "https://cards.scryfall.io/small/front/5/5/55e97b40-d898-4da5-8159-cca48eb298eb.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-tmp-medallion",
+      "nome": {
+        "pt": "Medalhões",
+        "en": "Medallions"
+      },
+      "setCode": "tmp",
+      "setName": "Tempest",
+      "year": 1997,
+      "rarity": "rare",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/7/67e87f30-b27a-48e2-a133-192309dd5902.jpg",
+        "https://cards.scryfall.io/small/front/c/0/c0db458c-2ced-454c-8061-fff8bd363b33.jpg",
+        "https://cards.scryfall.io/small/front/4/4/44588d53-7cce-406a-8e61-cd9866691966.jpg",
+        "https://cards.scryfall.io/small/front/2/4/24cdb28b-85f3-41ae-b1f5-fac766b2dcd2.jpg",
+        "https://cards.scryfall.io/small/front/3/a/3ab1e253-47cb-4089-87d5-0f998025d98c.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-tsp-totem",
+      "nome": {
+        "pt": "Totens",
+        "en": "Totems"
+      },
+      "setCode": "tsp",
+      "setName": "Time Spiral",
+      "year": 2006,
+      "rarity": "uncommon",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/5/a/5acd482c-9815-4ff5-99ef-fb1a014251bb.jpg",
+        "https://cards.scryfall.io/small/front/4/5/45cba87d-3c8c-4f38-bdd8-51072ba6365b.jpg",
+        "https://cards.scryfall.io/small/front/3/6/368b9fee-88ce-4725-82a5-335d8645aca2.jpg",
+        "https://cards.scryfall.io/small/front/5/f/5fc332da-e93f-45b1-912c-06af41b412e9.jpg",
+        "https://cards.scryfall.io/small/front/3/2/3275df49-c3f1-4310-87dd-25e3e0ee7fca.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-ust-m-contraption",
+      "nome": {
+        "pt": "Engenhocas míticas",
+        "en": "Mythic Contraptions"
+      },
+      "setCode": "ust",
+      "setName": "Unstable",
+      "year": 2017,
+      "rarity": "mythic",
+      "structure": "artefatos",
+      "colors": "",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/c/4/c4927de5-69a4-4461-9ebe-b243e9cf00c4.jpg",
+        "https://cards.scryfall.io/small/front/0/7/07ea8a49-9644-4de9-8633-a38431a29c0b.jpg",
+        "https://cards.scryfall.io/small/front/3/0/30dc6c38-18e7-44b1-91d0-dfa1acdb4106.jpg",
+        "https://cards.scryfall.io/small/front/d/1/d1430162-6df1-4b24-b533-559ac2f97a09.jpg",
+        "https://cards.scryfall.io/small/front/3/3/337af8e8-940f-4afd-bd0c-330de63f79c9.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 50,
+    "pagina": 1,
+    "porPagina": 100
+  }
+}

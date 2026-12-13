@@ -1,0 +1,89 @@
+{
+  "dados": [
+    {
+      "slug": "cycle-lci-god",
+      "nome": {
+        "pt": "Deuses",
+        "en": "Gods"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "mythic",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/1/c/1ca79dd4-67fc-496c-96fc-489b039c4932.jpg",
+        "https://cards.scryfall.io/small/front/a/9/a9d71007-bc04-4dff-ad3f-e2c0b5b4400e.jpg",
+        "https://cards.scryfall.io/small/front/6/2/627c392c-4d18-4eb2-a4e8-c668f61f5487.jpg",
+        "https://cards.scryfall.io/small/front/5/0/50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee.jpg",
+        "https://cards.scryfall.io/small/front/0/c/0cbc43a3-8cba-4988-9de1-c89aedd79ada.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-lci-r-land-dfc",
+      "nome": {
+        "pt": "Terrenos de face dupla raros",
+        "en": "Rare Double-Faced Lands"
+      },
+      "setCode": "lci",
+      "setName": "The Lost Caverns of Ixalan",
+      "year": 2023,
+      "rarity": "rare",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/4/a/4a6bec46-1acd-4726-b8d9-3045ac6a2ea2.jpg",
+        "https://cards.scryfall.io/small/front/b/f/bf573fb7-fa6c-4df7-8e5e-1e071585361e.jpg",
+        "https://cards.scryfall.io/small/front/9/9/99255a66-b868-45fc-a2a9-0c89bd851b69.jpg",
+        "https://cards.scryfall.io/small/front/d/6/d61d8895-7f2e-4c77-951f-4f1a49e96f57.jpg",
+        "https://cards.scryfall.io/small/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-rix-legendary-transform",
+      "nome": {
+        "pt": "Lendas transformáveis",
+        "en": "Transforming Legends"
+      },
+      "setCode": "rix",
+      "setName": "Rivals of Ixalan",
+      "year": 2018,
+      "rarity": "rare",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/6/6/66d9d524-3611-48d9-86c9-48e509e8ae70.jpg",
+        "https://cards.scryfall.io/small/front/1/d/1d94ff37-f04e-48ee-8253-d62ab07f0632.jpg",
+        "https://cards.scryfall.io/small/front/8/e/8e7554bc-8583-4059-8895-c3845bc27ae3.jpg",
+        "https://cards.scryfall.io/small/front/c/1/c16ba84e-a0cc-4c6c-9b80-713247b8fef9.jpg",
+        "https://cards.scryfall.io/small/front/d/8/d81c4b3f-81c2-403b-8a5d-c9415f73a1f9.jpg"
+      ]
+    },
+    {
+      "slug": "cycle-xln-legendary-transform",
+      "nome": {
+        "pt": "Lendas transformáveis",
+        "en": "Transforming Legends"
+      },
+      "setCode": "xln",
+      "setName": "Ixalan",
+      "year": 2017,
+      "rarity": "rare",
+      "structure": "terras",
+      "colors": "WUBRG",
+      "thumbs": [
+        "https://cards.scryfall.io/small/front/0/5/05e2a5e6-3aaa-4096-bdd0-fcc1afe5a36c.jpg",
+        "https://cards.scryfall.io/small/front/1/a/1a7e242e-bb48-4134-a1c2-6033713d658f.jpg",
+        "https://cards.scryfall.io/small/front/c/4/c4ac7570-e74e-4081-ac53-cf41e695b7eb.jpg",
+        "https://cards.scryfall.io/small/front/9/e/9e8c0009-787f-480b-84b6-bf297f1fb466.jpg",
+        "https://cards.scryfall.io/small/front/b/3/b3b87bfc-f97f-4734-94f6-e3e2f335fc4d.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "total": 4,
+    "pagina": 1,
+    "porPagina": 24
+  }
+}
