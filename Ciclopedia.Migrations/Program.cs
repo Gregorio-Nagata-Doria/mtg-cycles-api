@@ -1,9 +1,12 @@
-﻿using System.Reflection;
-using Ciclopedia.Migrations;
-using DbUp;
+﻿using Ciclopedia.Migrations;
 
 
 var cs = Environment.GetEnvironmentVariable("ConnectionStrings__Ciclopedia");
+
+if (cs == null)
+{
+    throw new InvalidOperationException("Variável de ambiente 'ConnectionStrings__Ciclopedia' não encontrada.");
+}
 
 var motor = Migrador.CriarMotor(cs);
 

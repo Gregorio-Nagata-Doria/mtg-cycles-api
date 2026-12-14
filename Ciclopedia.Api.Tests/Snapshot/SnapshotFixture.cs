@@ -34,6 +34,11 @@ namespace Ciclopedia.Api.Tests.Snapshot
             ConnectionString = montador.ConnectionString;
             var newDatabase = new NpgsqlConnectionStringBuilder(ConnectionString).Database;
 
+            if (newDatabase == null)
+            {
+                throw new InvalidOperationException("A connection string não tem nome de banco.");
+            }
+
             if (!newDatabase.EndsWith("_snapshot"))
             {
                 throw new InvalidOperationException($"Recusado: o banco '{newDatabase}' não termina em '_snapshot'.");

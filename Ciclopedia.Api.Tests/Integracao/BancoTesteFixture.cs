@@ -33,6 +33,11 @@ namespace Ciclopedia.Api.Tests.Integracao
             ConnectionString = montador.ConnectionString;
             var newDatabase = new NpgsqlConnectionStringBuilder(ConnectionString).Database;
 
+            if (newDatabase == null)
+            {
+                throw new InvalidOperationException("A connection string não tem nome de banco.");
+            }
+
             if (!newDatabase.EndsWith("_test")) {
                 throw new InvalidOperationException($"Recusado: o banco '{newDatabase}' não termina em '_test'.");
             }

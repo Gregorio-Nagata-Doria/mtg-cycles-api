@@ -16,12 +16,10 @@ namespace Ciclopedia.Api.Tests.Unidade
             Assert.Equal(esperado, SlugHelper.Publico(slug));
         }
 
-        // TODO(você): previsão do Interno("cycle-") — uma linha [InlineData] que entra
-        // AQUI (com o esperado que você prevê) OU no ParaInternoIsNull abaixo. Onde ela
-        // entra é a sua previsão. Leia SlugHelper.cs:13-17 antes de decidir.
         [Theory]
         [InlineData("cycle-1mv-tutor", "1mv-tutor")]
         [InlineData("cycle-sword-ally-color", "sword-ally-color")]
+        [InlineData("cycle-", "")]
         public void ParaInterno(string slug ,string esperado)
         {
             Assert.Equal(esperado, SlugHelper.Interno(slug));
